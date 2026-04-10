@@ -11,8 +11,8 @@
 platforms:
   only:
   - aarch64
-  - ppc64le
   - x86_64
+  - ppc64le
 remote_sources:
 - name: cachito-gomod-with-deps
   remote_source:
@@ -24,4 +24,4 @@ tags:
 - assembly.test
 - v4.21
 - v4.21.0
-- v4.21.0.20260410.044232
+- v4.21.0.20260410.050500
