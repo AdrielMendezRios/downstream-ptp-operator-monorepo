@@ -1102,13 +1102,6 @@ arches:
     size: 251813
     sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/baseos/os/Packages/p/policycoreutils-3.6-2.1.el9.aarch64.rpm
-  - name: policycoreutils-python-utils
-    evr: 0:3.6-2.1.el9
-    checksum: sha256:fcbe07b75cd10b0a2752d558a8b7750cb13b59473439701d8c568195f05c3805
-    repoid: rhel-9-for-aarch64-appstream-e4s-rpms__9_DOT_6
-    size: 82931
-    sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/appstream/os/Packages/p/policycoreutils-python-utils-3.6-2.1.el9.noarch.rpm
   - name: popt
     evr: 0:1.18-8.el9
     checksum: sha256:f49c6d53f428bb3b610633af7b1053a6c1dc522762a9c6cb35195e519227eb51
@@ -1474,40 +1467,40 @@ arches:
     sourcerpm: synce4l-1.1.0-2.el9_4.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/appstream/os/Packages/s/synce4l-1.1.0-2.el9_4.aarch64.rpm
   - name: systemd
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:c90cde21f35372f47c9f7a8466ff3f5b4ba4cc844bb4d685b50b8f6b6e952a92
-    repoid: rhocp-4.21-for-rhel-9-aarch64-rpms
-    size: 4058541
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/aarch64/os/Packages/systemd-252-14.el9_2.7__aarch64__fd431d51/systemd-252-14.el9_2.7.aarch64.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:b5aea886e072ba7cc1c575c99117ccc777e616d0731406f61e7cb0efd50c3daf
+    repoid: rhel-9-for-aarch64-baseos-e4s-rpms__9_DOT_6
+    size: 4153453
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/baseos/os/Packages/s/systemd-252-51.el9_6.4.aarch64.rpm
   - name: systemd-libs
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:2f127fc2d6614f507259eea1aed393895e3364223453b78bc9abf6645e55e2f4
-    repoid: rhocp-4.21-for-rhel-9-aarch64-rpms
-    size: 628111
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/aarch64/os/Packages/systemd-252-14.el9_2.7__aarch64__fd431d51/systemd-libs-252-14.el9_2.7.aarch64.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:1a2cee9ae4f07cc17c78095ef2476206e21755951981743965e45526ffa3065a
+    repoid: rhel-9-for-aarch64-baseos-e4s-rpms__9_DOT_6
+    size: 649917
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/baseos/os/Packages/s/systemd-libs-252-51.el9_6.4.aarch64.rpm
   - name: systemd-pam
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:2700eddbb4fca5671d167680351c7893597b8facf4971514036e3a85c1763312
-    repoid: rhocp-4.21-for-rhel-9-aarch64-rpms
-    size: 246708
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/aarch64/os/Packages/systemd-252-14.el9_2.7__aarch64__fd431d51/systemd-pam-252-14.el9_2.7.aarch64.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:18637605d736e22b70341b2baa8d578d56a92301eee2d237dd898278f8ea1d05
+    repoid: rhel-9-for-aarch64-baseos-e4s-rpms__9_DOT_6
+    size: 269426
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/baseos/os/Packages/s/systemd-pam-252-51.el9_6.4.aarch64.rpm
   - name: systemd-rpm-macros
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:484cd6c2e16c561b0d8b900d06cf2ab2bbfd820c4f3cdf3988e7fba65f737684
-    repoid: rhocp-4.21-for-rhel-9-aarch64-rpms
-    size: 40885
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/aarch64/os/Packages/systemd-252-14.el9_2.7__noarch__fd431d51/systemd-rpm-macros-252-14.el9_2.7.noarch.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:96fa8cf07e84e172156c7229a95cb74de5f1980389730d8fa5c4ef4113fe4ded
+    repoid: rhel-9-for-aarch64-baseos-e4s-rpms__9_DOT_6
+    size: 62787
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/baseos/os/Packages/s/systemd-rpm-macros-252-51.el9_6.4.noarch.rpm
   - name: systemd-udev
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:c6a6359539799523f4ee84b50b3ef5d24142216644c064d1530ac7b78a191aa3
-    repoid: rhocp-4.21-for-rhel-9-aarch64-rpms
-    size: 1912257
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/aarch64/os/Packages/systemd-252-14.el9_2.7__aarch64__fd431d51/systemd-udev-252-14.el9_2.7.aarch64.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:7191b1fb46a0834590ccfe434f3a789a60f05f5aa87540f516b21aba8e412c39
+    repoid: rhel-9-for-aarch64-baseos-e4s-rpms__9_DOT_6
+    size: 2049547
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/baseos/os/Packages/s/systemd-udev-252-51.el9_6.4.aarch64.rpm
   - name: tar
     evr: 2:1.34-7.el9_6.2
     checksum: sha256:15e888c97b5d59cfd48b813b7dec65f73b9ca8f06154ec56b500fefcf6447aef
@@ -2701,13 +2694,6 @@ arches:
     size: 251967
     sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/baseos/os/Packages/p/policycoreutils-3.6-2.1.el9.x86_64.rpm
-  - name: policycoreutils-python-utils
-    evr: 0:3.6-2.1.el9
-    checksum: sha256:fcbe07b75cd10b0a2752d558a8b7750cb13b59473439701d8c568195f05c3805
-    repoid: rhel-9-for-x86_64-appstream-e4s-rpms__9_DOT_6
-    size: 82931
-    sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/appstream/os/Packages/p/policycoreutils-python-utils-3.6-2.1.el9.noarch.rpm
   - name: popt
     evr: 0:1.18-8.el9
     checksum: sha256:1649240d2a69e13d3b5ddc5c5e63c5d64a77930578a6bc4c3aca32f00423cd87
@@ -3073,40 +3059,40 @@ arches:
     sourcerpm: synce4l-1.1.0-2.el9_4.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/appstream/os/Packages/s/synce4l-1.1.0-2.el9_4.x86_64.rpm
   - name: systemd
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:cb8cb52b7e6f51ff348c95b826a9cf0cacc6e0f85a44667c382d86d188096c91
-    repoid: rhocp-4.21-for-rhel-9-x86_64-rpms
-    size: 4286036
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/x86_64/os/Packages/systemd-252-14.el9_2.7__x86_64__fd431d51/systemd-252-14.el9_2.7.x86_64.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:15f33c171629a004c1efd2b7262461864b324226c2629b53087cc8f0642c7328
+    repoid: rhel-9-for-x86_64-baseos-e4s-rpms__9_DOT_6
+    size: 4399245
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/baseos/os/Packages/s/systemd-252-51.el9_6.4.x86_64.rpm
   - name: systemd-libs
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:0ec484aef68020e3979eff6ac2fcbc071376ec329141e7d1c5b92c0e24e8c488
-    repoid: rhocp-4.21-for-rhel-9-x86_64-rpms
-    size: 661687
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/x86_64/os/Packages/systemd-252-14.el9_2.7__x86_64__fd431d51/systemd-libs-252-14.el9_2.7.x86_64.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:cc79c2e07fca26a8893b9e309b84c718ec89e275ba2b2c073172645afc6829cc
+    repoid: rhel-9-for-x86_64-baseos-e4s-rpms__9_DOT_6
+    size: 683432
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/baseos/os/Packages/s/systemd-libs-252-51.el9_6.4.x86_64.rpm
   - name: systemd-pam
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:16b8aa9118461a57ea9befc8e7040376958d18bf0f4e62e6af22932d218a690e
-    repoid: rhocp-4.21-for-rhel-9-x86_64-rpms
-    size: 257432
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/x86_64/os/Packages/systemd-252-14.el9_2.7__x86_64__fd431d51/systemd-pam-252-14.el9_2.7.x86_64.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:1627696029f24cfb429859d6d85db8eebc9fa91ae0a9635ce2623f9afc75b0a6
+    repoid: rhel-9-for-x86_64-baseos-e4s-rpms__9_DOT_6
+    size: 279893
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/baseos/os/Packages/s/systemd-pam-252-51.el9_6.4.x86_64.rpm
   - name: systemd-rpm-macros
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:484cd6c2e16c561b0d8b900d06cf2ab2bbfd820c4f3cdf3988e7fba65f737684
-    repoid: rhocp-4.21-for-rhel-9-x86_64-rpms
-    size: 40885
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/x86_64/os/Packages/systemd-252-14.el9_2.7__noarch__fd431d51/systemd-rpm-macros-252-14.el9_2.7.noarch.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:96fa8cf07e84e172156c7229a95cb74de5f1980389730d8fa5c4ef4113fe4ded
+    repoid: rhel-9-for-x86_64-baseos-e4s-rpms__9_DOT_6
+    size: 62787
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/baseos/os/Packages/s/systemd-rpm-macros-252-51.el9_6.4.noarch.rpm
   - name: systemd-udev
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:85e2a1e8f57e0e3df471953a7b949d980ff8dfa38be8b10772b9a0280df45573
-    repoid: rhocp-4.21-for-rhel-9-x86_64-rpms
-    size: 1955827
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/x86_64/os/Packages/systemd-252-14.el9_2.7__x86_64__fd431d51/systemd-udev-252-14.el9_2.7.x86_64.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:6569ec4f2b10dc1ed71725090fd2542e72da7e312e4ab3f1c05c1588aa658343
+    repoid: rhel-9-for-x86_64-baseos-e4s-rpms__9_DOT_6
+    size: 2101215
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/baseos/os/Packages/s/systemd-udev-252-51.el9_6.4.x86_64.rpm
   - name: tar
     evr: 2:1.34-7.el9_6.2
     checksum: sha256:c8a8c68f036de31548baeba3c7bb6bce1fad2aa170c76d6aff00fde859943663
@@ -4293,13 +4279,6 @@ arches:
     size: 253170
     sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/policycoreutils-3.6-2.1.el9.ppc64le.rpm
-  - name: policycoreutils-python-utils
-    evr: 0:3.6-2.1.el9
-    checksum: sha256:fcbe07b75cd10b0a2752d558a8b7750cb13b59473439701d8c568195f05c3805
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 82931
-    sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/p/policycoreutils-python-utils-3.6-2.1.el9.noarch.rpm
   - name: popt
     evr: 0:1.18-8.el9
     checksum: sha256:f306d3dc7ae527041162c2f44e153dcd00826c8f79ef588437883c34abe12d9d
@@ -4665,40 +4644,40 @@ arches:
     sourcerpm: synce4l-1.1.0-2.el9_4.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/s/synce4l-1.1.0-2.el9_4.ppc64le.rpm
   - name: systemd
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:c78cded6640cf26a09c3642adda941d165d8bd89ff6ac4c4e67a3f6f1b2ab036
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 4331770
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-252-14.el9_2.7.ppc64le.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:d2641f8e8c2a7007246d4ccdd2dd3fa8b20e0e3f8d3e8473477215a7ffaffd49
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 4429408
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/systemd-252-51.el9_6.4.ppc64le.rpm
   - name: systemd-libs
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:6279ce3f290372c7bb98f829a52bcaa015fb7aef0296590504517c8efe1879f3
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 694184
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-libs-252-14.el9_2.7.ppc64le.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:1277ce45a2063211f1942867a6b2f8fea288ed542b2b21f681b4f35988949d6f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 715428
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/systemd-libs-252-51.el9_6.4.ppc64le.rpm
   - name: systemd-pam
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:6dc1afa360b023d33005a0b15f186e734530fc66ded48532e55f6757ce4efe63
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 275215
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-pam-252-14.el9_2.7.ppc64le.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:9c3da032b5c9a8b99121f81c202dc3397d14d083bcc1875f63ac3456257e04bc
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 297610
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/systemd-pam-252-51.el9_6.4.ppc64le.rpm
   - name: systemd-rpm-macros
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:484cd6c2e16c561b0d8b900d06cf2ab2bbfd820c4f3cdf3988e7fba65f737684
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 40885
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__noarch__fd431d51/systemd-rpm-macros-252-14.el9_2.7.noarch.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:96fa8cf07e84e172156c7229a95cb74de5f1980389730d8fa5c4ef4113fe4ded
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 62787
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/systemd-rpm-macros-252-51.el9_6.4.noarch.rpm
   - name: systemd-udev
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:c88b6dcfe8b5e2d11272ff34ea989689637578ebf2a4ffbb6674665c87638f88
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 1851375
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-udev-252-14.el9_2.7.ppc64le.rpm
+    evr: 0:252-51.el9_6.4
+    checksum: sha256:e7a3afdbfe4f787b63e22509720554be61e00e5bfd4754311ffb2958b4486c14
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1988384
+    sourcerpm: systemd-252-51.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/systemd-udev-252-51.el9_6.4.ppc64le.rpm
   - name: tar
     evr: 2:1.34-7.el9_6.2
     checksum: sha256:849d24f91962732fae8dd82d6107f582ebfa6ed51e834e1b64e32c3a15f6b347
