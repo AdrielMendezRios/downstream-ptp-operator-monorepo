@@ -1,0 +1,27 @@
+
+# This file is managed by Doozer: https://github.com/openshift-eng/art-tools/tree/main/doozer
+# operated by the OpenShift Automated Release Tooling team (#forum-ocp-art on CoreOS Slack).
+
+# Any manual changes will be overwritten by Doozer on the next build.
+#
+# See https://source.redhat.com/groups/public/container-build-system/container_build_system_wiki/odcs_integration_with_osbs
+# for more information on maintaining this file and the format and examples
+
+---
+platforms:
+  only:
+  - x86_64
+  - ppc64le
+  - aarch64
+remote_sources:
+- name: cachito-gomod-with-deps
+  remote_source:
+    pkg_managers:
+    - gomod
+    ref: 9d178471874d12f7f5f997ec32dc186f57305f1e
+    repo: https://github.com/redhat-cne/downstream-ptp-operator-monorepo
+tags:
+- assembly.test
+- v4.21
+- v4.21.0
+- v4.21.0.20260410.000942
