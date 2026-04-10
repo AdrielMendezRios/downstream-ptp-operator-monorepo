@@ -1102,6 +1102,13 @@ arches:
     size: 251813
     sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/baseos/os/Packages/p/policycoreutils-3.6-2.1.el9.aarch64.rpm
+  - name: policycoreutils-python-utils
+    evr: 0:3.6-2.1.el9
+    checksum: sha256:fcbe07b75cd10b0a2752d558a8b7750cb13b59473439701d8c568195f05c3805
+    repoid: rhel-9-for-aarch64-appstream-e4s-rpms__9_DOT_6
+    size: 82931
+    sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/appstream/os/Packages/p/policycoreutils-python-utils-3.6-2.1.el9.noarch.rpm
   - name: popt
     evr: 0:1.18-8.el9
     checksum: sha256:f49c6d53f428bb3b610633af7b1053a6c1dc522762a9c6cb35195e519227eb51
@@ -1592,1591 +1599,6 @@ arches:
     size: 94454
     sourcerpm: zlib-1.2.11-40.el9.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/aarch64/baseos/os/Packages/z/zlib-1.2.11-40.el9.aarch64.rpm
-  module_metadata: []
-- arch: ppc64le
-  packages:
-  - name: acl
-    evr: 0:2.3.1-4.el9
-    checksum: sha256:5abf618a32e0cfd20a2402b5b383e0d8055dd61c958bd1df066f5ab868358b63
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 79564
-    sourcerpm: acl-2.3.1-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/a/acl-2.3.1-4.el9.ppc64le.rpm
-  - name: alternatives
-    evr: 0:1.24-2.el9
-    checksum: sha256:ff47094c1f94e74225bffd2b93cd3b4690d1e20d098d35ecf2cccecd468f6f62
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 44269
-    sourcerpm: chkconfig-1.24-2.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/a/alternatives-1.24-2.el9.ppc64le.rpm
-  - name: audit-libs
-    evr: 0:3.1.5-4.el9
-    checksum: sha256:afc05fd65d046f162e4acd5ff9250798138736dcc151d4993b1f4e2684e81eb2
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 147214
-    sourcerpm: audit-3.1.5-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/a/audit-libs-3.1.5-4.el9.ppc64le.rpm
-  - name: basesystem
-    evr: 0:11-13.el9
-    checksum: sha256:f498b0813fa1a825d550e8e3a9e42255eabfa18e6fc96adfc6cc8fa7e16dd513
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 8229
-    sourcerpm: basesystem-11-13.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/b/basesystem-11-13.el9.noarch.rpm
-  - name: bash
-    evr: 0:5.1.8-9.el9
-    checksum: sha256:4ea13d08a909851376ff25b706c942eb3b66b0205e980aa4f9176e28ee1bae37
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1818376
-    sourcerpm: bash-5.1.8-9.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/b/bash-5.1.8-9.el9.ppc64le.rpm
-  - name: bind-libs
-    evr: 32:9.16.23-31.el9_6.2
-    checksum: sha256:5dcb6187939896db5a28b2c5269805b3d0926ead4520f2e6f4eef9668e9d482f
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 1420070
-    sourcerpm: bind-9.16.23-31.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/b/bind-libs-9.16.23-31.el9_6.2.ppc64le.rpm
-  - name: bind-license
-    evr: 32:9.16.23-31.el9_6.2
-    checksum: sha256:16db16dd3ace164a830afa3bae07c789ae11bcf7dab157061d105bb3456bd024
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 12512
-    sourcerpm: bind-9.16.23-31.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/b/bind-license-9.16.23-31.el9_6.2.noarch.rpm
-  - name: bind-utils
-    evr: 32:9.16.23-31.el9_6.2
-    checksum: sha256:ac01b7ca7f71947ba0abaeb1ebdc80e5509af96a08a82dda764c35f0577ced74
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 216811
-    sourcerpm: bind-9.16.23-31.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/b/bind-utils-9.16.23-31.el9_6.2.ppc64le.rpm
-  - name: bluez-libs
-    evr: 0:5.72-4.el9
-    checksum: sha256:4958b45a6c2a395e0c5c92a9fdbae39f9308df2e25709cc5e6461e6fc629f8b0
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 92901
-    sourcerpm: bluez-5.72-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/b/bluez-libs-5.72-4.el9.ppc64le.rpm
-  - name: bzip2-libs
-    evr: 0:1.0.8-10.el9_5
-    checksum: sha256:f1b07f02b34fe8d8ba24eed9afd874ced25f4da14eb1b0c804e47de1281fce49
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 47605
-    sourcerpm: bzip2-1.0.8-10.el9_5.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/b/bzip2-libs-1.0.8-10.el9_5.ppc64le.rpm
-  - name: ca-certificates
-    evr: 0:2025.2.80_v9.0.305-91.el9
-    checksum: sha256:0554bf65d573950e7d550a07bf7d0b3def85ca3b45a7fbde4cce7cadd9a476a7
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1072208
-    sourcerpm: ca-certificates-2025.2.80_v9.0.305-91.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/ca-certificates-2025.2.80_v9.0.305-91.el9.noarch.rpm
-  - name: chrony
-    evr: 0:4.6.1-1.el9
-    checksum: sha256:a6a54232bb4511ff9f1a8f4dbd821514d63e4541283f6a868c3c8aefdc9d325a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 377946
-    sourcerpm: chrony-4.6.1-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/chrony-4.6.1-1.el9.ppc64le.rpm
-  - name: coreutils-single
-    evr: 0:8.32-39.el9
-    checksum: sha256:f48836361c1770f00913d1605d91a638eb157ae92019f98b33f352dbe811fdc0
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 706953
-    sourcerpm: coreutils-8.32-39.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/coreutils-single-8.32-39.el9.ppc64le.rpm
-  - name: cracklib
-    evr: 0:2.9.6-27.el9
-    checksum: sha256:be3738f99a18e14c80b771e0bcc4e13d9d067f1a1bcefd9ffcdabdb5e03bf46a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 102420
-    sourcerpm: cracklib-2.9.6-27.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/cracklib-2.9.6-27.el9.ppc64le.rpm
-  - name: cracklib-dicts
-    evr: 0:2.9.6-27.el9
-    checksum: sha256:a5ae48064c709f448291de88bbf97427c65cc6a03179972496d27d4223bb6e96
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 3821001
-    sourcerpm: cracklib-2.9.6-27.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/cracklib-dicts-2.9.6-27.el9.ppc64le.rpm
-  - name: crypto-policies
-    evr: 0:20250128-1.git5269e22.el9
-    checksum: sha256:e3ca18b4805fe8624d7d884859c167c14f48a4a1565b75403bb7470e7132cc1a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 92144
-    sourcerpm: crypto-policies-20250128-1.git5269e22.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/crypto-policies-20250128-1.git5269e22.el9.noarch.rpm
-  - name: crypto-policies-scripts
-    evr: 0:20250128-1.git5269e22.el9
-    checksum: sha256:a5dcaf7174b134ab01a3b586cf883a31c1eb86cb252501e46a2ce5dc2f549fc2
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 103762
-    sourcerpm: crypto-policies-20250128-1.git5269e22.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/crypto-policies-scripts-20250128-1.git5269e22.el9.noarch.rpm
-  - name: cryptsetup-libs
-    evr: 0:2.7.2-3.el9_6.1
-    checksum: sha256:8d6e44ef05de390ede6c6f2e14002215fa27d4a1a5698ab181745cad48e3385c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 580292
-    sourcerpm: cryptsetup-2.7.2-3.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/cryptsetup-libs-2.7.2-3.el9_6.1.ppc64le.rpm
-  - name: curl-minimal
-    evr: 0:7.76.1-31.el9_6.3
-    checksum: sha256:1ee2aa1422a6ab4ed0d38cf25098bd3d1733808788e58d74d9a8ddfc68e8a97a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 131450
-    sourcerpm: curl-7.76.1-31.el9_6.3.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/curl-minimal-7.76.1-31.el9_6.3.ppc64le.rpm
-  - name: cyrus-sasl-lib
-    evr: 0:2.1.27-21.el9
-    checksum: sha256:982a47af9468cba2e570cf771fdf56bb9abb206fb6fcd2c7ce1ac55b031f08e1
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 887955
-    sourcerpm: cyrus-sasl-2.1.27-21.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/cyrus-sasl-lib-2.1.27-21.el9.ppc64le.rpm
-  - name: dbus
-    evr: 1:1.12.20-8.el9
-    checksum: sha256:2fc6ba643a8f1eb9d11987ed1b9c00ecefce1f4a4de2935676c4989d0f4574d6
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 8053
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dbus-1.12.20-8.el9.ppc64le.rpm
-  - name: dbus-broker
-    evr: 0:28-7.el9
-    checksum: sha256:dfe710f3a07cd31fd144f439deaed0ef78b5ea65caecb754bc69959908191af7
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 192179
-    sourcerpm: dbus-broker-28-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dbus-broker-28-7.el9.ppc64le.rpm
-  - name: dbus-common
-    evr: 1:1.12.20-8.el9
-    checksum: sha256:298f1cada3cbcef6713098b9925694a0e30e8566f7a5bdbd72384520cf6c8360
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 18551
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dbus-common-1.12.20-8.el9.noarch.rpm
-  - name: dbus-libs
-    evr: 1:1.12.20-8.el9
-    checksum: sha256:1487df64452e7753cba36345b62ff6ca4560469c21e97a4a73d476e6964dd0bd
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 175753
-    sourcerpm: dbus-1.12.20-8.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dbus-libs-1.12.20-8.el9.ppc64le.rpm
-  - name: dejavu-sans-fonts
-    evr: 0:2.37-18.el9
-    checksum: sha256:8aa78a3d2ca4135a8655894e18e3653a381115c26caf95359b367bad01c776bd
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1383421
-    sourcerpm: dejavu-fonts-2.37-18.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dejavu-sans-fonts-2.37-18.el9.noarch.rpm
-  - name: device-mapper
-    evr: 9:1.02.202-6.el9
-    checksum: sha256:45550a456c1c9d19ec73db15762e51507e560044951b3efeca276ef6d34b9ee3
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 149235
-    sourcerpm: lvm2-2.03.28-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/device-mapper-1.02.202-6.el9.ppc64le.rpm
-  - name: device-mapper-libs
-    evr: 9:1.02.202-6.el9
-    checksum: sha256:1ae00bc29daf4b192bdf6e3a6cd11cf3ad0e24755c23db8489a2b1813095a59f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 196904
-    sourcerpm: lvm2-2.03.28-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/device-mapper-libs-1.02.202-6.el9.ppc64le.rpm
-  - name: diffutils
-    evr: 0:3.7-12.el9
-    checksum: sha256:1e58188524109f7f021d2a4a7b7ac5ab9ecab60dba1b1a0defc950a0f3b91f64
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 426776
-    sourcerpm: diffutils-3.7-12.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/diffutils-3.7-12.el9.ppc64le.rpm
-  - name: dnf
-    evr: 0:4.14.0-25.el9
-    checksum: sha256:b13e385796f68e45acf995bf9faa38bbf23f87b56135245244b711b89c58b485
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 494210
-    sourcerpm: dnf-4.14.0-25.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dnf-4.14.0-25.el9.noarch.rpm
-  - name: dnf-data
-    evr: 0:4.14.0-25.el9
-    checksum: sha256:454a1fc58a480acc6d857081bc1de1f49d1491d0e04ccf2f24c191bc72708ad0
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 42867
-    sourcerpm: dnf-4.14.0-25.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dnf-data-4.14.0-25.el9.noarch.rpm
-  - name: elfutils-default-yama-scope
-    evr: 0:0.192-6.el9_6
-    checksum: sha256:847f0cbedaef67673aadcd1bc5b8f6b9b8cb5e0cb6896c6586abe89829469c99
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 9980
-    sourcerpm: elfutils-0.192-6.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/elfutils-default-yama-scope-0.192-6.el9_6.noarch.rpm
-  - name: elfutils-libelf
-    evr: 0:0.192-6.el9_6
-    checksum: sha256:85513843257cb66dd03a8be99983102e84ac144eb4a733961de2bbb1d6c18d83
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 219709
-    sourcerpm: elfutils-0.192-6.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/elfutils-libelf-0.192-6.el9_6.ppc64le.rpm
-  - name: elfutils-libs
-    evr: 0:0.192-6.el9_6
-    checksum: sha256:b25aa368a04f0ba6826fd0f617e49b138c3aba962deb87ecb72ace5dec51950c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 308295
-    sourcerpm: elfutils-0.192-6.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/elfutils-libs-0.192-6.el9_6.ppc64le.rpm
-  - name: ethtool
-    evr: 2:6.11-1.el9
-    checksum: sha256:b3d1922f6f5f2b8e119037a95ab671ae45048a9b6c612d94d3912668bfa6785b
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 271436
-    sourcerpm: ethtool-6.11-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/ethtool-6.11-1.el9.ppc64le.rpm
-  - name: expat
-    evr: 0:2.5.0-5.el9_6.1
-    checksum: sha256:ff21486dd4a95c31d5eea61f1dc030e34186ea356a20a5540e2e6f68e79cc80d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 125399
-    sourcerpm: expat-2.5.0-5.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/expat-2.5.0-5.el9_6.1.ppc64le.rpm
-  - name: file-libs
-    evr: 0:5.39-16.el9
-    checksum: sha256:6a6546cf72e0808a5e093164d63d180656b16a2874467e05c2db6d60d86ec0e4
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 618014
-    sourcerpm: file-5.39-16.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/f/file-libs-5.39-16.el9.ppc64le.rpm
-  - name: filesystem
-    evr: 0:3.16-5.el9
-    checksum: sha256:e7d0bd8df20dfb2b499634c34ec966e1bd477a5d15f98373f56089ed0f387aca
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 5003944
-    sourcerpm: filesystem-3.16-5.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/f/filesystem-3.16-5.el9.ppc64le.rpm
-  - name: findutils
-    evr: 1:4.8.0-7.el9
-    checksum: sha256:d4662cea7b9ae75c86e6afa1c69b3047773acf7d4a6cf8b99e63355cde0e8de8
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 603076
-    sourcerpm: findutils-4.8.0-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/f/findutils-4.8.0-7.el9.ppc64le.rpm
-  - name: fonts-filesystem
-    evr: 1:2.0.5-7.el9.1
-    checksum: sha256:d4b490f97fec6df68d467e74eeac7f26210757973175d344d989804e4f1a3629
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 11459
-    sourcerpm: fonts-rpm-macros-2.0.5-7.el9.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/f/fonts-filesystem-2.0.5-7.el9.1.noarch.rpm
-  - name: fstrm
-    evr: 0:0.6.1-3.el9
-    checksum: sha256:765c79aded37f111d871ff4c84d60690d8a72409727f52a9b8256cf95186909f
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 32044
-    sourcerpm: fstrm-0.6.1-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/f/fstrm-0.6.1-3.el9.ppc64le.rpm
-  - name: gawk
-    evr: 0:5.1.0-6.el9
-    checksum: sha256:b0cc389ad0855900c79f2cfa525df8cbc663093056b0b5d29ec3e36a189b325e
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1064251
-    sourcerpm: gawk-5.1.0-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gawk-5.1.0-6.el9.ppc64le.rpm
-  - name: gdb-gdbserver
-    evr: 0:14.2-4.1.el9_6
-    checksum: sha256:5968831eb6458e2543c3d1de2d06d84a9669449a523278916efdfda7164b2805
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 331023
-    sourcerpm: gdb-14.2-4.1.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/g/gdb-gdbserver-14.2-4.1.el9_6.ppc64le.rpm
-  - name: gdbm-libs
-    evr: 1:1.23-1.el9
-    checksum: sha256:18bdea48a00d647410ad82fc2cd8da81124611b1b2dd21a5526ba7e433c52be0
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 65838
-    sourcerpm: gdbm-1.23-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gdbm-libs-1.23-1.el9.ppc64le.rpm
-  - name: glib2
-    evr: 0:2.68.4-16.el9_6.4
-    checksum: sha256:e89cc8c1bb87874dac9424b6bf325031fea0251ede71daf90968c992597e2e67
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 2882998
-    sourcerpm: glib2-2.68.4-16.el9_6.4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glib2-2.68.4-16.el9_6.4.ppc64le.rpm
-  - name: glibc
-    evr: 0:2.34-168.el9_6.24
-    checksum: sha256:48b1f0c3ce8551a3f587d05fd4d5ceb22b75d352f40ad356a611510b14d07097
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 2847060
-    sourcerpm: glibc-2.34-168.el9_6.24.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glibc-2.34-168.el9_6.24.ppc64le.rpm
-  - name: glibc-common
-    evr: 0:2.34-168.el9_6.24
-    checksum: sha256:5aaf88cc433ad9b7433345cb2e9dd414ac481c890bdbf93f59d18b759415b42e
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 325530
-    sourcerpm: glibc-2.34-168.el9_6.24.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glibc-common-2.34-168.el9_6.24.ppc64le.rpm
-  - name: glibc-langpack-en
-    evr: 0:2.34-168.el9_6.24
-    checksum: sha256:9b3fa94ffb6ea749c3a228028bfcc6487fd7fcd4a31447bd0663c21947cac180
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 670486
-    sourcerpm: glibc-2.34-168.el9_6.24.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glibc-langpack-en-2.34-168.el9_6.24.ppc64le.rpm
-  - name: glibc-minimal-langpack
-    evr: 0:2.34-168.el9_6.24
-    checksum: sha256:126d6c621157d222aff7939b3e2cff35c218ce618a332b2e4282b063d47500ad
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 17301
-    sourcerpm: glibc-2.34-168.el9_6.24.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glibc-minimal-langpack-2.34-168.el9_6.24.ppc64le.rpm
-  - name: gmp
-    evr: 1:6.2.0-13.el9
-    checksum: sha256:aeaf0f125933153cc8fc9727dac28dade4c6a8ae146812c4445643dadd3a585c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 312805
-    sourcerpm: gmp-6.2.0-13.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gmp-6.2.0-13.el9.ppc64le.rpm
-  - name: gnupg2
-    evr: 0:2.3.3-4.el9_6.1
-    checksum: sha256:006e5f9acb61fe8ca5fce49aecbe94cb4f0289eaf100902b498616a0c3ddd6e6
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 2794134
-    sourcerpm: gnupg2-2.3.3-4.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gnupg2-2.3.3-4.el9_6.1.ppc64le.rpm
-  - name: gnutls
-    evr: 0:3.8.3-6.el9_6.3
-    checksum: sha256:56a88276c615ceb7473179e60eb91539a085e8dcfc34626a64f9918e2ff081db
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1119975
-    sourcerpm: gnutls-3.8.3-6.el9_6.3.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gnutls-3.8.3-6.el9_6.3.ppc64le.rpm
-  - name: gobject-introspection
-    evr: 0:1.68.0-11.el9
-    checksum: sha256:f6d3b106a7d6bdb217a128c9f4fc0f843fed5dca3a0bd262f10ecb988999cc84
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 265545
-    sourcerpm: gobject-introspection-1.68.0-11.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gobject-introspection-1.68.0-11.el9.ppc64le.rpm
-  - name: gpgme
-    evr: 0:1.15.1-6.el9
-    checksum: sha256:e1ddfa7fd6c16df9ccff370e4b303c58ab551848b7b8cca2cbd628db3ff48f81
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 235171
-    sourcerpm: gpgme-1.15.1-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gpgme-1.15.1-6.el9.ppc64le.rpm
-  - name: gpsd-minimal
-    evr: 1:3.25-4.el9_6.2
-    checksum: sha256:c2bd7cfa655945ca68f3ccb269b6644aab55215e6ebad70f999a73b21876660d
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 581330
-    sourcerpm: gpsd-minimal-3.25-4.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/g/gpsd-minimal-3.25-4.el9_6.2.ppc64le.rpm
-  - name: gpsd-minimal-clients
-    evr: 1:3.25-4.el9_6.2
-    checksum: sha256:812c96755712e9a7761bc05213246828f4a75ee414509d26d98bab674a47ad57
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 690720
-    sourcerpm: gpsd-minimal-3.25-4.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/g/gpsd-minimal-clients-3.25-4.el9_6.2.ppc64le.rpm
-  - name: grep
-    evr: 0:3.6-5.el9
-    checksum: sha256:3598703d7995b01b5b10f55ac65ce851e30f41d037e679bec4afa11a41846511
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 288035
-    sourcerpm: grep-3.6-5.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/grep-3.6-5.el9.ppc64le.rpm
-  - name: gzip
-    evr: 0:1.12-1.el9
-    checksum: sha256:55b983f08d8b2a0741b07f114cdba89a8ecb207064c001e90e4c76a13836d458
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 175705
-    sourcerpm: gzip-1.12-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gzip-1.12-1.el9.ppc64le.rpm
-  - name: hostname
-    evr: 0:3.23-6.el9
-    checksum: sha256:175181bedfbbac0a7a0198495c284642607126cadbcb1116a561548448020a55
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 33820
-    sourcerpm: hostname-3.23-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/h/hostname-3.23-6.el9.ppc64le.rpm
-  - name: hwdata
-    evr: 0:0.348-9.18.el9
-    checksum: sha256:3f50d2d645126aab5407531cdfa813544c85c44d312bc19dcc3378460b9eb03d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1724460
-    sourcerpm: hwdata-0.348-9.18.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/h/hwdata-0.348-9.18.el9.noarch.rpm
-  - name: ima-evm-utils
-    evr: 0:1.5-3.el9
-    checksum: sha256:c9675afa76373b2ebbca634b96ddc7f6cc1d27156ac8ee7bc51522f688aca578
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 79108
-    sourcerpm: ima-evm-utils-1.5-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/i/ima-evm-utils-1.5-3.el9.ppc64le.rpm
-  - name: iproute
-    evr: 0:6.11.0-1.el9
-    checksum: sha256:656a818c9aa56792f4de982cf4e7bfa85acf35c35a62cfbad85b9e20d601cf0c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 963964
-    sourcerpm: iproute-6.11.0-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/i/iproute-6.11.0-1.el9.ppc64le.rpm
-  - name: json-c
-    evr: 0:0.14-11.el9
-    checksum: sha256:e8d46e2dfa41daf9d8fb8928008057db9eed5ac764f68d3ef54c051a124a2ea9
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 49418
-    sourcerpm: json-c-0.14-11.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/j/json-c-0.14-11.el9.ppc64le.rpm
-  - name: json-glib
-    evr: 0:1.6.6-1.el9
-    checksum: sha256:bc9a2e32e71b8579c3f3ddb6f0f2108279452331f8514e04126173c780c69243
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 173274
-    sourcerpm: json-glib-1.6.6-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/j/json-glib-1.6.6-1.el9.ppc64le.rpm
-  - name: kbd
-    evr: 0:2.4.0-11.el9
-    checksum: sha256:52033b9adf232f9018119eef0d2add6dc0ed9951cf735abe2220c2aca143182a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 428225
-    sourcerpm: kbd-2.4.0-11.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/kbd-2.4.0-11.el9.ppc64le.rpm
-  - name: kbd-legacy
-    evr: 0:2.4.0-8.el9
-    checksum: sha256:bc209b04e804557646e94d8efb32612a889425fa494165982e1a3dd8d98d027d
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 581484
-    sourcerpm: kbd-2.4.0-8.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/k/kbd-legacy-2.4.0-8.el9.noarch.rpm
-  - name: kbd-misc
-    evr: 0:2.4.0-11.el9
-    checksum: sha256:f698c807d4805c83b2dc8564427a7c4445d1c41a23d4bdb7988eba489e73932f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1739470
-    sourcerpm: kbd-2.4.0-11.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/kbd-misc-2.4.0-11.el9.noarch.rpm
-  - name: keyutils-libs
-    evr: 0:1.6.3-1.el9
-    checksum: sha256:6e45fee51e67239d8550789a53ab7ca562c605513afe0ff890786ae9fff8fac5
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 35505
-    sourcerpm: keyutils-1.6.3-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/keyutils-libs-1.6.3-1.el9.ppc64le.rpm
-  - name: kmod
-    evr: 0:28-10.el9
-    checksum: sha256:b2ad04f06f82864fd93ac6fd96fdedcaf90a498194b36b046e952ae8385e1b83
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 144897
-    sourcerpm: kmod-28-10.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/kmod-28-10.el9.ppc64le.rpm
-  - name: kmod-libs
-    evr: 0:28-10.el9
-    checksum: sha256:36662cf4a8490e7044db68a488c564c97a9fbf2b1f15ec8793d26633dabbddc8
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 74774
-    sourcerpm: kmod-28-10.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/kmod-libs-28-10.el9.ppc64le.rpm
-  - name: krb5-libs
-    evr: 0:1.21.1-8.el9_6
-    checksum: sha256:9c6267e1a0f91003624557e23515f267d9044ae9f95f9f5ae5bdc75844e196f1
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 866052
-    sourcerpm: krb5-1.21.1-8.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/krb5-libs-1.21.1-8.el9_6.ppc64le.rpm
-  - name: langpacks-core-en
-    evr: 0:3.0-16.el9
-    checksum: sha256:88f1d788f4e3324e450831e01e2d319b8336b0f4f9dcc297c9fd17560cbfe74f
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 10986
-    sourcerpm: langpacks-3.0-16.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/langpacks-core-en-3.0-16.el9.noarch.rpm
-  - name: langpacks-core-font-en
-    evr: 0:3.0-16.el9
-    checksum: sha256:3a0c754818904823c0772a0f8c69f39114b351930dbc1b568df2c4676cf527fc
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 10986
-    sourcerpm: langpacks-3.0-16.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/langpacks-core-font-en-3.0-16.el9.noarch.rpm
-  - name: langpacks-en
-    evr: 0:3.0-16.el9
-    checksum: sha256:559086733d1710325bf8ab631266d101214bafbc15e5d39f230609a616b1c04a
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 10939
-    sourcerpm: langpacks-3.0-16.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/langpacks-en-3.0-16.el9.noarch.rpm
-  - name: libacl
-    evr: 0:2.3.1-4.el9
-    checksum: sha256:3612c4b0b3abab058e19ff290b96147ccbbd8179317a8d51f9ed78958d982b4a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 26589
-    sourcerpm: acl-2.3.1-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libacl-2.3.1-4.el9.ppc64le.rpm
-  - name: libarchive
-    evr: 0:3.5.3-6.el9_6.1
-    checksum: sha256:66af0cea5dd60010981ce080b2325055310c889bf37931c6e1aeb2933f4ac2f9
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 464466
-    sourcerpm: libarchive-3.5.3-6.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libarchive-3.5.3-6.el9_6.1.ppc64le.rpm
-  - name: libassuan
-    evr: 0:2.5.5-3.el9
-    checksum: sha256:812482db276d6792f126ca46c802e30399b07335d8c847d1f3c518241ffe03c7
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 75672
-    sourcerpm: libassuan-2.5.5-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libassuan-2.5.5-3.el9.ppc64le.rpm
-  - name: libatomic
-    evr: 0:11.5.0-5.el9_5
-    checksum: sha256:599e48d6be7ac1d98cff4b11323d9a5d183d1898dd7e4505c025b4bfca45bb9b
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 29806
-    sourcerpm: gcc-11.5.0-5.el9_5.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libatomic-11.5.0-5.el9_5.ppc64le.rpm
-  - name: libattr
-    evr: 0:2.5.1-3.el9
-    checksum: sha256:a2398158adad2016fca3d0d2c272e027b8279020992a349664caf6a2299ec50b
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 21501
-    sourcerpm: attr-2.5.1-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libattr-2.5.1-3.el9.ppc64le.rpm
-  - name: libblkid
-    evr: 0:2.37.4-21.el9
-    checksum: sha256:a781641732ffb6535d5cbfbc0b78956bdd5878ec94f49ad11f0f688bc0e9fcba
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 128296
-    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libblkid-2.37.4-21.el9.ppc64le.rpm
-  - name: libbpf
-    evr: 2:1.5.0-1.el9
-    checksum: sha256:7480adb09dcbb0b1af8b47ac33f1e582e64ac7a9b25fe67b5f27c7e457c3afbe
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 225663
-    sourcerpm: libbpf-1.5.0-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libbpf-1.5.0-1.el9.ppc64le.rpm
-  - name: libcap
-    evr: 0:2.48-9.el9_2
-    checksum: sha256:06beaf8fd04840c2c962eb7effe14a9f41de575ba6135004d255b3af63109cea
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 80588
-    sourcerpm: libcap-2.48-9.el9_2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcap-2.48-9.el9_2.ppc64le.rpm
-  - name: libcap-ng
-    evr: 0:0.8.2-7.el9
-    checksum: sha256:2483f8a4b41d76f84939855b712cfa8a990254ac36fc590daa641b2c19b014eb
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 37600
-    sourcerpm: libcap-ng-0.8.2-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcap-ng-0.8.2-7.el9.ppc64le.rpm
-  - name: libcom_err
-    evr: 0:1.46.5-7.el9
-    checksum: sha256:9e5bc6d74d50887d4ae0245dd51a25981f151c87fe76b0a5bc196a79cbefce11
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 28844
-    sourcerpm: e2fsprogs-1.46.5-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcom_err-1.46.5-7.el9.ppc64le.rpm
-  - name: libcomps
-    evr: 0:0.1.18-1.el9
-    checksum: sha256:f65b28d8babe6253b3a1dd28a3d34af46c76da1fdfda16ea5ab4c149ef7bf623
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 88094
-    sourcerpm: libcomps-0.1.18-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcomps-0.1.18-1.el9.ppc64le.rpm
-  - name: libcurl-minimal
-    evr: 0:7.76.1-31.el9_6.3
-    checksum: sha256:2415dfe2c1b06309a71c7ec07e0ef976bc5a95ee871585be1d6cd27ce04646f8
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 254398
-    sourcerpm: curl-7.76.1-31.el9_6.3.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcurl-minimal-7.76.1-31.el9_6.3.ppc64le.rpm
-  - name: libdb
-    evr: 0:5.3.28-57.el9_6
-    checksum: sha256:3c73512cfb5cff3477193e37e80fbd416449035f909998b7873bcade57aa242c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 837087
-    sourcerpm: libdb-5.3.28-57.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libdb-5.3.28-57.el9_6.ppc64le.rpm
-  - name: libdnf
-    evr: 0:0.69.0-13.el9
-    checksum: sha256:e6d61f79f450cb7305957699166de5134a3d4589e21559dbcbc04b4f6513db31
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 683588
-    sourcerpm: libdnf-0.69.0-13.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libdnf-0.69.0-13.el9.ppc64le.rpm
-  - name: libdnf-plugin-subscription-manager
-    evr: 0:1.29.45.1-1.el9_6
-    checksum: sha256:6f680dcf9290f81f894c1ea880fb1d45811f9c9a579d12303ebe8f9a605c03df
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 35106
-    sourcerpm: subscription-manager-1.29.45.1-1.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libdnf-plugin-subscription-manager-1.29.45.1-1.el9_6.ppc64le.rpm
-  - name: libeconf
-    evr: 0:0.4.1-4.el9
-    checksum: sha256:a3fbb9481c4d4f13cc1f1593a83f31fc27975b759fd01235b875d09973eeb102
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 32878
-    sourcerpm: libeconf-0.4.1-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libeconf-0.4.1-4.el9.ppc64le.rpm
-  - name: libedit
-    evr: 0:3.1-38.20210216cvs.el9
-    checksum: sha256:ce0039b9b7d363df74541da164ebccde85a40f083f5b55382325db6584bc693c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 121673
-    sourcerpm: libedit-3.1-38.20210216cvs.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libedit-3.1-38.20210216cvs.el9.ppc64le.rpm
-  - name: libevent
-    evr: 0:2.1.12-8.el9_4
-    checksum: sha256:bc6eb253e6cf0e06fa7270c029502e14ee70cb22c2ed86b15f2a9952ba2f375f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 287857
-    sourcerpm: libevent-2.1.12-8.el9_4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libevent-2.1.12-8.el9_4.ppc64le.rpm
-  - name: libfdisk
-    evr: 0:2.37.4-21.el9
-    checksum: sha256:966d0ccb94752aecca93368a9541e2dc2bb30db9f2cc6aeb6ab524e32b39b1bb
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 174570
-    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libfdisk-2.37.4-21.el9.ppc64le.rpm
-  - name: libffi
-    evr: 0:3.4.2-8.el9
-    checksum: sha256:c5042688cccb346b2bb0865410564d305a9b86e7618558354428ebc09ff689d8
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 40799
-    sourcerpm: libffi-3.4.2-8.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libffi-3.4.2-8.el9.ppc64le.rpm
-  - name: libgcc
-    evr: 0:11.5.0-5.el9_5
-    checksum: sha256:8c96e34373c8068f489b07f0e1dec9731b9d600d6125839b2367211c491ec01a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 78032
-    sourcerpm: gcc-11.5.0-5.el9_5.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libgcc-11.5.0-5.el9_5.ppc64le.rpm
-  - name: libgcrypt
-    evr: 0:1.10.0-11.el9
-    checksum: sha256:917a9fc0eca0405813697b4d830578c92b01c1dba766321bfa880a248b0c4d5e
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 612983
-    sourcerpm: libgcrypt-1.10.0-11.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libgcrypt-1.10.0-11.el9.ppc64le.rpm
-  - name: libgomp
-    evr: 0:11.5.0-5.el9_5
-    checksum: sha256:5d693c13bc37de1de427976bcc61375d5bbb5880c1ecef9d9db22c300cae8ab3
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 281190
-    sourcerpm: gcc-11.5.0-5.el9_5.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libgomp-11.5.0-5.el9_5.ppc64le.rpm
-  - name: libgpg-error
-    evr: 0:1.42-5.el9
-    checksum: sha256:2db222784b8d4183fd2704cffa9df4d7023ebd5dc51806fbdc30e8fa9123c5a5
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 234885
-    sourcerpm: libgpg-error-1.42-5.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libgpg-error-1.42-5.el9.ppc64le.rpm
-  - name: libidn2
-    evr: 0:2.3.0-7.el9
-    checksum: sha256:28a3da7752093735a9c0de6232bcb6c3d9910a90956891396712825b354bf7d5
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 110270
-    sourcerpm: libidn2-2.3.0-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libidn2-2.3.0-7.el9.ppc64le.rpm
-  - name: libksba
-    evr: 0:1.5.1-7.el9
-    checksum: sha256:7811870bfcc1665daaae2f088e737bc7d0c49a753c1db1cf5a4d9c2162f29cc9
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 177249
-    sourcerpm: libksba-1.5.1-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libksba-1.5.1-7.el9.ppc64le.rpm
-  - name: libmaxminddb
-    evr: 0:1.5.2-4.el9
-    checksum: sha256:d0d283e5c59e62a614ac30fce8196fd93646e1a051e3138dd07d8e6107964f86
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 38048
-    sourcerpm: libmaxminddb-1.5.2-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/libmaxminddb-1.5.2-4.el9.ppc64le.rpm
-  - name: libmnl
-    evr: 0:1.0.4-16.el9_4
-    checksum: sha256:3fd5f41ebe4c9ca119109ff8263189a63bddf9df1c509de44986e69d9b7be2b3
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 31302
-    sourcerpm: libmnl-1.0.4-16.el9_4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libmnl-1.0.4-16.el9_4.ppc64le.rpm
-  - name: libmodulemd
-    evr: 0:2.13.0-2.el9
-    checksum: sha256:6a866b9c4d4b48a3448c95d6b7a78352f40287cd167b2f484e7128638d32f9ab
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 232627
-    sourcerpm: libmodulemd-2.13.0-2.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libmodulemd-2.13.0-2.el9.ppc64le.rpm
-  - name: libmount
-    evr: 0:2.37.4-21.el9
-    checksum: sha256:63ad2d7727a60d7c392a6261b3e3c9f9e30ef9056636727b3169d8a53927f91a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 157123
-    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libmount-2.37.4-21.el9.ppc64le.rpm
-  - name: libnghttp2
-    evr: 0:1.43.0-6.el9
-    checksum: sha256:6f9c2190323d33ec5d9355965971a6d5423fb233d152f95b91a6e7b3b80ab584
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 85990
-    sourcerpm: nghttp2-1.43.0-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libnghttp2-1.43.0-6.el9.ppc64le.rpm
-  - name: libnl3
-    evr: 0:3.11.0-1.el9
-    checksum: sha256:3f75460b21f4bd370d1bbb39a0cf54b27279f7d45bcf65420bebd350eb9f100e
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 393979
-    sourcerpm: libnl3-3.11.0-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libnl3-3.11.0-1.el9.ppc64le.rpm
-  - name: libpsl
-    evr: 0:0.21.1-5.el9
-    checksum: sha256:dfdaff3aa507721d913aae308caa7b672a952e1d21485958daa749b2d1793fc3
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 69346
-    sourcerpm: libpsl-0.21.1-5.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libpsl-0.21.1-5.el9.ppc64le.rpm
-  - name: libpwquality
-    evr: 0:1.4.4-8.el9
-    checksum: sha256:0b13ff548b9b0be9f8d0271d90fa3673c081fbc22dc869ae4c37c68fa2a32c09
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 128350
-    sourcerpm: libpwquality-1.4.4-8.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libpwquality-1.4.4-8.el9.ppc64le.rpm
-  - name: librepo
-    evr: 0:1.14.5-2.el9
-    checksum: sha256:ae16f4d92e6521234841304156789a8fecf5de78d246628afd5f9d0af6e85605
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 98039
-    sourcerpm: librepo-1.14.5-2.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/librepo-1.14.5-2.el9.ppc64le.rpm
-  - name: libreport-filesystem
-    evr: 0:2.15.2-6.el9
-    checksum: sha256:7bebc8a5fc0f4be20a1dce94deccd2495196c34027e18a3a732a0f97b40c86bb
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 15553
-    sourcerpm: libreport-2.15.2-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libreport-filesystem-2.15.2-6.el9.noarch.rpm
-  - name: librhsm
-    evr: 0:0.0.3-9.el9
-    checksum: sha256:51e83b144d6f9188374a472ad35b14a68efa6f0e6e7f2ca3607134911851b423
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 37564
-    sourcerpm: librhsm-0.0.3-9.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/librhsm-0.0.3-9.el9.ppc64le.rpm
-  - name: libseccomp
-    evr: 0:2.5.2-2.el9
-    checksum: sha256:ef769ff2877361cbce88aac5e35091e9798c7cc23f91f12637b1a4229e056ea6
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 84378
-    sourcerpm: libseccomp-2.5.2-2.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libseccomp-2.5.2-2.el9.ppc64le.rpm
-  - name: libselinux
-    evr: 0:3.6-3.el9
-    checksum: sha256:ca29ae2f3e2ed004aafca74bd18a97b5e987688bac061f573a9ad9903d2ce23a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 102114
-    sourcerpm: libselinux-3.6-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libselinux-3.6-3.el9.ppc64le.rpm
-  - name: libselinux-utils
-    evr: 0:3.6-3.el9
-    checksum: sha256:e7817e5ab1c6a69683cc020e8e27770eaf8f67b5206726d1a20bfc2fa8bb6b1e
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 203090
-    sourcerpm: libselinux-3.6-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libselinux-utils-3.6-3.el9.ppc64le.rpm
-  - name: libsemanage
-    evr: 0:3.6-5.el9_6
-    checksum: sha256:fb48b9d444876b4517d441b63955b32ff022b27d99865384900912c55d84f808
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 136617
-    sourcerpm: libsemanage-3.6-5.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsemanage-3.6-5.el9_6.ppc64le.rpm
-  - name: libsepol
-    evr: 0:3.6-2.el9
-    checksum: sha256:ca09f44e8158c367d8de245702700ac9a39ada8d7c364bfe8109bd3831c5f0c2
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 375368
-    sourcerpm: libsepol-3.6-2.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsepol-3.6-2.el9.ppc64le.rpm
-  - name: libsigsegv
-    evr: 0:2.13-4.el9
-    checksum: sha256:9e67d1dd24a8ffa2366479c3c15691b530786ccee77e7c93090c192cce1e63b3
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 31522
-    sourcerpm: libsigsegv-2.13-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsigsegv-2.13-4.el9.ppc64le.rpm
-  - name: libsmartcols
-    evr: 0:2.37.4-21.el9
-    checksum: sha256:e89669ecb44ca1620f4016d9bc053f00bd174ac9358f22c6a661ae7cee169a79
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 72046
-    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsmartcols-2.37.4-21.el9.ppc64le.rpm
-  - name: libsolv
-    evr: 0:0.7.24-3.el9
-    checksum: sha256:0d611dad3670e24fa95492ae5c94d7e3bf90b6d59eb59f67b01a619b4683135b
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 479160
-    sourcerpm: libsolv-0.7.24-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsolv-0.7.24-3.el9.ppc64le.rpm
-  - name: libstdc++
-    evr: 0:11.5.0-5.el9_5
-    checksum: sha256:6b60a9d9525edbe9aa461de42844e2beaa7e3a3152d904a5c62cc5eeb129e3af
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 855950
-    sourcerpm: gcc-11.5.0-5.el9_5.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libstdc++-11.5.0-5.el9_5.ppc64le.rpm
-  - name: libtasn1
-    evr: 0:4.16.0-9.el9
-    checksum: sha256:05d77fc16cb5888d298a1d57d419da59894e60eed3220f674f74d50337db167f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 84469
-    sourcerpm: libtasn1-4.16.0-9.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libtasn1-4.16.0-9.el9.ppc64le.rpm
-  - name: libtirpc
-    evr: 0:1.3.3-9.el9
-    checksum: sha256:a2bfcdaf2d192dcae021e69c61a5783060ca3e247a0d4fd049336fa3bbd9033a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 112487
-    sourcerpm: libtirpc-1.3.3-9.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libtirpc-1.3.3-9.el9.ppc64le.rpm
-  - name: libunistring
-    evr: 0:0.9.10-15.el9
-    checksum: sha256:8ea5a350f1a29e412100e7b51967f440715f1cf8480a2ccae1a703806953486e
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 519115
-    sourcerpm: libunistring-0.9.10-15.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libunistring-0.9.10-15.el9.ppc64le.rpm
-  - name: libusbx
-    evr: 0:1.0.26-1.el9
-    checksum: sha256:93002ef1fc124871e86e4ca2d175a737ff226aa1bf9673a435e4d4c6e5689761
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 85724
-    sourcerpm: libusbx-1.0.26-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libusbx-1.0.26-1.el9.ppc64le.rpm
-  - name: libuser
-    evr: 0:0.63-16.el9
-    checksum: sha256:a30b1fe10d192d39adfa8547d3d9c1ca8f9a1a7d3a2ef2d2e2b190e1c026c7b0
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 434473
-    sourcerpm: libuser-0.63-16.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libuser-0.63-16.el9.ppc64le.rpm
-  - name: libutempter
-    evr: 0:1.2.1-6.el9
-    checksum: sha256:b62a3c29e31482fc21de315eaefa28f3e52f59396b0a33e6d1267822cabc1c67
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 30656
-    sourcerpm: libutempter-1.2.1-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libutempter-1.2.1-6.el9.ppc64le.rpm
-  - name: libuuid
-    evr: 0:2.37.4-21.el9
-    checksum: sha256:a53842d536a993fdf027b3e7f465b5c3b00c0fcc7ae297cc8d54757f834d94c4
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 32345
-    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libuuid-2.37.4-21.el9.ppc64le.rpm
-  - name: libuv
-    evr: 1:1.42.0-2.el9_4
-    checksum: sha256:74d081a0b46ad47b150a99d788d7d408939ea0ce20ed0b14b34d0e41f2b6fcad
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 163459
-    sourcerpm: libuv-1.42.0-2.el9_4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/libuv-1.42.0-2.el9_4.ppc64le.rpm
-  - name: libverto
-    evr: 0:0.3.2-3.el9
-    checksum: sha256:54ba79ab0122e9e427efa5b10e9c63dbb28e13c4698711fd5c5bde4e9d794a65
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 25896
-    sourcerpm: libverto-0.3.2-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libverto-0.3.2-3.el9.ppc64le.rpm
-  - name: libxcrypt
-    evr: 0:4.4.18-3.el9
-    checksum: sha256:c0bc93eea8ae33a88c33d7f4ac290a7c4fb844e591fb69a55e50dca8df8fbbff
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 136063
-    sourcerpm: libxcrypt-4.4.18-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libxcrypt-4.4.18-3.el9.ppc64le.rpm
-  - name: libxml2
-    evr: 0:2.9.13-12.el9_6.1
-    checksum: sha256:99dd3f772004c29cc138e14bec3d6f88d73e9dbea39dd9b6d9f5bb3c379ef0ad
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 841987
-    sourcerpm: libxml2-2.9.13-12.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libxml2-2.9.13-12.el9_6.1.ppc64le.rpm
-  - name: libyaml
-    evr: 0:0.2.5-7.el9
-    checksum: sha256:b7e4f6f72dd4c2dcabe4e8b60e321688f11bcf59fab585c1018d5578d0bcbad3
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 71983
-    sourcerpm: libyaml-0.2.5-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libyaml-0.2.5-7.el9.ppc64le.rpm
-  - name: libzstd
-    evr: 0:1.5.5-1.el9
-    checksum: sha256:c613b79b53a7d9b00bb33fac7971d412d8f9f9656436cdc8e451e4a805f53ee8
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 329280
-    sourcerpm: zstd-1.5.5-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libzstd-1.5.5-1.el9.ppc64le.rpm
-  - name: linuxptp
-    evr: 0:4.4-1.el9_6.4
-    checksum: sha256:c6daea7cff3fc66502cda503baa9db512a7d35015c9d0a82c90d73f456d14796
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 328651
-    sourcerpm: linuxptp-4.4-1.el9_6.4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/linuxptp-4.4-1.el9_6.4.ppc64le.rpm
-  - name: lmdb-libs
-    evr: 0:0.9.29-3.el9
-    checksum: sha256:f5263491ec5d618428fe2150012f8c0935b752c6f8f0ca6ca38f066ec698b798
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 74324
-    sourcerpm: lmdb-0.9.29-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/lmdb-libs-0.9.29-3.el9.ppc64le.rpm
-  - name: lsof
-    evr: 0:4.94.0-3.el9
-    checksum: sha256:65766acec9ff3e6c9a49b0b181a630ea19179f3042ae52e36f45d4680e1ec33c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 256814
-    sourcerpm: lsof-4.94.0-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/lsof-4.94.0-3.el9.ppc64le.rpm
-  - name: lua-libs
-    evr: 0:5.4.4-4.el9
-    checksum: sha256:5c301c0b57c154457144d7857dcedd4f37025129a9fe868a1c76c9b0461e8e07
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 152736
-    sourcerpm: lua-5.4.4-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/lua-libs-5.4.4-4.el9.ppc64le.rpm
-  - name: lz4-libs
-    evr: 0:1.9.3-5.el9
-    checksum: sha256:2a7ef3bd2571c62bf75f3bc1a9206f5715ddcb1cb77f561689de458a417e5914
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 90452
-    sourcerpm: lz4-1.9.3-5.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/lz4-libs-1.9.3-5.el9.ppc64le.rpm
-  - name: mpfr
-    evr: 0:4.1.0-7.el9
-    checksum: sha256:2b26e39f0eb248620c4ad20dff1690502c1912374b8ca7158d6d7eab33c27209
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 331631
-    sourcerpm: mpfr-4.1.0-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/m/mpfr-4.1.0-7.el9.ppc64le.rpm
-  - name: ncurses-base
-    evr: 0:6.2-10.20210508.el9_6.2
-    checksum: sha256:13491d7ce61e0c5ef82451936c68acf5d04dc437a624e0f74b89904bc0fbe330
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 97903
-    sourcerpm: ncurses-6.2-10.20210508.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/n/ncurses-base-6.2-10.20210508.el9_6.2.noarch.rpm
-  - name: ncurses-libs
-    evr: 0:6.2-10.20210508.el9_6.2
-    checksum: sha256:0b5be2584ef96966ea8d0b0cbb2efd0ff392710e8c93b55f999ea945dc68e232
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 379392
-    sourcerpm: ncurses-6.2-10.20210508.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/n/ncurses-libs-6.2-10.20210508.el9_6.2.ppc64le.rpm
-  - name: nettle
-    evr: 0:3.10.1-1.el9
-    checksum: sha256:c3901a9b78debab9287b1f884124d3f897b461faa385fe37c1e8aafdb54ea4b6
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 592348
-    sourcerpm: nettle-3.10.1-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/n/nettle-3.10.1-1.el9.ppc64le.rpm
-  - name: npth
-    evr: 0:1.6-8.el9
-    checksum: sha256:55296dd542e3e8fb28635157bfe643ae29afa06f5b3a55e48ff5edf6ceedd3c9
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 27410
-    sourcerpm: npth-1.6-8.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/n/npth-1.6-8.el9.ppc64le.rpm
-  - name: openldap
-    evr: 0:2.6.8-4.el9
-    checksum: sha256:8476e903e6a0ba08961f26a776bd5ae130771ce83edcbc9c57260a49e654c053
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 329998
-    sourcerpm: openldap-2.6.8-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/o/openldap-2.6.8-4.el9.ppc64le.rpm
-  - name: openssl
-    evr: 1:3.2.2-7.el9_6.2
-    checksum: sha256:ac32e6c1aa16f8e1601a63fcb0002468615a86c7efbd25895db848598579a01d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1408694
-    sourcerpm: openssl-3.2.2-7.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/o/openssl-3.2.2-7.el9_6.2.ppc64le.rpm
-  - name: openssl-fips-provider
-    evr: 0:3.0.7-6.el9_5
-    checksum: sha256:b73a8baa5f9ad63a9e5afa6c5b3d21c2a9c5d783f129350abb2b234bcf24f17d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 9614
-    sourcerpm: openssl-fips-provider-3.0.7-6.el9_5.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/o/openssl-fips-provider-3.0.7-6.el9_5.ppc64le.rpm
-  - name: openssl-libs
-    evr: 1:3.2.2-7.el9_6.2
-    checksum: sha256:7f5953957123a86adebef8bbff438023f5f5a3e3ef7888cd9f9335263c1fc377
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 2307234
-    sourcerpm: openssl-3.2.2-7.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/o/openssl-libs-3.2.2-7.el9_6.2.ppc64le.rpm
-  - name: p11-kit
-    evr: 0:0.25.3-3.el9_5
-    checksum: sha256:fd4240aac85927fc57c6cc5bc689149b3bf1b92b676064bfb23a6107a343310c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 547598
-    sourcerpm: p11-kit-0.25.3-3.el9_5.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/p11-kit-0.25.3-3.el9_5.ppc64le.rpm
-  - name: p11-kit-trust
-    evr: 0:0.25.3-3.el9_5
-    checksum: sha256:b42303b7d5d10b6303e8abaccbaa302df0bca5fdd9949e043aaf1c5b2a53254d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 161121
-    sourcerpm: p11-kit-0.25.3-3.el9_5.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/p11-kit-trust-0.25.3-3.el9_5.ppc64le.rpm
-  - name: pam
-    evr: 0:1.5.1-26.el9_6
-    checksum: sha256:93eb19dd21e5bb33d1d004c9e49e49d0049aca990074b8c6f4204e5af4c3c38e
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 677447
-    sourcerpm: pam-1.5.1-26.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pam-1.5.1-26.el9_6.ppc64le.rpm
-  - name: passwd
-    evr: 0:0.80-12.el9
-    checksum: sha256:74473432867351b269c58456d2de33ee01577b11e1db98dad8e47532179ff626
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 128855
-    sourcerpm: passwd-0.80-12.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/passwd-0.80-12.el9.ppc64le.rpm
-  - name: pciutils
-    evr: 0:3.7.0-7.el9
-    checksum: sha256:382214aed755471417775b365843ed26b1c7b5187fc0c26823291184900ac360
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 101575
-    sourcerpm: pciutils-3.7.0-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pciutils-3.7.0-7.el9.ppc64le.rpm
-  - name: pciutils-libs
-    evr: 0:3.7.0-7.el9
-    checksum: sha256:9a0beec6ba3330c889dda185da5c1c5d69e382a5aa35c586579290df5f857e55
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 43243
-    sourcerpm: pciutils-3.7.0-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pciutils-libs-3.7.0-7.el9.ppc64le.rpm
-  - name: pcre
-    evr: 0:8.44-4.el9
-    checksum: sha256:a9194f82f80f11599236c3acd4cd6faf0a4fd4aec302f44365847e6222499e65
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 208333
-    sourcerpm: pcre-8.44-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pcre-8.44-4.el9.ppc64le.rpm
-  - name: pcre2
-    evr: 0:10.40-6.el9
-    checksum: sha256:fcccf3d6981333ac0ac747ee143dae975381e02025ad2bc53e6aa7e0dc5fafb7
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 243057
-    sourcerpm: pcre2-10.40-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pcre2-10.40-6.el9.ppc64le.rpm
-  - name: pcre2-syntax
-    evr: 0:10.40-6.el9
-    checksum: sha256:d386b5e9b3a4b077b2ba143882e605750855dd3354f13c55fa12ed26908cb442
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 147926
-    sourcerpm: pcre2-10.40-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pcre2-syntax-10.40-6.el9.noarch.rpm
-  - name: policycoreutils
-    evr: 0:3.6-2.1.el9
-    checksum: sha256:a6fe4abb1aa92ea761b046298129ad6f38693675115794e028204b94443883a3
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 253170
-    sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/policycoreutils-3.6-2.1.el9.ppc64le.rpm
-  - name: popt
-    evr: 0:1.18-8.el9
-    checksum: sha256:f306d3dc7ae527041162c2f44e153dcd00826c8f79ef588437883c34abe12d9d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 74761
-    sourcerpm: popt-1.18-8.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/popt-1.18-8.el9.ppc64le.rpm
-  - name: procps-ng
-    evr: 0:3.3.17-14.el9
-    checksum: sha256:d76d17ceec32bdf37c72a8ff52582b202fff7b7a3514dc2102ce3fcb42ff1382
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 378421
-    sourcerpm: procps-ng-3.3.17-14.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/procps-ng-3.3.17-14.el9.ppc64le.rpm
-  - name: protobuf-c
-    evr: 0:1.3.3-12.el9
-    checksum: sha256:8417c1568b57812f1697f29d43c2a30999a852f420ad042b99005c353c098b42
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 42068
-    sourcerpm: protobuf-c-1.3.3-12.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/p/protobuf-c-1.3.3-12.el9.ppc64le.rpm
-  - name: psmisc
-    evr: 0:23.4-3.el9
-    checksum: sha256:b392d51437d0f8197d18b207d037da5af8d7d3bcdc218482d737c70a46416e81
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 257518
-    sourcerpm: psmisc-23.4-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/psmisc-23.4-3.el9.ppc64le.rpm
-  - name: publicsuffix-list-dafsa
-    evr: 0:20210518-3.el9
-    checksum: sha256:e6ec3390a736b085f403168c512a6b2b6f8e12a8fd5a4459f1c7dbbff2b67c33
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 60882
-    sourcerpm: publicsuffix-list-20210518-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/publicsuffix-list-dafsa-20210518-3.el9.noarch.rpm
-  - name: python-unversioned-command
-    evr: 0:3.9.21-2.el9_6.4
-    checksum: sha256:b2354fe1492c24103ba17e82d3c49a12071db513177b7fb8a8c6764adf65d18b
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 9047
-    sourcerpm: python3.9-3.9.21-2.el9_6.4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/p/python-unversioned-command-3.9.21-2.el9_6.4.noarch.rpm
-  - name: python3
-    evr: 0:3.9.21-2.el9_6.4
-    checksum: sha256:7bc2636f02d2caa1b3f34c83aec046f2aadbbf3f25a6ed1bca34104d6e1d1979
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 26127
-    sourcerpm: python3.9-3.9.21-2.el9_6.4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-3.9.21-2.el9_6.4.ppc64le.rpm
-  - name: python3-chardet
-    evr: 0:4.0.0-5.el9
-    checksum: sha256:49b0ab23d8436b6f0313cf69cd4992acd3b1ab3394753218cbd4d61dbbf5b2ae
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 248522
-    sourcerpm: python-chardet-4.0.0-5.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-chardet-4.0.0-5.el9.noarch.rpm
-  - name: python3-cloud-what
-    evr: 0:1.29.45.1-1.el9_6
-    checksum: sha256:4783af192dfcbe6c66e4c5210197fa682c75dfd4d43a146891e07a49563c499d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 55136
-    sourcerpm: subscription-manager-1.29.45.1-1.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-cloud-what-1.29.45.1-1.el9_6.ppc64le.rpm
-  - name: python3-dateutil
-    evr: 1:2.8.1-7.el9
-    checksum: sha256:d09386154d85f487aafcf2b88d5c3766f44684b0bf7df8ea35f8d6a45d994f16
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 312260
-    sourcerpm: python-dateutil-2.8.1-7.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-dateutil-2.8.1-7.el9.noarch.rpm
-  - name: python3-dbus
-    evr: 0:1.2.18-2.el9
-    checksum: sha256:a66f37a1817f021ce0a7b719ad0f95b3805fa3342a3fdf394e8c488f4d535b59
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 155753
-    sourcerpm: dbus-python-1.2.18-2.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-dbus-1.2.18-2.el9.ppc64le.rpm
-  - name: python3-decorator
-    evr: 0:4.4.2-6.el9
-    checksum: sha256:298a276622e42061af13cd50820ece993a463f657a6145cb957518c7b8765286
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 32068
-    sourcerpm: python-decorator-4.4.2-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-decorator-4.4.2-6.el9.noarch.rpm
-  - name: python3-dnf
-    evr: 0:4.14.0-25.el9
-    checksum: sha256:85bdaa101978e4cc1ade26a6c3d024e221e21ee035f4274ebb8ecaa7ef0cd706
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 480011
-    sourcerpm: dnf-4.14.0-25.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-dnf-4.14.0-25.el9.noarch.rpm
-  - name: python3-dnf-plugins-core
-    evr: 0:4.3.0-20.el9
-    checksum: sha256:c5dd87574e699b09d37d180de6101f2709af160cf73f20ae4811e6fe356e8b0e
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 274864
-    sourcerpm: dnf-plugins-core-4.3.0-20.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-dnf-plugins-core-4.3.0-20.el9.noarch.rpm
-  - name: python3-gobject-base
-    evr: 0:3.40.1-6.el9
-    checksum: sha256:093f830f4906f0b4fd973363f7574effd7e7158dfc9ec4bca944bababb992309
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 207899
-    sourcerpm: pygobject3-3.40.1-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-gobject-base-3.40.1-6.el9.ppc64le.rpm
-  - name: python3-gobject-base-noarch
-    evr: 0:3.40.1-6.el9
-    checksum: sha256:f17b28b2e02016e13f5ae88256315a2817ef229ca53e67c251afbd5e541e91ef
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 168699
-    sourcerpm: pygobject3-3.40.1-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-gobject-base-noarch-3.40.1-6.el9.noarch.rpm
-  - name: python3-gpg
-    evr: 0:1.15.1-6.el9
-    checksum: sha256:5f35749b63313c2c7c3314f33fd3996fc5dc3f39914327534d2feedf12b53001
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 300984
-    sourcerpm: gpgme-1.15.1-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-gpg-1.15.1-6.el9.ppc64le.rpm
-  - name: python3-hawkey
-    evr: 0:0.69.0-13.el9
-    checksum: sha256:be6d7d80b497e2b9662f51660a2a457a03e74aa709aab6425625066b626451f3
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 105806
-    sourcerpm: libdnf-0.69.0-13.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-hawkey-0.69.0-13.el9.ppc64le.rpm
-  - name: python3-idna
-    evr: 0:2.10-7.el9_4.1
-    checksum: sha256:af52887cccc937de789a399ba991cb49c5e98ab26742d017e2f58ed2d9eb5d0d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 108201
-    sourcerpm: python-idna-2.10-7.el9_4.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-idna-2.10-7.el9_4.1.noarch.rpm
-  - name: python3-iniparse
-    evr: 0:0.4-45.el9
-    checksum: sha256:2d963fbff4044e88673c52fb03cc11d9395dcc2a0c27a26844477bf6eb1e8160
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 51931
-    sourcerpm: python-iniparse-0.4-45.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-iniparse-0.4-45.el9.noarch.rpm
-  - name: python3-inotify
-    evr: 0:0.9.6-25.el9
-    checksum: sha256:219825121d761bf163e746f0ca424e4dfe071aece87c22ccd632abcf78ab4920
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 57334
-    sourcerpm: python-inotify-0.9.6-25.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-inotify-0.9.6-25.el9.noarch.rpm
-  - name: python3-libcomps
-    evr: 0:0.1.18-1.el9
-    checksum: sha256:2cedb9e0c0d99009ab231f92a08640328259a79859b9a45d2ea2cba02668544c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 57336
-    sourcerpm: libcomps-0.1.18-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-libcomps-0.1.18-1.el9.ppc64le.rpm
-  - name: python3-libdnf
-    evr: 0:0.69.0-13.el9
-    checksum: sha256:225e2a54eb11a2dfb4ea550175adfaacdeea0dffd080d591ef07560fdff0818a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 794367
-    sourcerpm: libdnf-0.69.0-13.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-libdnf-0.69.0-13.el9.ppc64le.rpm
-  - name: python3-librepo
-    evr: 0:1.14.5-2.el9
-    checksum: sha256:538635438e590457ef069d46d4bb40a4a0b72bf8f5b7c0f59c31dd6cc306f2a4
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 53099
-    sourcerpm: librepo-1.14.5-2.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-librepo-1.14.5-2.el9.ppc64le.rpm
-  - name: python3-libs
-    evr: 0:3.9.21-2.el9_6.4
-    checksum: sha256:519d31e2a7ef2d5b14565aefeed43c45bf4dc6ec6093672b083dd0014a871aac
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 8438925
-    sourcerpm: python3.9-3.9.21-2.el9_6.4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-libs-3.9.21-2.el9_6.4.ppc64le.rpm
-  - name: python3-pip-wheel
-    evr: 0:21.3.1-1.el9
-    checksum: sha256:75c46aab03898c66ce16be556432b71aed7efcedce02b9263339c14f57b4fdc0
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1193706
-    sourcerpm: python-pip-21.3.1-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-pip-wheel-21.3.1-1.el9.noarch.rpm
-  - name: python3-pyserial
-    evr: 0:3.4-12.el9
-    checksum: sha256:1a17cbe0a1a6667c8bb1e1bb954e5b5ed03879164325f0aa585de85816b5da3f
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 189287
-    sourcerpm: pyserial-3.4-12.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/p/python3-pyserial-3.4-12.el9.noarch.rpm
-  - name: python3-pysocks
-    evr: 0:1.7.1-12.el9
-    checksum: sha256:1e7586cb9918e6c365105d452b9efedfaf5bb7c80309c5d0151043da847dc15f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 39172
-    sourcerpm: python-pysocks-1.7.1-12.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-pysocks-1.7.1-12.el9.noarch.rpm
-  - name: python3-requests
-    evr: 0:2.25.1-10.el9_6
-    checksum: sha256:d8dc5b2edb7ed0eb14e3d41d126c68374354f4aaed82f87f14327af73ea2c1a1
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 129490
-    sourcerpm: python-requests-2.25.1-10.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-requests-2.25.1-10.el9_6.noarch.rpm
-  - name: python3-rpm
-    evr: 0:4.16.1.3-37.el9
-    checksum: sha256:4b558f80cf546c672740de43d9a73f498eb004cc9af06e4ae2d3903d26d483be
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 73727
-    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-rpm-4.16.1.3-37.el9.ppc64le.rpm
-  - name: python3-setuptools
-    evr: 0:53.0.0-13.el9_6.1
-    checksum: sha256:66ce16176d9c1b4d6db34aa579f2c1c26850ded0534c3ed26f67be8cc976e2f0
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 965161
-    sourcerpm: python-setuptools-53.0.0-13.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-setuptools-53.0.0-13.el9_6.1.noarch.rpm
-  - name: python3-setuptools-wheel
-    evr: 0:53.0.0-13.el9_6.1
-    checksum: sha256:99807cec6f3941b1ec963813a5eaf7cf7922690cda6b35cd0f1fe0a3bdc1459f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 479114
-    sourcerpm: python-setuptools-53.0.0-13.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-setuptools-wheel-53.0.0-13.el9_6.1.noarch.rpm
-  - name: python3-six
-    evr: 0:1.15.0-9.el9
-    checksum: sha256:76c760f7e4ed054d158a31ef7927130baf917703c80eda92b0202b613aa81ef2
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 41373
-    sourcerpm: python-six-1.15.0-9.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-six-1.15.0-9.el9.noarch.rpm
-  - name: python3-subscription-manager-rhsm
-    evr: 0:1.29.45.1-1.el9_6
-    checksum: sha256:f7e367b258bd13086e9e73bf0331e08d26e9ec48b1c6e854e4e045c67d05ea3b
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 142893
-    sourcerpm: subscription-manager-1.29.45.1-1.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-subscription-manager-rhsm-1.29.45.1-1.el9_6.ppc64le.rpm
-  - name: python3-systemd
-    evr: 0:234-19.el9
-    checksum: sha256:af1c89423ed6b7d549ed6e715f6baacb88227c216c99978292f91ffb9eb8d23c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 95639
-    sourcerpm: python-systemd-234-19.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-systemd-234-19.el9.ppc64le.rpm
-  - name: python3-urllib3
-    evr: 0:1.26.5-6.el9_6.1
-    checksum: sha256:da7470468327ad946f756bae7bb726942f47acab26769b5a3604aa9ea7e339b9
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 223069
-    sourcerpm: python-urllib3-1.26.5-6.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-urllib3-1.26.5-6.el9_6.1.noarch.rpm
-  - name: readline
-    evr: 0:8.1-4.el9
-    checksum: sha256:e346c16a0e4b617897f744fe448701cdc90202aecc61d5a40b9ed0986609cb25
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 236301
-    sourcerpm: readline-8.1-4.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/readline-8.1-4.el9.ppc64le.rpm
-  - name: redhat-release
-    evr: 0:9.6-0.1.el9
-    checksum: sha256:1f63183436cf44c469e0a14c5664ab1a050e570f9435dd5fd7481d214bb3d2a9
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 45208
-    sourcerpm: redhat-release-9.6-0.1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/redhat-release-9.6-0.1.el9.ppc64le.rpm
-  - name: rootfiles
-    evr: 0:8.1-34.el9
-    checksum: sha256:08c12f1aba5f52ec15cf575b436e6a712542f2c3fc82e396871bd68fb18da5f7
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 13200
-    sourcerpm: rootfiles-8.1-34.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rootfiles-8.1-34.el9.noarch.rpm
-  - name: rpm
-    evr: 0:4.16.1.3-37.el9
-    checksum: sha256:01ae911787da94e2a895bf34f10bdc13e01c6ce40da9333f25e664ffcc281e7a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 550411
-    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rpm-4.16.1.3-37.el9.ppc64le.rpm
-  - name: rpm-build-libs
-    evr: 0:4.16.1.3-37.el9
-    checksum: sha256:42ddd89956759a4fb107303e2f74a4fd1930a07271a1105bca0a0642ebfdfce8
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 100853
-    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rpm-build-libs-4.16.1.3-37.el9.ppc64le.rpm
-  - name: rpm-libs
-    evr: 0:4.16.1.3-37.el9
-    checksum: sha256:2f7a0732ca6ed52909216b18279bc73a6ae7e6f390cc917234fc5324de68ffe4
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 361533
-    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rpm-libs-4.16.1.3-37.el9.ppc64le.rpm
-  - name: rpm-sign-libs
-    evr: 0:4.16.1.3-37.el9
-    checksum: sha256:e5399d7b346910ca5397e8539d0e9e7e3e99d4bd51f35ed6fba8e087746ccdbe
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 22317
-    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rpm-sign-libs-4.16.1.3-37.el9.ppc64le.rpm
-  - name: rsync
-    evr: 0:3.2.5-3.el9
-    checksum: sha256:1fd8762ad73a60556c9808a5bf2a9d964965adec91c026ef27058266dc75e1f0
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 449938
-    sourcerpm: rsync-3.2.5-3.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rsync-3.2.5-3.el9.ppc64le.rpm
-  - name: sed
-    evr: 0:4.8-9.el9
-    checksum: sha256:afa65fcc13e68755b67a318737603ed72f9569669c51b858f3c04e99a9272c89
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 322393
-    sourcerpm: sed-4.8-9.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/sed-4.8-9.el9.ppc64le.rpm
-  - name: setup
-    evr: 0:2.13.7-10.el9
-    checksum: sha256:0891d395ce067121c28932534237ad1ce231f2bfa987411ad62e73a12d11eb6a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 153791
-    sourcerpm: setup-2.13.7-10.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/setup-2.13.7-10.el9.noarch.rpm
-  - name: shadow-utils
-    evr: 2:4.9-12.el9
-    checksum: sha256:6b099176192c9819712667442ef8f7123d6f7a4218ed8761312d85052145baa7
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 1280653
-    sourcerpm: shadow-utils-4.9-12.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/shadow-utils-4.9-12.el9.ppc64le.rpm
-  - name: socat
-    evr: 0:1.7.4.1-6.el9_6.1
-    checksum: sha256:93b2c5e9fb6987a6658763469ecce247fef2bed03a2b973249cf8134dda8a3c0
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 320029
-    sourcerpm: socat-1.7.4.1-6.el9_6.1.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/s/socat-1.7.4.1-6.el9_6.1.ppc64le.rpm
-  - name: sqlite-libs
-    evr: 0:3.34.1-8.el9_6
-    checksum: sha256:1caa3c9561e3c8c5c5226b0bee6a65653b0eebea23221205ccadb8432740514f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 721557
-    sourcerpm: sqlite-3.34.1-8.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/sqlite-libs-3.34.1-8.el9_6.ppc64le.rpm
-  - name: subscription-manager
-    evr: 0:1.29.45.1-1.el9_6
-    checksum: sha256:cb6c846f2b4ddb926d8c02f70e1e97859b43842dccff59c61710dc2af98b027d
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 917801
-    sourcerpm: subscription-manager-1.29.45.1-1.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/subscription-manager-1.29.45.1-1.el9_6.ppc64le.rpm
-  - name: subscription-manager-rhsm-certificates
-    evr: 0:20220623-1.el9
-    checksum: sha256:66c73c5e907040a6e67f70452a1c00ebc4d07cf4c7cf2e2b2795a8260795fb2a
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 22460
-    sourcerpm: subscription-manager-rhsm-certificates-20220623-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/subscription-manager-rhsm-certificates-20220623-1.el9.noarch.rpm
-  - name: synce4l
-    evr: 0:1.1.0-2.el9_4
-    checksum: sha256:4a66c463dbd88d0f9529e8cfb9923a435243cd96462d01ded68f79eb65119859
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 74393
-    sourcerpm: synce4l-1.1.0-2.el9_4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/s/synce4l-1.1.0-2.el9_4.ppc64le.rpm
-  - name: systemd
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:c78cded6640cf26a09c3642adda941d165d8bd89ff6ac4c4e67a3f6f1b2ab036
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 4331770
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-252-14.el9_2.7.ppc64le.rpm
-  - name: systemd-libs
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:6279ce3f290372c7bb98f829a52bcaa015fb7aef0296590504517c8efe1879f3
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 694184
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-libs-252-14.el9_2.7.ppc64le.rpm
-  - name: systemd-pam
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:6dc1afa360b023d33005a0b15f186e734530fc66ded48532e55f6757ce4efe63
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 275215
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-pam-252-14.el9_2.7.ppc64le.rpm
-  - name: systemd-rpm-macros
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:484cd6c2e16c561b0d8b900d06cf2ab2bbfd820c4f3cdf3988e7fba65f737684
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 40885
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__noarch__fd431d51/systemd-rpm-macros-252-14.el9_2.7.noarch.rpm
-  - name: systemd-udev
-    evr: 0:252-14.el9_2.7
-    checksum: sha256:c88b6dcfe8b5e2d11272ff34ea989689637578ebf2a4ffbb6674665c87638f88
-    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
-    size: 1851375
-    sourcerpm: systemd-252-14.el9_2.7.src.rpm
-    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-udev-252-14.el9_2.7.ppc64le.rpm
-  - name: tar
-    evr: 2:1.34-7.el9_6.2
-    checksum: sha256:849d24f91962732fae8dd82d6107f582ebfa6ed51e834e1b64e32c3a15f6b347
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 937441
-    sourcerpm: tar-1.34-7.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/t/tar-1.34-7.el9_6.2.ppc64le.rpm
-  - name: tpm2-tss
-    evr: 0:3.2.3-1.el9
-    checksum: sha256:eb7d009f2b9c12c0f64f89e98bba836c959e300f6daaa9c1923582c90bf1fd09
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 548711
-    sourcerpm: tpm2-tss-3.2.3-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/t/tpm2-tss-3.2.3-1.el9.ppc64le.rpm
-  - name: tzdata
-    evr: 0:2026a-1.el9_0
-    checksum: sha256:ae429e8acbacad17e1b65a4571fcbf85122925cabeb97d25a9699774c1c38bbd
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 926162
-    sourcerpm: tzdata-2026a-1.el9_0.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/t/tzdata-2026a-1.el9_0.noarch.rpm
-  - name: usermode
-    evr: 0:1.114-6.el9
-    checksum: sha256:0fc5161b8776523ddfeaedd3c57e08ae9a868e6f2c097ee139d0e944a65fd92c
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 198168
-    sourcerpm: usermode-1.114-6.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/u/usermode-1.114-6.el9.ppc64le.rpm
-  - name: util-linux
-    evr: 0:2.37.4-21.el9
-    checksum: sha256:768413a8cb1df625f0f092355493ddf456c3a491a107108cc165ad44695071cf
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 2428895
-    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/u/util-linux-2.37.4-21.el9.ppc64le.rpm
-  - name: util-linux-core
-    evr: 0:2.37.4-21.el9
-    checksum: sha256:14407b96054d10be6e5b6a7c8d167283caa6b821113bbc6872c4c90fd7da6b1f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 499376
-    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/u/util-linux-core-2.37.4-21.el9.ppc64le.rpm
-  - name: vim-minimal
-    evr: 2:8.2.2637-22.el9_6.2
-    checksum: sha256:5366629afa4cad61f31bbb290f8cf1875c910a8684881afd68c0cbae01000951
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 731349
-    sourcerpm: vim-8.2.2637-22.el9_6.2.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/v/vim-minimal-8.2.2637-22.el9_6.2.ppc64le.rpm
-  - name: virt-what
-    evr: 0:1.27-1.el9
-    checksum: sha256:349d3e5812d1956afed8d9c9f7544107715206bb031c67f5dd4570a20197ae56
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 44811
-    sourcerpm: virt-what-1.27-1.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/v/virt-what-1.27-1.el9.ppc64le.rpm
-  - name: wget
-    evr: 0:1.21.1-8.el9_4
-    checksum: sha256:f7b6d4ad741d4123fbb300693dca388a8eb4b7beaec37b064b72467fd894b2df
-    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
-    size: 833435
-    sourcerpm: wget-1.21.1-8.el9_4.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/w/wget-1.21.1-8.el9_4.ppc64le.rpm
-  - name: which
-    evr: 0:2.21-30.el9_6
-    checksum: sha256:6dcf1ccae75a8a0f1cc2888be5761249d05749b90906a6f9e88ece4feef892d2
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 43161
-    sourcerpm: which-2.21-30.el9_6.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/w/which-2.21-30.el9_6.ppc64le.rpm
-  - name: xz-libs
-    evr: 0:5.2.5-8.el9_0
-    checksum: sha256:4e67d1701dc3e5f23191fcbc72e01d48e3287dc32046db9514eb19b902dfc089
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 120233
-    sourcerpm: xz-5.2.5-8.el9_0.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/x/xz-libs-5.2.5-8.el9_0.ppc64le.rpm
-  - name: yum
-    evr: 0:4.14.0-25.el9
-    checksum: sha256:cf8b191674efee22dc2f01e8932a6edc26f9ec2fdcc1f1cbe303b06d1958d439
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 93904
-    sourcerpm: dnf-4.14.0-25.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/y/yum-4.14.0-25.el9.noarch.rpm
-  - name: zlib
-    evr: 0:1.2.11-40.el9
-    checksum: sha256:330a6c1a9e15d4118a4dbff5b5446f054e42a8286fbd85a416b8d30771d6db6f
-    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
-    size: 106130
-    sourcerpm: zlib-1.2.11-40.el9.src.rpm
-    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/z/zlib-1.2.11-40.el9.ppc64le.rpm
   module_metadata: []
 - arch: x86_64
   packages:
@@ -4279,6 +2701,13 @@ arches:
     size: 251967
     sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/baseos/os/Packages/p/policycoreutils-3.6-2.1.el9.x86_64.rpm
+  - name: policycoreutils-python-utils
+    evr: 0:3.6-2.1.el9
+    checksum: sha256:fcbe07b75cd10b0a2752d558a8b7750cb13b59473439701d8c568195f05c3805
+    repoid: rhel-9-for-x86_64-appstream-e4s-rpms__9_DOT_6
+    size: 82931
+    sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/appstream/os/Packages/p/policycoreutils-python-utils-3.6-2.1.el9.noarch.rpm
   - name: popt
     evr: 0:1.18-8.el9
     checksum: sha256:1649240d2a69e13d3b5ddc5c5e63c5d64a77930578a6bc4c3aca32f00423cd87
@@ -4769,4 +3198,1596 @@ arches:
     size: 95708
     sourcerpm: zlib-1.2.11-40.el9.src.rpm
     url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/x86_64/baseos/os/Packages/z/zlib-1.2.11-40.el9.x86_64.rpm
+  module_metadata: []
+- arch: ppc64le
+  packages:
+  - name: acl
+    evr: 0:2.3.1-4.el9
+    checksum: sha256:5abf618a32e0cfd20a2402b5b383e0d8055dd61c958bd1df066f5ab868358b63
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 79564
+    sourcerpm: acl-2.3.1-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/a/acl-2.3.1-4.el9.ppc64le.rpm
+  - name: alternatives
+    evr: 0:1.24-2.el9
+    checksum: sha256:ff47094c1f94e74225bffd2b93cd3b4690d1e20d098d35ecf2cccecd468f6f62
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 44269
+    sourcerpm: chkconfig-1.24-2.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/a/alternatives-1.24-2.el9.ppc64le.rpm
+  - name: audit-libs
+    evr: 0:3.1.5-4.el9
+    checksum: sha256:afc05fd65d046f162e4acd5ff9250798138736dcc151d4993b1f4e2684e81eb2
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 147214
+    sourcerpm: audit-3.1.5-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/a/audit-libs-3.1.5-4.el9.ppc64le.rpm
+  - name: basesystem
+    evr: 0:11-13.el9
+    checksum: sha256:f498b0813fa1a825d550e8e3a9e42255eabfa18e6fc96adfc6cc8fa7e16dd513
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 8229
+    sourcerpm: basesystem-11-13.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/b/basesystem-11-13.el9.noarch.rpm
+  - name: bash
+    evr: 0:5.1.8-9.el9
+    checksum: sha256:4ea13d08a909851376ff25b706c942eb3b66b0205e980aa4f9176e28ee1bae37
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1818376
+    sourcerpm: bash-5.1.8-9.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/b/bash-5.1.8-9.el9.ppc64le.rpm
+  - name: bind-libs
+    evr: 32:9.16.23-31.el9_6.2
+    checksum: sha256:5dcb6187939896db5a28b2c5269805b3d0926ead4520f2e6f4eef9668e9d482f
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 1420070
+    sourcerpm: bind-9.16.23-31.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/b/bind-libs-9.16.23-31.el9_6.2.ppc64le.rpm
+  - name: bind-license
+    evr: 32:9.16.23-31.el9_6.2
+    checksum: sha256:16db16dd3ace164a830afa3bae07c789ae11bcf7dab157061d105bb3456bd024
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 12512
+    sourcerpm: bind-9.16.23-31.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/b/bind-license-9.16.23-31.el9_6.2.noarch.rpm
+  - name: bind-utils
+    evr: 32:9.16.23-31.el9_6.2
+    checksum: sha256:ac01b7ca7f71947ba0abaeb1ebdc80e5509af96a08a82dda764c35f0577ced74
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 216811
+    sourcerpm: bind-9.16.23-31.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/b/bind-utils-9.16.23-31.el9_6.2.ppc64le.rpm
+  - name: bluez-libs
+    evr: 0:5.72-4.el9
+    checksum: sha256:4958b45a6c2a395e0c5c92a9fdbae39f9308df2e25709cc5e6461e6fc629f8b0
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 92901
+    sourcerpm: bluez-5.72-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/b/bluez-libs-5.72-4.el9.ppc64le.rpm
+  - name: bzip2-libs
+    evr: 0:1.0.8-10.el9_5
+    checksum: sha256:f1b07f02b34fe8d8ba24eed9afd874ced25f4da14eb1b0c804e47de1281fce49
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 47605
+    sourcerpm: bzip2-1.0.8-10.el9_5.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/b/bzip2-libs-1.0.8-10.el9_5.ppc64le.rpm
+  - name: ca-certificates
+    evr: 0:2025.2.80_v9.0.305-91.el9
+    checksum: sha256:0554bf65d573950e7d550a07bf7d0b3def85ca3b45a7fbde4cce7cadd9a476a7
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1072208
+    sourcerpm: ca-certificates-2025.2.80_v9.0.305-91.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/ca-certificates-2025.2.80_v9.0.305-91.el9.noarch.rpm
+  - name: chrony
+    evr: 0:4.6.1-1.el9
+    checksum: sha256:a6a54232bb4511ff9f1a8f4dbd821514d63e4541283f6a868c3c8aefdc9d325a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 377946
+    sourcerpm: chrony-4.6.1-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/chrony-4.6.1-1.el9.ppc64le.rpm
+  - name: coreutils-single
+    evr: 0:8.32-39.el9
+    checksum: sha256:f48836361c1770f00913d1605d91a638eb157ae92019f98b33f352dbe811fdc0
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 706953
+    sourcerpm: coreutils-8.32-39.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/coreutils-single-8.32-39.el9.ppc64le.rpm
+  - name: cracklib
+    evr: 0:2.9.6-27.el9
+    checksum: sha256:be3738f99a18e14c80b771e0bcc4e13d9d067f1a1bcefd9ffcdabdb5e03bf46a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 102420
+    sourcerpm: cracklib-2.9.6-27.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/cracklib-2.9.6-27.el9.ppc64le.rpm
+  - name: cracklib-dicts
+    evr: 0:2.9.6-27.el9
+    checksum: sha256:a5ae48064c709f448291de88bbf97427c65cc6a03179972496d27d4223bb6e96
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 3821001
+    sourcerpm: cracklib-2.9.6-27.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/cracklib-dicts-2.9.6-27.el9.ppc64le.rpm
+  - name: crypto-policies
+    evr: 0:20250128-1.git5269e22.el9
+    checksum: sha256:e3ca18b4805fe8624d7d884859c167c14f48a4a1565b75403bb7470e7132cc1a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 92144
+    sourcerpm: crypto-policies-20250128-1.git5269e22.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/crypto-policies-20250128-1.git5269e22.el9.noarch.rpm
+  - name: crypto-policies-scripts
+    evr: 0:20250128-1.git5269e22.el9
+    checksum: sha256:a5dcaf7174b134ab01a3b586cf883a31c1eb86cb252501e46a2ce5dc2f549fc2
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 103762
+    sourcerpm: crypto-policies-20250128-1.git5269e22.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/crypto-policies-scripts-20250128-1.git5269e22.el9.noarch.rpm
+  - name: cryptsetup-libs
+    evr: 0:2.7.2-3.el9_6.1
+    checksum: sha256:8d6e44ef05de390ede6c6f2e14002215fa27d4a1a5698ab181745cad48e3385c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 580292
+    sourcerpm: cryptsetup-2.7.2-3.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/cryptsetup-libs-2.7.2-3.el9_6.1.ppc64le.rpm
+  - name: curl-minimal
+    evr: 0:7.76.1-31.el9_6.3
+    checksum: sha256:1ee2aa1422a6ab4ed0d38cf25098bd3d1733808788e58d74d9a8ddfc68e8a97a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 131450
+    sourcerpm: curl-7.76.1-31.el9_6.3.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/curl-minimal-7.76.1-31.el9_6.3.ppc64le.rpm
+  - name: cyrus-sasl-lib
+    evr: 0:2.1.27-21.el9
+    checksum: sha256:982a47af9468cba2e570cf771fdf56bb9abb206fb6fcd2c7ce1ac55b031f08e1
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 887955
+    sourcerpm: cyrus-sasl-2.1.27-21.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/c/cyrus-sasl-lib-2.1.27-21.el9.ppc64le.rpm
+  - name: dbus
+    evr: 1:1.12.20-8.el9
+    checksum: sha256:2fc6ba643a8f1eb9d11987ed1b9c00ecefce1f4a4de2935676c4989d0f4574d6
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 8053
+    sourcerpm: dbus-1.12.20-8.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dbus-1.12.20-8.el9.ppc64le.rpm
+  - name: dbus-broker
+    evr: 0:28-7.el9
+    checksum: sha256:dfe710f3a07cd31fd144f439deaed0ef78b5ea65caecb754bc69959908191af7
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 192179
+    sourcerpm: dbus-broker-28-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dbus-broker-28-7.el9.ppc64le.rpm
+  - name: dbus-common
+    evr: 1:1.12.20-8.el9
+    checksum: sha256:298f1cada3cbcef6713098b9925694a0e30e8566f7a5bdbd72384520cf6c8360
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 18551
+    sourcerpm: dbus-1.12.20-8.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dbus-common-1.12.20-8.el9.noarch.rpm
+  - name: dbus-libs
+    evr: 1:1.12.20-8.el9
+    checksum: sha256:1487df64452e7753cba36345b62ff6ca4560469c21e97a4a73d476e6964dd0bd
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 175753
+    sourcerpm: dbus-1.12.20-8.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dbus-libs-1.12.20-8.el9.ppc64le.rpm
+  - name: dejavu-sans-fonts
+    evr: 0:2.37-18.el9
+    checksum: sha256:8aa78a3d2ca4135a8655894e18e3653a381115c26caf95359b367bad01c776bd
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1383421
+    sourcerpm: dejavu-fonts-2.37-18.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dejavu-sans-fonts-2.37-18.el9.noarch.rpm
+  - name: device-mapper
+    evr: 9:1.02.202-6.el9
+    checksum: sha256:45550a456c1c9d19ec73db15762e51507e560044951b3efeca276ef6d34b9ee3
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 149235
+    sourcerpm: lvm2-2.03.28-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/device-mapper-1.02.202-6.el9.ppc64le.rpm
+  - name: device-mapper-libs
+    evr: 9:1.02.202-6.el9
+    checksum: sha256:1ae00bc29daf4b192bdf6e3a6cd11cf3ad0e24755c23db8489a2b1813095a59f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 196904
+    sourcerpm: lvm2-2.03.28-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/device-mapper-libs-1.02.202-6.el9.ppc64le.rpm
+  - name: diffutils
+    evr: 0:3.7-12.el9
+    checksum: sha256:1e58188524109f7f021d2a4a7b7ac5ab9ecab60dba1b1a0defc950a0f3b91f64
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 426776
+    sourcerpm: diffutils-3.7-12.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/diffutils-3.7-12.el9.ppc64le.rpm
+  - name: dnf
+    evr: 0:4.14.0-25.el9
+    checksum: sha256:b13e385796f68e45acf995bf9faa38bbf23f87b56135245244b711b89c58b485
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 494210
+    sourcerpm: dnf-4.14.0-25.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dnf-4.14.0-25.el9.noarch.rpm
+  - name: dnf-data
+    evr: 0:4.14.0-25.el9
+    checksum: sha256:454a1fc58a480acc6d857081bc1de1f49d1491d0e04ccf2f24c191bc72708ad0
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 42867
+    sourcerpm: dnf-4.14.0-25.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/d/dnf-data-4.14.0-25.el9.noarch.rpm
+  - name: elfutils-default-yama-scope
+    evr: 0:0.192-6.el9_6
+    checksum: sha256:847f0cbedaef67673aadcd1bc5b8f6b9b8cb5e0cb6896c6586abe89829469c99
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 9980
+    sourcerpm: elfutils-0.192-6.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/elfutils-default-yama-scope-0.192-6.el9_6.noarch.rpm
+  - name: elfutils-libelf
+    evr: 0:0.192-6.el9_6
+    checksum: sha256:85513843257cb66dd03a8be99983102e84ac144eb4a733961de2bbb1d6c18d83
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 219709
+    sourcerpm: elfutils-0.192-6.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/elfutils-libelf-0.192-6.el9_6.ppc64le.rpm
+  - name: elfutils-libs
+    evr: 0:0.192-6.el9_6
+    checksum: sha256:b25aa368a04f0ba6826fd0f617e49b138c3aba962deb87ecb72ace5dec51950c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 308295
+    sourcerpm: elfutils-0.192-6.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/elfutils-libs-0.192-6.el9_6.ppc64le.rpm
+  - name: ethtool
+    evr: 2:6.11-1.el9
+    checksum: sha256:b3d1922f6f5f2b8e119037a95ab671ae45048a9b6c612d94d3912668bfa6785b
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 271436
+    sourcerpm: ethtool-6.11-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/ethtool-6.11-1.el9.ppc64le.rpm
+  - name: expat
+    evr: 0:2.5.0-5.el9_6.1
+    checksum: sha256:ff21486dd4a95c31d5eea61f1dc030e34186ea356a20a5540e2e6f68e79cc80d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 125399
+    sourcerpm: expat-2.5.0-5.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/e/expat-2.5.0-5.el9_6.1.ppc64le.rpm
+  - name: file-libs
+    evr: 0:5.39-16.el9
+    checksum: sha256:6a6546cf72e0808a5e093164d63d180656b16a2874467e05c2db6d60d86ec0e4
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 618014
+    sourcerpm: file-5.39-16.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/f/file-libs-5.39-16.el9.ppc64le.rpm
+  - name: filesystem
+    evr: 0:3.16-5.el9
+    checksum: sha256:e7d0bd8df20dfb2b499634c34ec966e1bd477a5d15f98373f56089ed0f387aca
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 5003944
+    sourcerpm: filesystem-3.16-5.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/f/filesystem-3.16-5.el9.ppc64le.rpm
+  - name: findutils
+    evr: 1:4.8.0-7.el9
+    checksum: sha256:d4662cea7b9ae75c86e6afa1c69b3047773acf7d4a6cf8b99e63355cde0e8de8
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 603076
+    sourcerpm: findutils-4.8.0-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/f/findutils-4.8.0-7.el9.ppc64le.rpm
+  - name: fonts-filesystem
+    evr: 1:2.0.5-7.el9.1
+    checksum: sha256:d4b490f97fec6df68d467e74eeac7f26210757973175d344d989804e4f1a3629
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 11459
+    sourcerpm: fonts-rpm-macros-2.0.5-7.el9.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/f/fonts-filesystem-2.0.5-7.el9.1.noarch.rpm
+  - name: fstrm
+    evr: 0:0.6.1-3.el9
+    checksum: sha256:765c79aded37f111d871ff4c84d60690d8a72409727f52a9b8256cf95186909f
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 32044
+    sourcerpm: fstrm-0.6.1-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/f/fstrm-0.6.1-3.el9.ppc64le.rpm
+  - name: gawk
+    evr: 0:5.1.0-6.el9
+    checksum: sha256:b0cc389ad0855900c79f2cfa525df8cbc663093056b0b5d29ec3e36a189b325e
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1064251
+    sourcerpm: gawk-5.1.0-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gawk-5.1.0-6.el9.ppc64le.rpm
+  - name: gdb-gdbserver
+    evr: 0:14.2-4.1.el9_6
+    checksum: sha256:5968831eb6458e2543c3d1de2d06d84a9669449a523278916efdfda7164b2805
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 331023
+    sourcerpm: gdb-14.2-4.1.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/g/gdb-gdbserver-14.2-4.1.el9_6.ppc64le.rpm
+  - name: gdbm-libs
+    evr: 1:1.23-1.el9
+    checksum: sha256:18bdea48a00d647410ad82fc2cd8da81124611b1b2dd21a5526ba7e433c52be0
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 65838
+    sourcerpm: gdbm-1.23-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gdbm-libs-1.23-1.el9.ppc64le.rpm
+  - name: glib2
+    evr: 0:2.68.4-16.el9_6.4
+    checksum: sha256:e89cc8c1bb87874dac9424b6bf325031fea0251ede71daf90968c992597e2e67
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 2882998
+    sourcerpm: glib2-2.68.4-16.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glib2-2.68.4-16.el9_6.4.ppc64le.rpm
+  - name: glibc
+    evr: 0:2.34-168.el9_6.24
+    checksum: sha256:48b1f0c3ce8551a3f587d05fd4d5ceb22b75d352f40ad356a611510b14d07097
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 2847060
+    sourcerpm: glibc-2.34-168.el9_6.24.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glibc-2.34-168.el9_6.24.ppc64le.rpm
+  - name: glibc-common
+    evr: 0:2.34-168.el9_6.24
+    checksum: sha256:5aaf88cc433ad9b7433345cb2e9dd414ac481c890bdbf93f59d18b759415b42e
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 325530
+    sourcerpm: glibc-2.34-168.el9_6.24.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glibc-common-2.34-168.el9_6.24.ppc64le.rpm
+  - name: glibc-langpack-en
+    evr: 0:2.34-168.el9_6.24
+    checksum: sha256:9b3fa94ffb6ea749c3a228028bfcc6487fd7fcd4a31447bd0663c21947cac180
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 670486
+    sourcerpm: glibc-2.34-168.el9_6.24.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glibc-langpack-en-2.34-168.el9_6.24.ppc64le.rpm
+  - name: glibc-minimal-langpack
+    evr: 0:2.34-168.el9_6.24
+    checksum: sha256:126d6c621157d222aff7939b3e2cff35c218ce618a332b2e4282b063d47500ad
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 17301
+    sourcerpm: glibc-2.34-168.el9_6.24.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/glibc-minimal-langpack-2.34-168.el9_6.24.ppc64le.rpm
+  - name: gmp
+    evr: 1:6.2.0-13.el9
+    checksum: sha256:aeaf0f125933153cc8fc9727dac28dade4c6a8ae146812c4445643dadd3a585c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 312805
+    sourcerpm: gmp-6.2.0-13.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gmp-6.2.0-13.el9.ppc64le.rpm
+  - name: gnupg2
+    evr: 0:2.3.3-4.el9_6.1
+    checksum: sha256:006e5f9acb61fe8ca5fce49aecbe94cb4f0289eaf100902b498616a0c3ddd6e6
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 2794134
+    sourcerpm: gnupg2-2.3.3-4.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gnupg2-2.3.3-4.el9_6.1.ppc64le.rpm
+  - name: gnutls
+    evr: 0:3.8.3-6.el9_6.3
+    checksum: sha256:56a88276c615ceb7473179e60eb91539a085e8dcfc34626a64f9918e2ff081db
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1119975
+    sourcerpm: gnutls-3.8.3-6.el9_6.3.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gnutls-3.8.3-6.el9_6.3.ppc64le.rpm
+  - name: gobject-introspection
+    evr: 0:1.68.0-11.el9
+    checksum: sha256:f6d3b106a7d6bdb217a128c9f4fc0f843fed5dca3a0bd262f10ecb988999cc84
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 265545
+    sourcerpm: gobject-introspection-1.68.0-11.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gobject-introspection-1.68.0-11.el9.ppc64le.rpm
+  - name: gpgme
+    evr: 0:1.15.1-6.el9
+    checksum: sha256:e1ddfa7fd6c16df9ccff370e4b303c58ab551848b7b8cca2cbd628db3ff48f81
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 235171
+    sourcerpm: gpgme-1.15.1-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gpgme-1.15.1-6.el9.ppc64le.rpm
+  - name: gpsd-minimal
+    evr: 1:3.25-4.el9_6.2
+    checksum: sha256:c2bd7cfa655945ca68f3ccb269b6644aab55215e6ebad70f999a73b21876660d
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 581330
+    sourcerpm: gpsd-minimal-3.25-4.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/g/gpsd-minimal-3.25-4.el9_6.2.ppc64le.rpm
+  - name: gpsd-minimal-clients
+    evr: 1:3.25-4.el9_6.2
+    checksum: sha256:812c96755712e9a7761bc05213246828f4a75ee414509d26d98bab674a47ad57
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 690720
+    sourcerpm: gpsd-minimal-3.25-4.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/g/gpsd-minimal-clients-3.25-4.el9_6.2.ppc64le.rpm
+  - name: grep
+    evr: 0:3.6-5.el9
+    checksum: sha256:3598703d7995b01b5b10f55ac65ce851e30f41d037e679bec4afa11a41846511
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 288035
+    sourcerpm: grep-3.6-5.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/grep-3.6-5.el9.ppc64le.rpm
+  - name: gzip
+    evr: 0:1.12-1.el9
+    checksum: sha256:55b983f08d8b2a0741b07f114cdba89a8ecb207064c001e90e4c76a13836d458
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 175705
+    sourcerpm: gzip-1.12-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/g/gzip-1.12-1.el9.ppc64le.rpm
+  - name: hostname
+    evr: 0:3.23-6.el9
+    checksum: sha256:175181bedfbbac0a7a0198495c284642607126cadbcb1116a561548448020a55
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 33820
+    sourcerpm: hostname-3.23-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/h/hostname-3.23-6.el9.ppc64le.rpm
+  - name: hwdata
+    evr: 0:0.348-9.18.el9
+    checksum: sha256:3f50d2d645126aab5407531cdfa813544c85c44d312bc19dcc3378460b9eb03d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1724460
+    sourcerpm: hwdata-0.348-9.18.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/h/hwdata-0.348-9.18.el9.noarch.rpm
+  - name: ima-evm-utils
+    evr: 0:1.5-3.el9
+    checksum: sha256:c9675afa76373b2ebbca634b96ddc7f6cc1d27156ac8ee7bc51522f688aca578
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 79108
+    sourcerpm: ima-evm-utils-1.5-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/i/ima-evm-utils-1.5-3.el9.ppc64le.rpm
+  - name: iproute
+    evr: 0:6.11.0-1.el9
+    checksum: sha256:656a818c9aa56792f4de982cf4e7bfa85acf35c35a62cfbad85b9e20d601cf0c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 963964
+    sourcerpm: iproute-6.11.0-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/i/iproute-6.11.0-1.el9.ppc64le.rpm
+  - name: json-c
+    evr: 0:0.14-11.el9
+    checksum: sha256:e8d46e2dfa41daf9d8fb8928008057db9eed5ac764f68d3ef54c051a124a2ea9
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 49418
+    sourcerpm: json-c-0.14-11.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/j/json-c-0.14-11.el9.ppc64le.rpm
+  - name: json-glib
+    evr: 0:1.6.6-1.el9
+    checksum: sha256:bc9a2e32e71b8579c3f3ddb6f0f2108279452331f8514e04126173c780c69243
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 173274
+    sourcerpm: json-glib-1.6.6-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/j/json-glib-1.6.6-1.el9.ppc64le.rpm
+  - name: kbd
+    evr: 0:2.4.0-11.el9
+    checksum: sha256:52033b9adf232f9018119eef0d2add6dc0ed9951cf735abe2220c2aca143182a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 428225
+    sourcerpm: kbd-2.4.0-11.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/kbd-2.4.0-11.el9.ppc64le.rpm
+  - name: kbd-legacy
+    evr: 0:2.4.0-8.el9
+    checksum: sha256:bc209b04e804557646e94d8efb32612a889425fa494165982e1a3dd8d98d027d
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 581484
+    sourcerpm: kbd-2.4.0-8.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/k/kbd-legacy-2.4.0-8.el9.noarch.rpm
+  - name: kbd-misc
+    evr: 0:2.4.0-11.el9
+    checksum: sha256:f698c807d4805c83b2dc8564427a7c4445d1c41a23d4bdb7988eba489e73932f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1739470
+    sourcerpm: kbd-2.4.0-11.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/kbd-misc-2.4.0-11.el9.noarch.rpm
+  - name: keyutils-libs
+    evr: 0:1.6.3-1.el9
+    checksum: sha256:6e45fee51e67239d8550789a53ab7ca562c605513afe0ff890786ae9fff8fac5
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 35505
+    sourcerpm: keyutils-1.6.3-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/keyutils-libs-1.6.3-1.el9.ppc64le.rpm
+  - name: kmod
+    evr: 0:28-10.el9
+    checksum: sha256:b2ad04f06f82864fd93ac6fd96fdedcaf90a498194b36b046e952ae8385e1b83
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 144897
+    sourcerpm: kmod-28-10.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/kmod-28-10.el9.ppc64le.rpm
+  - name: kmod-libs
+    evr: 0:28-10.el9
+    checksum: sha256:36662cf4a8490e7044db68a488c564c97a9fbf2b1f15ec8793d26633dabbddc8
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 74774
+    sourcerpm: kmod-28-10.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/kmod-libs-28-10.el9.ppc64le.rpm
+  - name: krb5-libs
+    evr: 0:1.21.1-8.el9_6
+    checksum: sha256:9c6267e1a0f91003624557e23515f267d9044ae9f95f9f5ae5bdc75844e196f1
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 866052
+    sourcerpm: krb5-1.21.1-8.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/k/krb5-libs-1.21.1-8.el9_6.ppc64le.rpm
+  - name: langpacks-core-en
+    evr: 0:3.0-16.el9
+    checksum: sha256:88f1d788f4e3324e450831e01e2d319b8336b0f4f9dcc297c9fd17560cbfe74f
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 10986
+    sourcerpm: langpacks-3.0-16.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/langpacks-core-en-3.0-16.el9.noarch.rpm
+  - name: langpacks-core-font-en
+    evr: 0:3.0-16.el9
+    checksum: sha256:3a0c754818904823c0772a0f8c69f39114b351930dbc1b568df2c4676cf527fc
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 10986
+    sourcerpm: langpacks-3.0-16.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/langpacks-core-font-en-3.0-16.el9.noarch.rpm
+  - name: langpacks-en
+    evr: 0:3.0-16.el9
+    checksum: sha256:559086733d1710325bf8ab631266d101214bafbc15e5d39f230609a616b1c04a
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 10939
+    sourcerpm: langpacks-3.0-16.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/langpacks-en-3.0-16.el9.noarch.rpm
+  - name: libacl
+    evr: 0:2.3.1-4.el9
+    checksum: sha256:3612c4b0b3abab058e19ff290b96147ccbbd8179317a8d51f9ed78958d982b4a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 26589
+    sourcerpm: acl-2.3.1-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libacl-2.3.1-4.el9.ppc64le.rpm
+  - name: libarchive
+    evr: 0:3.5.3-6.el9_6.1
+    checksum: sha256:66af0cea5dd60010981ce080b2325055310c889bf37931c6e1aeb2933f4ac2f9
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 464466
+    sourcerpm: libarchive-3.5.3-6.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libarchive-3.5.3-6.el9_6.1.ppc64le.rpm
+  - name: libassuan
+    evr: 0:2.5.5-3.el9
+    checksum: sha256:812482db276d6792f126ca46c802e30399b07335d8c847d1f3c518241ffe03c7
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 75672
+    sourcerpm: libassuan-2.5.5-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libassuan-2.5.5-3.el9.ppc64le.rpm
+  - name: libatomic
+    evr: 0:11.5.0-5.el9_5
+    checksum: sha256:599e48d6be7ac1d98cff4b11323d9a5d183d1898dd7e4505c025b4bfca45bb9b
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 29806
+    sourcerpm: gcc-11.5.0-5.el9_5.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libatomic-11.5.0-5.el9_5.ppc64le.rpm
+  - name: libattr
+    evr: 0:2.5.1-3.el9
+    checksum: sha256:a2398158adad2016fca3d0d2c272e027b8279020992a349664caf6a2299ec50b
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 21501
+    sourcerpm: attr-2.5.1-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libattr-2.5.1-3.el9.ppc64le.rpm
+  - name: libblkid
+    evr: 0:2.37.4-21.el9
+    checksum: sha256:a781641732ffb6535d5cbfbc0b78956bdd5878ec94f49ad11f0f688bc0e9fcba
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 128296
+    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libblkid-2.37.4-21.el9.ppc64le.rpm
+  - name: libbpf
+    evr: 2:1.5.0-1.el9
+    checksum: sha256:7480adb09dcbb0b1af8b47ac33f1e582e64ac7a9b25fe67b5f27c7e457c3afbe
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 225663
+    sourcerpm: libbpf-1.5.0-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libbpf-1.5.0-1.el9.ppc64le.rpm
+  - name: libcap
+    evr: 0:2.48-9.el9_2
+    checksum: sha256:06beaf8fd04840c2c962eb7effe14a9f41de575ba6135004d255b3af63109cea
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 80588
+    sourcerpm: libcap-2.48-9.el9_2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcap-2.48-9.el9_2.ppc64le.rpm
+  - name: libcap-ng
+    evr: 0:0.8.2-7.el9
+    checksum: sha256:2483f8a4b41d76f84939855b712cfa8a990254ac36fc590daa641b2c19b014eb
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 37600
+    sourcerpm: libcap-ng-0.8.2-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcap-ng-0.8.2-7.el9.ppc64le.rpm
+  - name: libcom_err
+    evr: 0:1.46.5-7.el9
+    checksum: sha256:9e5bc6d74d50887d4ae0245dd51a25981f151c87fe76b0a5bc196a79cbefce11
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 28844
+    sourcerpm: e2fsprogs-1.46.5-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcom_err-1.46.5-7.el9.ppc64le.rpm
+  - name: libcomps
+    evr: 0:0.1.18-1.el9
+    checksum: sha256:f65b28d8babe6253b3a1dd28a3d34af46c76da1fdfda16ea5ab4c149ef7bf623
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 88094
+    sourcerpm: libcomps-0.1.18-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcomps-0.1.18-1.el9.ppc64le.rpm
+  - name: libcurl-minimal
+    evr: 0:7.76.1-31.el9_6.3
+    checksum: sha256:2415dfe2c1b06309a71c7ec07e0ef976bc5a95ee871585be1d6cd27ce04646f8
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 254398
+    sourcerpm: curl-7.76.1-31.el9_6.3.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libcurl-minimal-7.76.1-31.el9_6.3.ppc64le.rpm
+  - name: libdb
+    evr: 0:5.3.28-57.el9_6
+    checksum: sha256:3c73512cfb5cff3477193e37e80fbd416449035f909998b7873bcade57aa242c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 837087
+    sourcerpm: libdb-5.3.28-57.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libdb-5.3.28-57.el9_6.ppc64le.rpm
+  - name: libdnf
+    evr: 0:0.69.0-13.el9
+    checksum: sha256:e6d61f79f450cb7305957699166de5134a3d4589e21559dbcbc04b4f6513db31
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 683588
+    sourcerpm: libdnf-0.69.0-13.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libdnf-0.69.0-13.el9.ppc64le.rpm
+  - name: libdnf-plugin-subscription-manager
+    evr: 0:1.29.45.1-1.el9_6
+    checksum: sha256:6f680dcf9290f81f894c1ea880fb1d45811f9c9a579d12303ebe8f9a605c03df
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 35106
+    sourcerpm: subscription-manager-1.29.45.1-1.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libdnf-plugin-subscription-manager-1.29.45.1-1.el9_6.ppc64le.rpm
+  - name: libeconf
+    evr: 0:0.4.1-4.el9
+    checksum: sha256:a3fbb9481c4d4f13cc1f1593a83f31fc27975b759fd01235b875d09973eeb102
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 32878
+    sourcerpm: libeconf-0.4.1-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libeconf-0.4.1-4.el9.ppc64le.rpm
+  - name: libedit
+    evr: 0:3.1-38.20210216cvs.el9
+    checksum: sha256:ce0039b9b7d363df74541da164ebccde85a40f083f5b55382325db6584bc693c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 121673
+    sourcerpm: libedit-3.1-38.20210216cvs.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libedit-3.1-38.20210216cvs.el9.ppc64le.rpm
+  - name: libevent
+    evr: 0:2.1.12-8.el9_4
+    checksum: sha256:bc6eb253e6cf0e06fa7270c029502e14ee70cb22c2ed86b15f2a9952ba2f375f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 287857
+    sourcerpm: libevent-2.1.12-8.el9_4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libevent-2.1.12-8.el9_4.ppc64le.rpm
+  - name: libfdisk
+    evr: 0:2.37.4-21.el9
+    checksum: sha256:966d0ccb94752aecca93368a9541e2dc2bb30db9f2cc6aeb6ab524e32b39b1bb
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 174570
+    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libfdisk-2.37.4-21.el9.ppc64le.rpm
+  - name: libffi
+    evr: 0:3.4.2-8.el9
+    checksum: sha256:c5042688cccb346b2bb0865410564d305a9b86e7618558354428ebc09ff689d8
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 40799
+    sourcerpm: libffi-3.4.2-8.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libffi-3.4.2-8.el9.ppc64le.rpm
+  - name: libgcc
+    evr: 0:11.5.0-5.el9_5
+    checksum: sha256:8c96e34373c8068f489b07f0e1dec9731b9d600d6125839b2367211c491ec01a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 78032
+    sourcerpm: gcc-11.5.0-5.el9_5.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libgcc-11.5.0-5.el9_5.ppc64le.rpm
+  - name: libgcrypt
+    evr: 0:1.10.0-11.el9
+    checksum: sha256:917a9fc0eca0405813697b4d830578c92b01c1dba766321bfa880a248b0c4d5e
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 612983
+    sourcerpm: libgcrypt-1.10.0-11.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libgcrypt-1.10.0-11.el9.ppc64le.rpm
+  - name: libgomp
+    evr: 0:11.5.0-5.el9_5
+    checksum: sha256:5d693c13bc37de1de427976bcc61375d5bbb5880c1ecef9d9db22c300cae8ab3
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 281190
+    sourcerpm: gcc-11.5.0-5.el9_5.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libgomp-11.5.0-5.el9_5.ppc64le.rpm
+  - name: libgpg-error
+    evr: 0:1.42-5.el9
+    checksum: sha256:2db222784b8d4183fd2704cffa9df4d7023ebd5dc51806fbdc30e8fa9123c5a5
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 234885
+    sourcerpm: libgpg-error-1.42-5.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libgpg-error-1.42-5.el9.ppc64le.rpm
+  - name: libidn2
+    evr: 0:2.3.0-7.el9
+    checksum: sha256:28a3da7752093735a9c0de6232bcb6c3d9910a90956891396712825b354bf7d5
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 110270
+    sourcerpm: libidn2-2.3.0-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libidn2-2.3.0-7.el9.ppc64le.rpm
+  - name: libksba
+    evr: 0:1.5.1-7.el9
+    checksum: sha256:7811870bfcc1665daaae2f088e737bc7d0c49a753c1db1cf5a4d9c2162f29cc9
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 177249
+    sourcerpm: libksba-1.5.1-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libksba-1.5.1-7.el9.ppc64le.rpm
+  - name: libmaxminddb
+    evr: 0:1.5.2-4.el9
+    checksum: sha256:d0d283e5c59e62a614ac30fce8196fd93646e1a051e3138dd07d8e6107964f86
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 38048
+    sourcerpm: libmaxminddb-1.5.2-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/libmaxminddb-1.5.2-4.el9.ppc64le.rpm
+  - name: libmnl
+    evr: 0:1.0.4-16.el9_4
+    checksum: sha256:3fd5f41ebe4c9ca119109ff8263189a63bddf9df1c509de44986e69d9b7be2b3
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 31302
+    sourcerpm: libmnl-1.0.4-16.el9_4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libmnl-1.0.4-16.el9_4.ppc64le.rpm
+  - name: libmodulemd
+    evr: 0:2.13.0-2.el9
+    checksum: sha256:6a866b9c4d4b48a3448c95d6b7a78352f40287cd167b2f484e7128638d32f9ab
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 232627
+    sourcerpm: libmodulemd-2.13.0-2.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libmodulemd-2.13.0-2.el9.ppc64le.rpm
+  - name: libmount
+    evr: 0:2.37.4-21.el9
+    checksum: sha256:63ad2d7727a60d7c392a6261b3e3c9f9e30ef9056636727b3169d8a53927f91a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 157123
+    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libmount-2.37.4-21.el9.ppc64le.rpm
+  - name: libnghttp2
+    evr: 0:1.43.0-6.el9
+    checksum: sha256:6f9c2190323d33ec5d9355965971a6d5423fb233d152f95b91a6e7b3b80ab584
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 85990
+    sourcerpm: nghttp2-1.43.0-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libnghttp2-1.43.0-6.el9.ppc64le.rpm
+  - name: libnl3
+    evr: 0:3.11.0-1.el9
+    checksum: sha256:3f75460b21f4bd370d1bbb39a0cf54b27279f7d45bcf65420bebd350eb9f100e
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 393979
+    sourcerpm: libnl3-3.11.0-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libnl3-3.11.0-1.el9.ppc64le.rpm
+  - name: libpsl
+    evr: 0:0.21.1-5.el9
+    checksum: sha256:dfdaff3aa507721d913aae308caa7b672a952e1d21485958daa749b2d1793fc3
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 69346
+    sourcerpm: libpsl-0.21.1-5.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libpsl-0.21.1-5.el9.ppc64le.rpm
+  - name: libpwquality
+    evr: 0:1.4.4-8.el9
+    checksum: sha256:0b13ff548b9b0be9f8d0271d90fa3673c081fbc22dc869ae4c37c68fa2a32c09
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 128350
+    sourcerpm: libpwquality-1.4.4-8.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libpwquality-1.4.4-8.el9.ppc64le.rpm
+  - name: librepo
+    evr: 0:1.14.5-2.el9
+    checksum: sha256:ae16f4d92e6521234841304156789a8fecf5de78d246628afd5f9d0af6e85605
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 98039
+    sourcerpm: librepo-1.14.5-2.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/librepo-1.14.5-2.el9.ppc64le.rpm
+  - name: libreport-filesystem
+    evr: 0:2.15.2-6.el9
+    checksum: sha256:7bebc8a5fc0f4be20a1dce94deccd2495196c34027e18a3a732a0f97b40c86bb
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 15553
+    sourcerpm: libreport-2.15.2-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libreport-filesystem-2.15.2-6.el9.noarch.rpm
+  - name: librhsm
+    evr: 0:0.0.3-9.el9
+    checksum: sha256:51e83b144d6f9188374a472ad35b14a68efa6f0e6e7f2ca3607134911851b423
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 37564
+    sourcerpm: librhsm-0.0.3-9.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/librhsm-0.0.3-9.el9.ppc64le.rpm
+  - name: libseccomp
+    evr: 0:2.5.2-2.el9
+    checksum: sha256:ef769ff2877361cbce88aac5e35091e9798c7cc23f91f12637b1a4229e056ea6
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 84378
+    sourcerpm: libseccomp-2.5.2-2.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libseccomp-2.5.2-2.el9.ppc64le.rpm
+  - name: libselinux
+    evr: 0:3.6-3.el9
+    checksum: sha256:ca29ae2f3e2ed004aafca74bd18a97b5e987688bac061f573a9ad9903d2ce23a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 102114
+    sourcerpm: libselinux-3.6-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libselinux-3.6-3.el9.ppc64le.rpm
+  - name: libselinux-utils
+    evr: 0:3.6-3.el9
+    checksum: sha256:e7817e5ab1c6a69683cc020e8e27770eaf8f67b5206726d1a20bfc2fa8bb6b1e
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 203090
+    sourcerpm: libselinux-3.6-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libselinux-utils-3.6-3.el9.ppc64le.rpm
+  - name: libsemanage
+    evr: 0:3.6-5.el9_6
+    checksum: sha256:fb48b9d444876b4517d441b63955b32ff022b27d99865384900912c55d84f808
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 136617
+    sourcerpm: libsemanage-3.6-5.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsemanage-3.6-5.el9_6.ppc64le.rpm
+  - name: libsepol
+    evr: 0:3.6-2.el9
+    checksum: sha256:ca09f44e8158c367d8de245702700ac9a39ada8d7c364bfe8109bd3831c5f0c2
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 375368
+    sourcerpm: libsepol-3.6-2.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsepol-3.6-2.el9.ppc64le.rpm
+  - name: libsigsegv
+    evr: 0:2.13-4.el9
+    checksum: sha256:9e67d1dd24a8ffa2366479c3c15691b530786ccee77e7c93090c192cce1e63b3
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 31522
+    sourcerpm: libsigsegv-2.13-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsigsegv-2.13-4.el9.ppc64le.rpm
+  - name: libsmartcols
+    evr: 0:2.37.4-21.el9
+    checksum: sha256:e89669ecb44ca1620f4016d9bc053f00bd174ac9358f22c6a661ae7cee169a79
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 72046
+    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsmartcols-2.37.4-21.el9.ppc64le.rpm
+  - name: libsolv
+    evr: 0:0.7.24-3.el9
+    checksum: sha256:0d611dad3670e24fa95492ae5c94d7e3bf90b6d59eb59f67b01a619b4683135b
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 479160
+    sourcerpm: libsolv-0.7.24-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libsolv-0.7.24-3.el9.ppc64le.rpm
+  - name: libstdc++
+    evr: 0:11.5.0-5.el9_5
+    checksum: sha256:6b60a9d9525edbe9aa461de42844e2beaa7e3a3152d904a5c62cc5eeb129e3af
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 855950
+    sourcerpm: gcc-11.5.0-5.el9_5.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libstdc++-11.5.0-5.el9_5.ppc64le.rpm
+  - name: libtasn1
+    evr: 0:4.16.0-9.el9
+    checksum: sha256:05d77fc16cb5888d298a1d57d419da59894e60eed3220f674f74d50337db167f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 84469
+    sourcerpm: libtasn1-4.16.0-9.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libtasn1-4.16.0-9.el9.ppc64le.rpm
+  - name: libtirpc
+    evr: 0:1.3.3-9.el9
+    checksum: sha256:a2bfcdaf2d192dcae021e69c61a5783060ca3e247a0d4fd049336fa3bbd9033a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 112487
+    sourcerpm: libtirpc-1.3.3-9.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libtirpc-1.3.3-9.el9.ppc64le.rpm
+  - name: libunistring
+    evr: 0:0.9.10-15.el9
+    checksum: sha256:8ea5a350f1a29e412100e7b51967f440715f1cf8480a2ccae1a703806953486e
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 519115
+    sourcerpm: libunistring-0.9.10-15.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libunistring-0.9.10-15.el9.ppc64le.rpm
+  - name: libusbx
+    evr: 0:1.0.26-1.el9
+    checksum: sha256:93002ef1fc124871e86e4ca2d175a737ff226aa1bf9673a435e4d4c6e5689761
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 85724
+    sourcerpm: libusbx-1.0.26-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libusbx-1.0.26-1.el9.ppc64le.rpm
+  - name: libuser
+    evr: 0:0.63-16.el9
+    checksum: sha256:a30b1fe10d192d39adfa8547d3d9c1ca8f9a1a7d3a2ef2d2e2b190e1c026c7b0
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 434473
+    sourcerpm: libuser-0.63-16.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libuser-0.63-16.el9.ppc64le.rpm
+  - name: libutempter
+    evr: 0:1.2.1-6.el9
+    checksum: sha256:b62a3c29e31482fc21de315eaefa28f3e52f59396b0a33e6d1267822cabc1c67
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 30656
+    sourcerpm: libutempter-1.2.1-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libutempter-1.2.1-6.el9.ppc64le.rpm
+  - name: libuuid
+    evr: 0:2.37.4-21.el9
+    checksum: sha256:a53842d536a993fdf027b3e7f465b5c3b00c0fcc7ae297cc8d54757f834d94c4
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 32345
+    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libuuid-2.37.4-21.el9.ppc64le.rpm
+  - name: libuv
+    evr: 1:1.42.0-2.el9_4
+    checksum: sha256:74d081a0b46ad47b150a99d788d7d408939ea0ce20ed0b14b34d0e41f2b6fcad
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 163459
+    sourcerpm: libuv-1.42.0-2.el9_4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/libuv-1.42.0-2.el9_4.ppc64le.rpm
+  - name: libverto
+    evr: 0:0.3.2-3.el9
+    checksum: sha256:54ba79ab0122e9e427efa5b10e9c63dbb28e13c4698711fd5c5bde4e9d794a65
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 25896
+    sourcerpm: libverto-0.3.2-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libverto-0.3.2-3.el9.ppc64le.rpm
+  - name: libxcrypt
+    evr: 0:4.4.18-3.el9
+    checksum: sha256:c0bc93eea8ae33a88c33d7f4ac290a7c4fb844e591fb69a55e50dca8df8fbbff
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 136063
+    sourcerpm: libxcrypt-4.4.18-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libxcrypt-4.4.18-3.el9.ppc64le.rpm
+  - name: libxml2
+    evr: 0:2.9.13-12.el9_6.1
+    checksum: sha256:99dd3f772004c29cc138e14bec3d6f88d73e9dbea39dd9b6d9f5bb3c379ef0ad
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 841987
+    sourcerpm: libxml2-2.9.13-12.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libxml2-2.9.13-12.el9_6.1.ppc64le.rpm
+  - name: libyaml
+    evr: 0:0.2.5-7.el9
+    checksum: sha256:b7e4f6f72dd4c2dcabe4e8b60e321688f11bcf59fab585c1018d5578d0bcbad3
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 71983
+    sourcerpm: libyaml-0.2.5-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libyaml-0.2.5-7.el9.ppc64le.rpm
+  - name: libzstd
+    evr: 0:1.5.5-1.el9
+    checksum: sha256:c613b79b53a7d9b00bb33fac7971d412d8f9f9656436cdc8e451e4a805f53ee8
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 329280
+    sourcerpm: zstd-1.5.5-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/libzstd-1.5.5-1.el9.ppc64le.rpm
+  - name: linuxptp
+    evr: 0:4.4-1.el9_6.4
+    checksum: sha256:c6daea7cff3fc66502cda503baa9db512a7d35015c9d0a82c90d73f456d14796
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 328651
+    sourcerpm: linuxptp-4.4-1.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/l/linuxptp-4.4-1.el9_6.4.ppc64le.rpm
+  - name: lmdb-libs
+    evr: 0:0.9.29-3.el9
+    checksum: sha256:f5263491ec5d618428fe2150012f8c0935b752c6f8f0ca6ca38f066ec698b798
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 74324
+    sourcerpm: lmdb-0.9.29-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/lmdb-libs-0.9.29-3.el9.ppc64le.rpm
+  - name: lsof
+    evr: 0:4.94.0-3.el9
+    checksum: sha256:65766acec9ff3e6c9a49b0b181a630ea19179f3042ae52e36f45d4680e1ec33c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 256814
+    sourcerpm: lsof-4.94.0-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/lsof-4.94.0-3.el9.ppc64le.rpm
+  - name: lua-libs
+    evr: 0:5.4.4-4.el9
+    checksum: sha256:5c301c0b57c154457144d7857dcedd4f37025129a9fe868a1c76c9b0461e8e07
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 152736
+    sourcerpm: lua-5.4.4-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/lua-libs-5.4.4-4.el9.ppc64le.rpm
+  - name: lz4-libs
+    evr: 0:1.9.3-5.el9
+    checksum: sha256:2a7ef3bd2571c62bf75f3bc1a9206f5715ddcb1cb77f561689de458a417e5914
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 90452
+    sourcerpm: lz4-1.9.3-5.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/l/lz4-libs-1.9.3-5.el9.ppc64le.rpm
+  - name: mpfr
+    evr: 0:4.1.0-7.el9
+    checksum: sha256:2b26e39f0eb248620c4ad20dff1690502c1912374b8ca7158d6d7eab33c27209
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 331631
+    sourcerpm: mpfr-4.1.0-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/m/mpfr-4.1.0-7.el9.ppc64le.rpm
+  - name: ncurses-base
+    evr: 0:6.2-10.20210508.el9_6.2
+    checksum: sha256:13491d7ce61e0c5ef82451936c68acf5d04dc437a624e0f74b89904bc0fbe330
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 97903
+    sourcerpm: ncurses-6.2-10.20210508.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/n/ncurses-base-6.2-10.20210508.el9_6.2.noarch.rpm
+  - name: ncurses-libs
+    evr: 0:6.2-10.20210508.el9_6.2
+    checksum: sha256:0b5be2584ef96966ea8d0b0cbb2efd0ff392710e8c93b55f999ea945dc68e232
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 379392
+    sourcerpm: ncurses-6.2-10.20210508.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/n/ncurses-libs-6.2-10.20210508.el9_6.2.ppc64le.rpm
+  - name: nettle
+    evr: 0:3.10.1-1.el9
+    checksum: sha256:c3901a9b78debab9287b1f884124d3f897b461faa385fe37c1e8aafdb54ea4b6
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 592348
+    sourcerpm: nettle-3.10.1-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/n/nettle-3.10.1-1.el9.ppc64le.rpm
+  - name: npth
+    evr: 0:1.6-8.el9
+    checksum: sha256:55296dd542e3e8fb28635157bfe643ae29afa06f5b3a55e48ff5edf6ceedd3c9
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 27410
+    sourcerpm: npth-1.6-8.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/n/npth-1.6-8.el9.ppc64le.rpm
+  - name: openldap
+    evr: 0:2.6.8-4.el9
+    checksum: sha256:8476e903e6a0ba08961f26a776bd5ae130771ce83edcbc9c57260a49e654c053
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 329998
+    sourcerpm: openldap-2.6.8-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/o/openldap-2.6.8-4.el9.ppc64le.rpm
+  - name: openssl
+    evr: 1:3.2.2-7.el9_6.2
+    checksum: sha256:ac32e6c1aa16f8e1601a63fcb0002468615a86c7efbd25895db848598579a01d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1408694
+    sourcerpm: openssl-3.2.2-7.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/o/openssl-3.2.2-7.el9_6.2.ppc64le.rpm
+  - name: openssl-fips-provider
+    evr: 0:3.0.7-6.el9_5
+    checksum: sha256:b73a8baa5f9ad63a9e5afa6c5b3d21c2a9c5d783f129350abb2b234bcf24f17d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 9614
+    sourcerpm: openssl-fips-provider-3.0.7-6.el9_5.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/o/openssl-fips-provider-3.0.7-6.el9_5.ppc64le.rpm
+  - name: openssl-libs
+    evr: 1:3.2.2-7.el9_6.2
+    checksum: sha256:7f5953957123a86adebef8bbff438023f5f5a3e3ef7888cd9f9335263c1fc377
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 2307234
+    sourcerpm: openssl-3.2.2-7.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/o/openssl-libs-3.2.2-7.el9_6.2.ppc64le.rpm
+  - name: p11-kit
+    evr: 0:0.25.3-3.el9_5
+    checksum: sha256:fd4240aac85927fc57c6cc5bc689149b3bf1b92b676064bfb23a6107a343310c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 547598
+    sourcerpm: p11-kit-0.25.3-3.el9_5.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/p11-kit-0.25.3-3.el9_5.ppc64le.rpm
+  - name: p11-kit-trust
+    evr: 0:0.25.3-3.el9_5
+    checksum: sha256:b42303b7d5d10b6303e8abaccbaa302df0bca5fdd9949e043aaf1c5b2a53254d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 161121
+    sourcerpm: p11-kit-0.25.3-3.el9_5.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/p11-kit-trust-0.25.3-3.el9_5.ppc64le.rpm
+  - name: pam
+    evr: 0:1.5.1-26.el9_6
+    checksum: sha256:93eb19dd21e5bb33d1d004c9e49e49d0049aca990074b8c6f4204e5af4c3c38e
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 677447
+    sourcerpm: pam-1.5.1-26.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pam-1.5.1-26.el9_6.ppc64le.rpm
+  - name: passwd
+    evr: 0:0.80-12.el9
+    checksum: sha256:74473432867351b269c58456d2de33ee01577b11e1db98dad8e47532179ff626
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 128855
+    sourcerpm: passwd-0.80-12.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/passwd-0.80-12.el9.ppc64le.rpm
+  - name: pciutils
+    evr: 0:3.7.0-7.el9
+    checksum: sha256:382214aed755471417775b365843ed26b1c7b5187fc0c26823291184900ac360
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 101575
+    sourcerpm: pciutils-3.7.0-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pciutils-3.7.0-7.el9.ppc64le.rpm
+  - name: pciutils-libs
+    evr: 0:3.7.0-7.el9
+    checksum: sha256:9a0beec6ba3330c889dda185da5c1c5d69e382a5aa35c586579290df5f857e55
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 43243
+    sourcerpm: pciutils-3.7.0-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pciutils-libs-3.7.0-7.el9.ppc64le.rpm
+  - name: pcre
+    evr: 0:8.44-4.el9
+    checksum: sha256:a9194f82f80f11599236c3acd4cd6faf0a4fd4aec302f44365847e6222499e65
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 208333
+    sourcerpm: pcre-8.44-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pcre-8.44-4.el9.ppc64le.rpm
+  - name: pcre2
+    evr: 0:10.40-6.el9
+    checksum: sha256:fcccf3d6981333ac0ac747ee143dae975381e02025ad2bc53e6aa7e0dc5fafb7
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 243057
+    sourcerpm: pcre2-10.40-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pcre2-10.40-6.el9.ppc64le.rpm
+  - name: pcre2-syntax
+    evr: 0:10.40-6.el9
+    checksum: sha256:d386b5e9b3a4b077b2ba143882e605750855dd3354f13c55fa12ed26908cb442
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 147926
+    sourcerpm: pcre2-10.40-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/pcre2-syntax-10.40-6.el9.noarch.rpm
+  - name: policycoreutils
+    evr: 0:3.6-2.1.el9
+    checksum: sha256:a6fe4abb1aa92ea761b046298129ad6f38693675115794e028204b94443883a3
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 253170
+    sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/policycoreutils-3.6-2.1.el9.ppc64le.rpm
+  - name: policycoreutils-python-utils
+    evr: 0:3.6-2.1.el9
+    checksum: sha256:fcbe07b75cd10b0a2752d558a8b7750cb13b59473439701d8c568195f05c3805
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 82931
+    sourcerpm: policycoreutils-3.6-2.1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/p/policycoreutils-python-utils-3.6-2.1.el9.noarch.rpm
+  - name: popt
+    evr: 0:1.18-8.el9
+    checksum: sha256:f306d3dc7ae527041162c2f44e153dcd00826c8f79ef588437883c34abe12d9d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 74761
+    sourcerpm: popt-1.18-8.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/popt-1.18-8.el9.ppc64le.rpm
+  - name: procps-ng
+    evr: 0:3.3.17-14.el9
+    checksum: sha256:d76d17ceec32bdf37c72a8ff52582b202fff7b7a3514dc2102ce3fcb42ff1382
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 378421
+    sourcerpm: procps-ng-3.3.17-14.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/procps-ng-3.3.17-14.el9.ppc64le.rpm
+  - name: protobuf-c
+    evr: 0:1.3.3-12.el9
+    checksum: sha256:8417c1568b57812f1697f29d43c2a30999a852f420ad042b99005c353c098b42
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 42068
+    sourcerpm: protobuf-c-1.3.3-12.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/p/protobuf-c-1.3.3-12.el9.ppc64le.rpm
+  - name: psmisc
+    evr: 0:23.4-3.el9
+    checksum: sha256:b392d51437d0f8197d18b207d037da5af8d7d3bcdc218482d737c70a46416e81
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 257518
+    sourcerpm: psmisc-23.4-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/psmisc-23.4-3.el9.ppc64le.rpm
+  - name: publicsuffix-list-dafsa
+    evr: 0:20210518-3.el9
+    checksum: sha256:e6ec3390a736b085f403168c512a6b2b6f8e12a8fd5a4459f1c7dbbff2b67c33
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 60882
+    sourcerpm: publicsuffix-list-20210518-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/publicsuffix-list-dafsa-20210518-3.el9.noarch.rpm
+  - name: python-unversioned-command
+    evr: 0:3.9.21-2.el9_6.4
+    checksum: sha256:b2354fe1492c24103ba17e82d3c49a12071db513177b7fb8a8c6764adf65d18b
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 9047
+    sourcerpm: python3.9-3.9.21-2.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/p/python-unversioned-command-3.9.21-2.el9_6.4.noarch.rpm
+  - name: python3
+    evr: 0:3.9.21-2.el9_6.4
+    checksum: sha256:7bc2636f02d2caa1b3f34c83aec046f2aadbbf3f25a6ed1bca34104d6e1d1979
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 26127
+    sourcerpm: python3.9-3.9.21-2.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-3.9.21-2.el9_6.4.ppc64le.rpm
+  - name: python3-chardet
+    evr: 0:4.0.0-5.el9
+    checksum: sha256:49b0ab23d8436b6f0313cf69cd4992acd3b1ab3394753218cbd4d61dbbf5b2ae
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 248522
+    sourcerpm: python-chardet-4.0.0-5.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-chardet-4.0.0-5.el9.noarch.rpm
+  - name: python3-cloud-what
+    evr: 0:1.29.45.1-1.el9_6
+    checksum: sha256:4783af192dfcbe6c66e4c5210197fa682c75dfd4d43a146891e07a49563c499d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 55136
+    sourcerpm: subscription-manager-1.29.45.1-1.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-cloud-what-1.29.45.1-1.el9_6.ppc64le.rpm
+  - name: python3-dateutil
+    evr: 1:2.8.1-7.el9
+    checksum: sha256:d09386154d85f487aafcf2b88d5c3766f44684b0bf7df8ea35f8d6a45d994f16
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 312260
+    sourcerpm: python-dateutil-2.8.1-7.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-dateutil-2.8.1-7.el9.noarch.rpm
+  - name: python3-dbus
+    evr: 0:1.2.18-2.el9
+    checksum: sha256:a66f37a1817f021ce0a7b719ad0f95b3805fa3342a3fdf394e8c488f4d535b59
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 155753
+    sourcerpm: dbus-python-1.2.18-2.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-dbus-1.2.18-2.el9.ppc64le.rpm
+  - name: python3-decorator
+    evr: 0:4.4.2-6.el9
+    checksum: sha256:298a276622e42061af13cd50820ece993a463f657a6145cb957518c7b8765286
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 32068
+    sourcerpm: python-decorator-4.4.2-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-decorator-4.4.2-6.el9.noarch.rpm
+  - name: python3-dnf
+    evr: 0:4.14.0-25.el9
+    checksum: sha256:85bdaa101978e4cc1ade26a6c3d024e221e21ee035f4274ebb8ecaa7ef0cd706
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 480011
+    sourcerpm: dnf-4.14.0-25.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-dnf-4.14.0-25.el9.noarch.rpm
+  - name: python3-dnf-plugins-core
+    evr: 0:4.3.0-20.el9
+    checksum: sha256:c5dd87574e699b09d37d180de6101f2709af160cf73f20ae4811e6fe356e8b0e
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 274864
+    sourcerpm: dnf-plugins-core-4.3.0-20.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-dnf-plugins-core-4.3.0-20.el9.noarch.rpm
+  - name: python3-gobject-base
+    evr: 0:3.40.1-6.el9
+    checksum: sha256:093f830f4906f0b4fd973363f7574effd7e7158dfc9ec4bca944bababb992309
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 207899
+    sourcerpm: pygobject3-3.40.1-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-gobject-base-3.40.1-6.el9.ppc64le.rpm
+  - name: python3-gobject-base-noarch
+    evr: 0:3.40.1-6.el9
+    checksum: sha256:f17b28b2e02016e13f5ae88256315a2817ef229ca53e67c251afbd5e541e91ef
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 168699
+    sourcerpm: pygobject3-3.40.1-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-gobject-base-noarch-3.40.1-6.el9.noarch.rpm
+  - name: python3-gpg
+    evr: 0:1.15.1-6.el9
+    checksum: sha256:5f35749b63313c2c7c3314f33fd3996fc5dc3f39914327534d2feedf12b53001
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 300984
+    sourcerpm: gpgme-1.15.1-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-gpg-1.15.1-6.el9.ppc64le.rpm
+  - name: python3-hawkey
+    evr: 0:0.69.0-13.el9
+    checksum: sha256:be6d7d80b497e2b9662f51660a2a457a03e74aa709aab6425625066b626451f3
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 105806
+    sourcerpm: libdnf-0.69.0-13.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-hawkey-0.69.0-13.el9.ppc64le.rpm
+  - name: python3-idna
+    evr: 0:2.10-7.el9_4.1
+    checksum: sha256:af52887cccc937de789a399ba991cb49c5e98ab26742d017e2f58ed2d9eb5d0d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 108201
+    sourcerpm: python-idna-2.10-7.el9_4.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-idna-2.10-7.el9_4.1.noarch.rpm
+  - name: python3-iniparse
+    evr: 0:0.4-45.el9
+    checksum: sha256:2d963fbff4044e88673c52fb03cc11d9395dcc2a0c27a26844477bf6eb1e8160
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 51931
+    sourcerpm: python-iniparse-0.4-45.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-iniparse-0.4-45.el9.noarch.rpm
+  - name: python3-inotify
+    evr: 0:0.9.6-25.el9
+    checksum: sha256:219825121d761bf163e746f0ca424e4dfe071aece87c22ccd632abcf78ab4920
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 57334
+    sourcerpm: python-inotify-0.9.6-25.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-inotify-0.9.6-25.el9.noarch.rpm
+  - name: python3-libcomps
+    evr: 0:0.1.18-1.el9
+    checksum: sha256:2cedb9e0c0d99009ab231f92a08640328259a79859b9a45d2ea2cba02668544c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 57336
+    sourcerpm: libcomps-0.1.18-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-libcomps-0.1.18-1.el9.ppc64le.rpm
+  - name: python3-libdnf
+    evr: 0:0.69.0-13.el9
+    checksum: sha256:225e2a54eb11a2dfb4ea550175adfaacdeea0dffd080d591ef07560fdff0818a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 794367
+    sourcerpm: libdnf-0.69.0-13.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-libdnf-0.69.0-13.el9.ppc64le.rpm
+  - name: python3-librepo
+    evr: 0:1.14.5-2.el9
+    checksum: sha256:538635438e590457ef069d46d4bb40a4a0b72bf8f5b7c0f59c31dd6cc306f2a4
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 53099
+    sourcerpm: librepo-1.14.5-2.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-librepo-1.14.5-2.el9.ppc64le.rpm
+  - name: python3-libs
+    evr: 0:3.9.21-2.el9_6.4
+    checksum: sha256:519d31e2a7ef2d5b14565aefeed43c45bf4dc6ec6093672b083dd0014a871aac
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 8438925
+    sourcerpm: python3.9-3.9.21-2.el9_6.4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-libs-3.9.21-2.el9_6.4.ppc64le.rpm
+  - name: python3-pip-wheel
+    evr: 0:21.3.1-1.el9
+    checksum: sha256:75c46aab03898c66ce16be556432b71aed7efcedce02b9263339c14f57b4fdc0
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1193706
+    sourcerpm: python-pip-21.3.1-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-pip-wheel-21.3.1-1.el9.noarch.rpm
+  - name: python3-pyserial
+    evr: 0:3.4-12.el9
+    checksum: sha256:1a17cbe0a1a6667c8bb1e1bb954e5b5ed03879164325f0aa585de85816b5da3f
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 189287
+    sourcerpm: pyserial-3.4-12.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/p/python3-pyserial-3.4-12.el9.noarch.rpm
+  - name: python3-pysocks
+    evr: 0:1.7.1-12.el9
+    checksum: sha256:1e7586cb9918e6c365105d452b9efedfaf5bb7c80309c5d0151043da847dc15f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 39172
+    sourcerpm: python-pysocks-1.7.1-12.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-pysocks-1.7.1-12.el9.noarch.rpm
+  - name: python3-requests
+    evr: 0:2.25.1-10.el9_6
+    checksum: sha256:d8dc5b2edb7ed0eb14e3d41d126c68374354f4aaed82f87f14327af73ea2c1a1
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 129490
+    sourcerpm: python-requests-2.25.1-10.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-requests-2.25.1-10.el9_6.noarch.rpm
+  - name: python3-rpm
+    evr: 0:4.16.1.3-37.el9
+    checksum: sha256:4b558f80cf546c672740de43d9a73f498eb004cc9af06e4ae2d3903d26d483be
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 73727
+    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-rpm-4.16.1.3-37.el9.ppc64le.rpm
+  - name: python3-setuptools
+    evr: 0:53.0.0-13.el9_6.1
+    checksum: sha256:66ce16176d9c1b4d6db34aa579f2c1c26850ded0534c3ed26f67be8cc976e2f0
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 965161
+    sourcerpm: python-setuptools-53.0.0-13.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-setuptools-53.0.0-13.el9_6.1.noarch.rpm
+  - name: python3-setuptools-wheel
+    evr: 0:53.0.0-13.el9_6.1
+    checksum: sha256:99807cec6f3941b1ec963813a5eaf7cf7922690cda6b35cd0f1fe0a3bdc1459f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 479114
+    sourcerpm: python-setuptools-53.0.0-13.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-setuptools-wheel-53.0.0-13.el9_6.1.noarch.rpm
+  - name: python3-six
+    evr: 0:1.15.0-9.el9
+    checksum: sha256:76c760f7e4ed054d158a31ef7927130baf917703c80eda92b0202b613aa81ef2
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 41373
+    sourcerpm: python-six-1.15.0-9.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-six-1.15.0-9.el9.noarch.rpm
+  - name: python3-subscription-manager-rhsm
+    evr: 0:1.29.45.1-1.el9_6
+    checksum: sha256:f7e367b258bd13086e9e73bf0331e08d26e9ec48b1c6e854e4e045c67d05ea3b
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 142893
+    sourcerpm: subscription-manager-1.29.45.1-1.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-subscription-manager-rhsm-1.29.45.1-1.el9_6.ppc64le.rpm
+  - name: python3-systemd
+    evr: 0:234-19.el9
+    checksum: sha256:af1c89423ed6b7d549ed6e715f6baacb88227c216c99978292f91ffb9eb8d23c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 95639
+    sourcerpm: python-systemd-234-19.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-systemd-234-19.el9.ppc64le.rpm
+  - name: python3-urllib3
+    evr: 0:1.26.5-6.el9_6.1
+    checksum: sha256:da7470468327ad946f756bae7bb726942f47acab26769b5a3604aa9ea7e339b9
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 223069
+    sourcerpm: python-urllib3-1.26.5-6.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/p/python3-urllib3-1.26.5-6.el9_6.1.noarch.rpm
+  - name: readline
+    evr: 0:8.1-4.el9
+    checksum: sha256:e346c16a0e4b617897f744fe448701cdc90202aecc61d5a40b9ed0986609cb25
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 236301
+    sourcerpm: readline-8.1-4.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/readline-8.1-4.el9.ppc64le.rpm
+  - name: redhat-release
+    evr: 0:9.6-0.1.el9
+    checksum: sha256:1f63183436cf44c469e0a14c5664ab1a050e570f9435dd5fd7481d214bb3d2a9
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 45208
+    sourcerpm: redhat-release-9.6-0.1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/redhat-release-9.6-0.1.el9.ppc64le.rpm
+  - name: rootfiles
+    evr: 0:8.1-34.el9
+    checksum: sha256:08c12f1aba5f52ec15cf575b436e6a712542f2c3fc82e396871bd68fb18da5f7
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 13200
+    sourcerpm: rootfiles-8.1-34.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rootfiles-8.1-34.el9.noarch.rpm
+  - name: rpm
+    evr: 0:4.16.1.3-37.el9
+    checksum: sha256:01ae911787da94e2a895bf34f10bdc13e01c6ce40da9333f25e664ffcc281e7a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 550411
+    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rpm-4.16.1.3-37.el9.ppc64le.rpm
+  - name: rpm-build-libs
+    evr: 0:4.16.1.3-37.el9
+    checksum: sha256:42ddd89956759a4fb107303e2f74a4fd1930a07271a1105bca0a0642ebfdfce8
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 100853
+    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rpm-build-libs-4.16.1.3-37.el9.ppc64le.rpm
+  - name: rpm-libs
+    evr: 0:4.16.1.3-37.el9
+    checksum: sha256:2f7a0732ca6ed52909216b18279bc73a6ae7e6f390cc917234fc5324de68ffe4
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 361533
+    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rpm-libs-4.16.1.3-37.el9.ppc64le.rpm
+  - name: rpm-sign-libs
+    evr: 0:4.16.1.3-37.el9
+    checksum: sha256:e5399d7b346910ca5397e8539d0e9e7e3e99d4bd51f35ed6fba8e087746ccdbe
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 22317
+    sourcerpm: rpm-4.16.1.3-37.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rpm-sign-libs-4.16.1.3-37.el9.ppc64le.rpm
+  - name: rsync
+    evr: 0:3.2.5-3.el9
+    checksum: sha256:1fd8762ad73a60556c9808a5bf2a9d964965adec91c026ef27058266dc75e1f0
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 449938
+    sourcerpm: rsync-3.2.5-3.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/r/rsync-3.2.5-3.el9.ppc64le.rpm
+  - name: sed
+    evr: 0:4.8-9.el9
+    checksum: sha256:afa65fcc13e68755b67a318737603ed72f9569669c51b858f3c04e99a9272c89
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 322393
+    sourcerpm: sed-4.8-9.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/sed-4.8-9.el9.ppc64le.rpm
+  - name: setup
+    evr: 0:2.13.7-10.el9
+    checksum: sha256:0891d395ce067121c28932534237ad1ce231f2bfa987411ad62e73a12d11eb6a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 153791
+    sourcerpm: setup-2.13.7-10.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/setup-2.13.7-10.el9.noarch.rpm
+  - name: shadow-utils
+    evr: 2:4.9-12.el9
+    checksum: sha256:6b099176192c9819712667442ef8f7123d6f7a4218ed8761312d85052145baa7
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 1280653
+    sourcerpm: shadow-utils-4.9-12.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/shadow-utils-4.9-12.el9.ppc64le.rpm
+  - name: socat
+    evr: 0:1.7.4.1-6.el9_6.1
+    checksum: sha256:93b2c5e9fb6987a6658763469ecce247fef2bed03a2b973249cf8134dda8a3c0
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 320029
+    sourcerpm: socat-1.7.4.1-6.el9_6.1.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/s/socat-1.7.4.1-6.el9_6.1.ppc64le.rpm
+  - name: sqlite-libs
+    evr: 0:3.34.1-8.el9_6
+    checksum: sha256:1caa3c9561e3c8c5c5226b0bee6a65653b0eebea23221205ccadb8432740514f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 721557
+    sourcerpm: sqlite-3.34.1-8.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/sqlite-libs-3.34.1-8.el9_6.ppc64le.rpm
+  - name: subscription-manager
+    evr: 0:1.29.45.1-1.el9_6
+    checksum: sha256:cb6c846f2b4ddb926d8c02f70e1e97859b43842dccff59c61710dc2af98b027d
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 917801
+    sourcerpm: subscription-manager-1.29.45.1-1.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/subscription-manager-1.29.45.1-1.el9_6.ppc64le.rpm
+  - name: subscription-manager-rhsm-certificates
+    evr: 0:20220623-1.el9
+    checksum: sha256:66c73c5e907040a6e67f70452a1c00ebc4d07cf4c7cf2e2b2795a8260795fb2a
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 22460
+    sourcerpm: subscription-manager-rhsm-certificates-20220623-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/s/subscription-manager-rhsm-certificates-20220623-1.el9.noarch.rpm
+  - name: synce4l
+    evr: 0:1.1.0-2.el9_4
+    checksum: sha256:4a66c463dbd88d0f9529e8cfb9923a435243cd96462d01ded68f79eb65119859
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 74393
+    sourcerpm: synce4l-1.1.0-2.el9_4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/s/synce4l-1.1.0-2.el9_4.ppc64le.rpm
+  - name: systemd
+    evr: 0:252-14.el9_2.7
+    checksum: sha256:c78cded6640cf26a09c3642adda941d165d8bd89ff6ac4c4e67a3f6f1b2ab036
+    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
+    size: 4331770
+    sourcerpm: systemd-252-14.el9_2.7.src.rpm
+    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-252-14.el9_2.7.ppc64le.rpm
+  - name: systemd-libs
+    evr: 0:252-14.el9_2.7
+    checksum: sha256:6279ce3f290372c7bb98f829a52bcaa015fb7aef0296590504517c8efe1879f3
+    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
+    size: 694184
+    sourcerpm: systemd-252-14.el9_2.7.src.rpm
+    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-libs-252-14.el9_2.7.ppc64le.rpm
+  - name: systemd-pam
+    evr: 0:252-14.el9_2.7
+    checksum: sha256:6dc1afa360b023d33005a0b15f186e734530fc66ded48532e55f6757ce4efe63
+    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
+    size: 275215
+    sourcerpm: systemd-252-14.el9_2.7.src.rpm
+    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-pam-252-14.el9_2.7.ppc64le.rpm
+  - name: systemd-rpm-macros
+    evr: 0:252-14.el9_2.7
+    checksum: sha256:484cd6c2e16c561b0d8b900d06cf2ab2bbfd820c4f3cdf3988e7fba65f737684
+    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
+    size: 40885
+    sourcerpm: systemd-252-14.el9_2.7.src.rpm
+    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__noarch__fd431d51/systemd-rpm-macros-252-14.el9_2.7.noarch.rpm
+  - name: systemd-udev
+    evr: 0:252-14.el9_2.7
+    checksum: sha256:c88b6dcfe8b5e2d11272ff34ea989689637578ebf2a4ffbb6674665c87638f88
+    repoid: rhocp-4.21-for-rhel-9-ppc64le-rpms
+    size: 1851375
+    sourcerpm: systemd-252-14.el9_2.7.src.rpm
+    url: https://ocp-artifacts.engineering.redhat.com/pub/RHOCP/plashets/4.21/test/el9-embargoed/latest/ppc64le/os/Packages/systemd-252-14.el9_2.7__ppc64le__fd431d51/systemd-udev-252-14.el9_2.7.ppc64le.rpm
+  - name: tar
+    evr: 2:1.34-7.el9_6.2
+    checksum: sha256:849d24f91962732fae8dd82d6107f582ebfa6ed51e834e1b64e32c3a15f6b347
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 937441
+    sourcerpm: tar-1.34-7.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/t/tar-1.34-7.el9_6.2.ppc64le.rpm
+  - name: tpm2-tss
+    evr: 0:3.2.3-1.el9
+    checksum: sha256:eb7d009f2b9c12c0f64f89e98bba836c959e300f6daaa9c1923582c90bf1fd09
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 548711
+    sourcerpm: tpm2-tss-3.2.3-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/t/tpm2-tss-3.2.3-1.el9.ppc64le.rpm
+  - name: tzdata
+    evr: 0:2026a-1.el9_0
+    checksum: sha256:ae429e8acbacad17e1b65a4571fcbf85122925cabeb97d25a9699774c1c38bbd
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 926162
+    sourcerpm: tzdata-2026a-1.el9_0.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/t/tzdata-2026a-1.el9_0.noarch.rpm
+  - name: usermode
+    evr: 0:1.114-6.el9
+    checksum: sha256:0fc5161b8776523ddfeaedd3c57e08ae9a868e6f2c097ee139d0e944a65fd92c
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 198168
+    sourcerpm: usermode-1.114-6.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/u/usermode-1.114-6.el9.ppc64le.rpm
+  - name: util-linux
+    evr: 0:2.37.4-21.el9
+    checksum: sha256:768413a8cb1df625f0f092355493ddf456c3a491a107108cc165ad44695071cf
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 2428895
+    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/u/util-linux-2.37.4-21.el9.ppc64le.rpm
+  - name: util-linux-core
+    evr: 0:2.37.4-21.el9
+    checksum: sha256:14407b96054d10be6e5b6a7c8d167283caa6b821113bbc6872c4c90fd7da6b1f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 499376
+    sourcerpm: util-linux-2.37.4-21.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/u/util-linux-core-2.37.4-21.el9.ppc64le.rpm
+  - name: vim-minimal
+    evr: 2:8.2.2637-22.el9_6.2
+    checksum: sha256:5366629afa4cad61f31bbb290f8cf1875c910a8684881afd68c0cbae01000951
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 731349
+    sourcerpm: vim-8.2.2637-22.el9_6.2.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/v/vim-minimal-8.2.2637-22.el9_6.2.ppc64le.rpm
+  - name: virt-what
+    evr: 0:1.27-1.el9
+    checksum: sha256:349d3e5812d1956afed8d9c9f7544107715206bb031c67f5dd4570a20197ae56
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 44811
+    sourcerpm: virt-what-1.27-1.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/v/virt-what-1.27-1.el9.ppc64le.rpm
+  - name: wget
+    evr: 0:1.21.1-8.el9_4
+    checksum: sha256:f7b6d4ad741d4123fbb300693dca388a8eb4b7beaec37b064b72467fd894b2df
+    repoid: rhel-9-for-ppc64le-appstream-e4s-rpms__9_DOT_6
+    size: 833435
+    sourcerpm: wget-1.21.1-8.el9_4.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/appstream/os/Packages/w/wget-1.21.1-8.el9_4.ppc64le.rpm
+  - name: which
+    evr: 0:2.21-30.el9_6
+    checksum: sha256:6dcf1ccae75a8a0f1cc2888be5761249d05749b90906a6f9e88ece4feef892d2
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 43161
+    sourcerpm: which-2.21-30.el9_6.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/w/which-2.21-30.el9_6.ppc64le.rpm
+  - name: xz-libs
+    evr: 0:5.2.5-8.el9_0
+    checksum: sha256:4e67d1701dc3e5f23191fcbc72e01d48e3287dc32046db9514eb19b902dfc089
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 120233
+    sourcerpm: xz-5.2.5-8.el9_0.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/x/xz-libs-5.2.5-8.el9_0.ppc64le.rpm
+  - name: yum
+    evr: 0:4.14.0-25.el9
+    checksum: sha256:cf8b191674efee22dc2f01e8932a6edc26f9ec2fdcc1f1cbe303b06d1958d439
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 93904
+    sourcerpm: dnf-4.14.0-25.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/y/yum-4.14.0-25.el9.noarch.rpm
+  - name: zlib
+    evr: 0:1.2.11-40.el9
+    checksum: sha256:330a6c1a9e15d4118a4dbff5b5446f054e42a8286fbd85a416b8d30771d6db6f
+    repoid: rhel-9-for-ppc64le-baseos-e4s-rpms__9_DOT_6
+    size: 106130
+    sourcerpm: zlib-1.2.11-40.el9.src.rpm
+    url: https://rhsm-pulp.corp.redhat.com/content/e4s/rhel9/9.6/ppc64le/baseos/os/Packages/z/zlib-1.2.11-40.el9.ppc64le.rpm
   module_metadata: []
