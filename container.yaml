@@ -16,6 +16,9 @@ platforms:
 remote_sources:
 - name: cachito-gomod-with-deps
   remote_source:
+    packages:
+      gomod:
+      - path: pkg/cloud-event-proxy
     pkg_managers:
     - gomod
     ref: 9d178471874d12f7f5f997ec32dc186f57305f1e
@@ -24,4 +27,4 @@ tags:
 - assembly.test
 - v4.21
 - v4.21.0
-- v4.21.0.20260420.231115
+- v4.21.0.20260420.233811

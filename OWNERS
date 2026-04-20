@@ -1,13 +1,12 @@
-reviewers:
-  - aneeshkp
-  - josephdrichard
-  - jzding
-  - vitus133
-approvers:
-  - aneeshkp
-  - josephdrichard
-  - jzding
-  - vitus133
+# See the OWNERS docs at https://go.k8s.io/owners
 
-component: "Networking"
-subcomponent: "ptp"
+# BugZilla Component & SubComponent Details:
+component: "Cloud Native Events"
+subcomponent: "Cloud Event Proxy"
+
+filters:
+  ".*":
+    reviewers:
+      - cloud-event-proxy-reviewers
+    approvers:
+      - cloud-event-proxy-approvers

@@ -2,7 +2,6 @@ package internal
 
 import (
 	"context"
-	"errors"
 	"fmt"
 	"reflect"
 	"runtime"
@@ -17,35 +16,8 @@ var errInterface = reflect.TypeOf((*error)(nil)).Elem()
 var gomegaType = reflect.TypeOf((*types.Gomega)(nil)).Elem()
 var contextType = reflect.TypeOf(new(context.Context)).Elem()
 
-type formattedGomegaError interface {
-	FormattedGomegaError() string
-}
-
-type asyncPolledActualError struct {
-	message string
-}
-
-func (err *asyncPolledActualError) Error() string {
-	return err.message
-}
-
-func (err *asyncPolledActualError) FormattedGomegaError() string {
-	return err.message
-}
-
 type contextWithAttachProgressReporter interface {
 	AttachProgressReporter(func() string) func()
-}
-
-type asyncGomegaHaltExecutionError struct{}
-
-func (a asyncGomegaHaltExecutionError) GinkgoRecoverShouldIgnoreThisPanic() {}
-func (a asyncGomegaHaltExecutionError) Error() string {
-	return `An assertion has failed in a goroutine.  You should call 
-
-    defer GinkgoRecover()
-
-at the top of the goroutine that caused this panic.  This will allow Ginkgo and Gomega to correctly capture and manage this panic.`
 }
 
 type AsyncAssertionType uint
@@ -69,26 +41,24 @@ type AsyncAssertion struct {
 	asyncType AsyncAssertionType
 
 	actualIsFunc  bool
-	actual        any
-	argsToForward []any
+	actual        interface{}
+	argsToForward []interface{}
 
-	timeoutInterval    time.Duration
-	pollingInterval    time.Duration
-	mustPassRepeatedly int
-	ctx                context.Context
-	offset             int
-	g                  *Gomega
+	timeoutInterval time.Duration
+	pollingInterval time.Duration
+	ctx             context.Context
+	offset          int
+	g               *Gomega
 }
 
-func NewAsyncAssertion(asyncType AsyncAssertionType, actualInput any, g *Gomega, timeoutInterval time.Duration, pollingInterval time.Duration, mustPassRepeatedly int, ctx context.Context, offset int) *AsyncAssertion {
+func NewAsyncAssertion(asyncType AsyncAssertionType, actualInput interface{}, g *Gomega, timeoutInterval time.Duration, pollingInterval time.Duration, ctx context.Context, offset int) *AsyncAssertion {
 	out := &AsyncAssertion{
-		asyncType:          asyncType,
-		timeoutInterval:    timeoutInterval,
-		pollingInterval:    pollingInterval,
-		mustPassRepeatedly: mustPassRepeatedly,
-		offset:             offset,
-		ctx:                ctx,
-		g:                  g,
+		asyncType:       asyncType,
+		timeoutInterval: timeoutInterval,
+		pollingInterval: pollingInterval,
+		offset:          offset,
+		ctx:             ctx,
+		g:               g,
 	}
 
 	out.actual = actualInput
@@ -129,41 +99,24 @@ func (assertion *AsyncAssertion) WithContext(ctx context.Context) types.AsyncAss
 	return assertion
 }
 
-func (assertion *AsyncAssertion) WithArguments(argsToForward ...any) types.AsyncAssertion {
+func (assertion *AsyncAssertion) WithArguments(argsToForward ...interface{}) types.AsyncAssertion {
 	assertion.argsToForward = argsToForward
 	return assertion
 }
 
-func (assertion *AsyncAssertion) MustPassRepeatedly(count int) types.AsyncAssertion {
-	assertion.mustPassRepeatedly = count
-	return assertion
-}
-
-func (assertion *AsyncAssertion) Should(matcher types.GomegaMatcher, optionalDescription ...any) bool {
+func (assertion *AsyncAssertion) Should(matcher types.GomegaMatcher, optionalDescription ...interface{}) bool {
 	assertion.g.THelper()
 	vetOptionalDescription("Asynchronous assertion", optionalDescription...)
 	return assertion.match(matcher, true, optionalDescription...)
 }
 
-func (assertion *AsyncAssertion) To(matcher types.GomegaMatcher, optionalDescription ...any) bool {
-	return assertion.Should(matcher, optionalDescription...)
-}
-
-func (assertion *AsyncAssertion) ShouldNot(matcher types.GomegaMatcher, optionalDescription ...any) bool {
+func (assertion *AsyncAssertion) ShouldNot(matcher types.GomegaMatcher, optionalDescription ...interface{}) bool {
 	assertion.g.THelper()
 	vetOptionalDescription("Asynchronous assertion", optionalDescription...)
 	return assertion.match(matcher, false, optionalDescription...)
 }
 
-func (assertion *AsyncAssertion) ToNot(matcher types.GomegaMatcher, optionalDescription ...any) bool {
-	return assertion.ShouldNot(matcher, optionalDescription...)
-}
-
-func (assertion *AsyncAssertion) NotTo(matcher types.GomegaMatcher, optionalDescription ...any) bool {
-	return assertion.ShouldNot(matcher, optionalDescription...)
-}
-
-func (assertion *AsyncAssertion) buildDescription(optionalDescription ...any) string {
+func (assertion *AsyncAssertion) buildDescription(optionalDescription ...interface{}) string {
 	switch len(optionalDescription) {
 	case 0:
 		return ""
@@ -175,11 +128,9 @@ func (assertion *AsyncAssertion) buildDescription(optionalDescription ...any) st
 	return fmt.Sprintf(optionalDescription[0].(string), optionalDescription[1:]...) + "\n"
 }
 
-func (assertion *AsyncAssertion) processReturnValues(values []reflect.Value) (any, error) {
+func (assertion *AsyncAssertion) processReturnValues(values []reflect.Value) (interface{}, error) {
 	if len(values) == 0 {
-		return nil, &asyncPolledActualError{
-			message: fmt.Sprintf("The function passed to %s did not return any values", assertion.asyncType),
-		}
+		return nil, fmt.Errorf("No values were returned by the function passed to Gomega")
 	}
 
 	actual := values[0].Interface()
@@ -202,12 +153,10 @@ func (assertion *AsyncAssertion) processReturnValues(values []reflect.Value) (an
 			continue
 		}
 		if i == len(values)-2 && extraType.Implements(errInterface) {
-			err = extra.(error)
+			err = fmt.Errorf("function returned error: %w", extra.(error))
 		}
 		if err == nil {
-			err = &asyncPolledActualError{
-				message: fmt.Sprintf("The function passed to %s had an unexpected non-nil/non-zero return value at index %d:\n%s", assertion.asyncType, i+1, format.Object(extra, 1)),
-			}
+			err = fmt.Errorf("Unexpected non-nil/non-zero return value at index %d:\n\t<%T>: %#v", i+1, extra, extra)
 		}
 	}
 
@@ -236,22 +185,15 @@ func (assertion *AsyncAssertion) argumentMismatchError(t reflect.Type, numProvid
 	if numProvided == 1 {
 		have = "has"
 	}
-	return fmt.Errorf(`The function passed to %s has signature %s takes %d arguments but %d %s been provided.  Please use %s().WithArguments() to pass the correct set of arguments.
+	return fmt.Errorf(`The function passed to %s has signature %s takes %d arguments but %d %s been provided.  Please use %s().WithArguments() to pass the corect set of arguments.
 
 You can learn more at https://onsi.github.io/gomega/#eventually
 `, assertion.asyncType, t, t.NumIn(), numProvided, have, assertion.asyncType)
 }
 
-func (assertion *AsyncAssertion) invalidMustPassRepeatedlyError(reason string) error {
-	return fmt.Errorf(`Invalid use of MustPassRepeatedly with %s %s
-
-You can learn more at https://onsi.github.io/gomega/#eventually
-`, assertion.asyncType, reason)
-}
-
-func (assertion *AsyncAssertion) buildActualPoller() (func() (any, error), error) {
+func (assertion *AsyncAssertion) buildActualPoller() (func() (interface{}, error), error) {
 	if !assertion.actualIsFunc {
-		return func() (any, error) { return assertion.actual, nil }, nil
+		return func() (interface{}, error) { return assertion.actual, nil }, nil
 	}
 	actualValue := reflect.ValueOf(assertion.actual)
 	actualType := reflect.TypeOf(assertion.actual)
@@ -286,11 +228,8 @@ func (assertion *AsyncAssertion) buildActualPoller() (func() (any, error), error
 				skip = callerSkip[0]
 			}
 			_, file, line, _ := runtime.Caller(skip + 1)
-			assertionFailure = &asyncPolledActualError{
-				message: fmt.Sprintf("The function passed to %s failed at %s:%d with:\n%s", assertion.asyncType, file, line, message),
-			}
-			// we throw an asyncGomegaHaltExecutionError so that defer GinkgoRecover() can catch this error if the user makes an assertion in a goroutine
-			panic(asyncGomegaHaltExecutionError{})
+			assertionFailure = fmt.Errorf("Assertion in callback at %s:%d failed:\n%s", file, line, message)
+			panic("stop execution")
 		})))
 	}
 	if takesContext {
@@ -306,14 +245,7 @@ func (assertion *AsyncAssertion) buildActualPoller() (func() (any, error), error
 		return nil, assertion.argumentMismatchError(actualType, len(inValues))
 	}
 
-	if assertion.mustPassRepeatedly != 1 && assertion.asyncType != AsyncAssertionTypeEventually {
-		return nil, assertion.invalidMustPassRepeatedlyError("it can only be used with Eventually")
-	}
-	if assertion.mustPassRepeatedly < 1 {
-		return nil, assertion.invalidMustPassRepeatedlyError("parameter can't be < 1")
-	}
-
-	return func() (actual any, err error) {
+	return func() (actual interface{}, err error) {
 		var values []reflect.Value
 		assertionFailure = nil
 		defer func() {
@@ -347,7 +279,7 @@ func (assertion *AsyncAssertion) afterTimeout() <-chan time.Time {
 	if assertion.asyncType == AsyncAssertionTypeConsistently {
 		return time.After(assertion.g.DurationBundle.ConsistentlyDuration)
 	} else {
-		if assertion.ctx == nil || assertion.g.DurationBundle.EnforceDefaultTimeoutsWhenUsingContexts {
+		if assertion.ctx == nil {
 			return time.After(assertion.g.DurationBundle.EventuallyTimeout)
 		} else {
 			return nil
@@ -366,14 +298,14 @@ func (assertion *AsyncAssertion) afterPolling() <-chan time.Time {
 	}
 }
 
-func (assertion *AsyncAssertion) matcherSaysStopTrying(matcher types.GomegaMatcher, value any) bool {
+func (assertion *AsyncAssertion) matcherSaysStopTrying(matcher types.GomegaMatcher, value interface{}) bool {
 	if assertion.actualIsFunc || types.MatchMayChangeInTheFuture(matcher, value) {
 		return false
 	}
 	return true
 }
 
-func (assertion *AsyncAssertion) pollMatcher(matcher types.GomegaMatcher, value any) (matches bool, err error) {
+func (assertion *AsyncAssertion) pollMatcher(matcher types.GomegaMatcher, value interface{}) (matches bool, err error) {
 	defer func() {
 		if e := recover(); e != nil {
 			if _, isAsyncError := AsPollingSignalError(e); isAsyncError {
@@ -389,44 +321,27 @@ func (assertion *AsyncAssertion) pollMatcher(matcher types.GomegaMatcher, value 
 	return
 }
 
-func (assertion *AsyncAssertion) match(matcher types.GomegaMatcher, desiredMatch bool, optionalDescription ...any) bool {
+func (assertion *AsyncAssertion) match(matcher types.GomegaMatcher, desiredMatch bool, optionalDescription ...interface{}) bool {
 	timer := time.Now()
 	timeout := assertion.afterTimeout()
 	lock := sync.Mutex{}
 
-	var matches, hasLastValidActual bool
-	var actual, lastValidActual any
-	var actualErr, matcherErr error
+	var matches bool
+	var err error
 	var oracleMatcherSaysStop bool
 
 	assertion.g.THelper()
 
-	pollActual, buildActualPollerErr := assertion.buildActualPoller()
-	if buildActualPollerErr != nil {
-		assertion.g.Fail(buildActualPollerErr.Error(), 2+assertion.offset)
+	pollActual, err := assertion.buildActualPoller()
+	if err != nil {
+		assertion.g.Fail(err.Error(), 2+assertion.offset)
 		return false
 	}
 
-	actual, actualErr = pollActual()
-	if actualErr == nil {
-		lastValidActual = actual
-		hasLastValidActual = true
-		oracleMatcherSaysStop = assertion.matcherSaysStopTrying(matcher, actual)
-		matches, matcherErr = assertion.pollMatcher(matcher, actual)
-	}
-
-	renderError := func(preamble string, err error) string {
-		message := ""
-		if pollingSignalErr, ok := AsPollingSignalError(err); ok {
-			message = err.Error()
-			for _, attachment := range pollingSignalErr.Attachments {
-				message += fmt.Sprintf("\n%s:\n", attachment.Description)
-				message += format.Object(attachment.Object, 1)
-			}
-		} else {
-			message = preamble + "\n" + format.Object(err, 1)
-		}
-		return message
+	value, err := pollActual()
+	if err == nil {
+		oracleMatcherSaysStop = assertion.matcherSaysStopTrying(matcher, value)
+		matches, err = assertion.pollMatcher(matcher, value)
 	}
 
 	messageGenerator := func() string {
@@ -434,53 +349,23 @@ func (assertion *AsyncAssertion) match(matcher types.GomegaMatcher, desiredMatch
 		lock.Lock()
 		defer lock.Unlock()
 		message := ""
-
-		if actualErr == nil {
-			if matcherErr == nil {
-				if desiredMatch != matches {
-					if desiredMatch {
-						message += matcher.FailureMessage(actual)
-					} else {
-						message += matcher.NegatedFailureMessage(actual)
-					}
-				} else {
-					if assertion.asyncType == AsyncAssertionTypeConsistently {
-						message += "There is no failure as the matcher passed to Consistently has not yet failed"
-					} else {
-						message += "There is no failure as the matcher passed to Eventually succeeded on its most recent iteration"
-					}
+		if err != nil {
+			if pollingSignalErr, ok := AsPollingSignalError(err); ok && pollingSignalErr.IsStopTrying() {
+				message = err.Error()
+				for _, attachment := range pollingSignalErr.Attachments {
+					message += fmt.Sprintf("\n%s:\n", attachment.Description)
+					message += format.Object(attachment.Object, 1)
 				}
 			} else {
-				var fgErr formattedGomegaError
-				if errors.As(actualErr, &fgErr) {
-					message += fgErr.FormattedGomegaError() + "\n"
-				} else {
-					message += renderError(fmt.Sprintf("The matcher passed to %s returned the following error:", assertion.asyncType), matcherErr)
-				}
+				message = "Error: " + err.Error() + "\n" + format.Object(err, 1)
 			}
 		} else {
-			var fgErr formattedGomegaError
-			if errors.As(actualErr, &fgErr) {
-				message += fgErr.FormattedGomegaError() + "\n"
+			if desiredMatch {
+				message = matcher.FailureMessage(value)
 			} else {
-				message += renderError(fmt.Sprintf("The function passed to %s returned the following error:", assertion.asyncType), actualErr)
-			}
-			if hasLastValidActual {
-				message += fmt.Sprintf("\nAt one point, however, the function did return successfully.\nYet, %s failed because", assertion.asyncType)
-				_, e := matcher.Match(lastValidActual)
-				if e != nil {
-					message += renderError(" the matcher returned the following error:", e)
-				} else {
-					message += " the matcher was not satisfied:\n"
-					if desiredMatch {
-						message += matcher.FailureMessage(lastValidActual)
-					} else {
-						message += matcher.NegatedFailureMessage(lastValidActual)
-					}
-				}
+				message = matcher.NegatedFailureMessage(value)
 			}
 		}
-
 		description := assertion.buildDescription(optionalDescription...)
 		return fmt.Sprintf("%s%s", description, message)
 	}
@@ -499,47 +384,30 @@ func (assertion *AsyncAssertion) match(matcher types.GomegaMatcher, desiredMatch
 		}
 	}
 
-	// Used to count the number of times in a row a step passed
-	passedRepeatedlyCount := 0
 	for {
 		var nextPoll <-chan time.Time = nil
 		var isTryAgainAfterError = false
 
-		for _, err := range []error{actualErr, matcherErr} {
-			if pollingSignalErr, ok := AsPollingSignalError(err); ok {
-				if pollingSignalErr.IsStopTrying() {
-					if pollingSignalErr.IsSuccessful() {
-						if assertion.asyncType == AsyncAssertionTypeEventually {
-							fail("Told to stop trying (and ignoring call to Successfully(), as it is only relevant with Consistently)")
-						} else {
-							return true // early escape hatch for Consistently
-						}
-					} else {
-						fail("Told to stop trying")
-					}
-					return false
-				}
-				if pollingSignalErr.IsTryAgainAfter() {
-					nextPoll = time.After(pollingSignalErr.TryAgainDuration())
-					isTryAgainAfterError = true
-				}
+		if pollingSignalErr, ok := AsPollingSignalError(err); ok {
+			if pollingSignalErr.IsStopTrying() {
+				fail("Told to stop trying")
+				return false
+			}
+			if pollingSignalErr.IsTryAgainAfter() {
+				nextPoll = time.After(pollingSignalErr.TryAgainDuration())
+				isTryAgainAfterError = true
 			}
 		}
 
-		if actualErr == nil && matcherErr == nil && matches == desiredMatch {
+		if err == nil && matches == desiredMatch {
 			if assertion.asyncType == AsyncAssertionTypeEventually {
-				passedRepeatedlyCount += 1
-				if passedRepeatedlyCount == assertion.mustPassRepeatedly {
-					return true
-				}
+				return true
 			}
 		} else if !isTryAgainAfterError {
 			if assertion.asyncType == AsyncAssertionTypeConsistently {
 				fail("Failed")
 				return false
 			}
-			// Reset the consecutive pass count
-			passedRepeatedlyCount = 0
 		}
 
 		if oracleMatcherSaysStop {
@@ -557,28 +425,19 @@ func (assertion *AsyncAssertion) match(matcher types.GomegaMatcher, desiredMatch
 
 		select {
 		case <-nextPoll:
-			a, e := pollActual()
+			v, e := pollActual()
 			lock.Lock()
-			actual, actualErr = a, e
+			value, err = v, e
 			lock.Unlock()
-			if actualErr == nil {
+			if err == nil {
+				oracleMatcherSaysStop = assertion.matcherSaysStopTrying(matcher, value)
+				m, e := assertion.pollMatcher(matcher, value)
 				lock.Lock()
-				lastValidActual = actual
-				hasLastValidActual = true
-				lock.Unlock()
-				oracleMatcherSaysStop = assertion.matcherSaysStopTrying(matcher, actual)
-				m, e := assertion.pollMatcher(matcher, actual)
-				lock.Lock()
-				matches, matcherErr = m, e
+				matches, err = m, e
 				lock.Unlock()
 			}
 		case <-contextDone:
-			err := context.Cause(assertion.ctx)
-			if err != nil && err != context.Canceled {
-				fail(fmt.Sprintf("Context was cancelled (cause: %s)", err))
-			} else {
-				fail("Context was cancelled")
-			}
+			fail("Context was cancelled")
 			return false
 		case <-timeout:
 			if assertion.asyncType == AsyncAssertionTypeEventually {

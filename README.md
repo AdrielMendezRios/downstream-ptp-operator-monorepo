@@ -1,327 +1,309 @@
-# PTP Operator
-## Table of Contents
+# cloud-event-proxy
+  The cloud-event-proxy project provides a mechanism for events from the K8s infrastructure to be delivered to CNFs with low-latency.  
+  The initial event functionality focuses on the operation of the PTP synchronization protocol, but the mechanism can be extended for any infrastructure event that requires low-latency.  
+  The mechanism is an integral part of k8s/OCP RAN deployments where the PTP protocol is used to provide timing synchronization for the RAN software elements
 
-- [PTP Operator](#ptp-operator)
-- [PtpOperatorConfig](#ptpoperatorconfig)
-- [PtpConfig](#ptpconfig)
-- [Quick Start](#quick-start)
 
-## PTP Operator
-Ptp Operator, runs in `openshift-ptp` namespace, manages cluster wide PTP configuration. It offers `PtpOperatorConfig` and `PtpConfig` CRDs and creates `linuxptp daemon` to apply node-specific PTP config.
+ [![go-doc](https://godoc.org/github.com/redhat-cne/cloud-event-proxy?status.svg)](https://godoc.org/github.com/redhat-cne/cloud-event-proxy)
+ [![Go Report Card](https://goreportcard.com/badge/github.com/redhat-cne/cloud-event-proxy)](https://goreportcard.com/report/github.com/redhat-cne/cloud-event-proxy)
+ [![LICENSE](https://img.shields.io/github/license/redhat-cne/cloud-event-proxy.svg)](https://github.com/redhat-cne/cloud-event-proxy/blob/main/LICENSE)
+## Contents
+* [Transport Protocol](#event-transporter)
+    * [HTTP Protocol](#http-protocol)
+* [Publishers](#creating-publisher)
+    * [JSON Example](#publisher-json-example)
+    * [Go Example](#creating-publisher-golang-example)
+* [Subscriptions](#creating-subscriptions)
+    * [JSON Example](#subscription-json-example)
+    * [GO Example](#creating-subscription-golang-example)
+* [Rest API](#rest-api)
+* [Cloud Native Events](#cloud-native-events)
+  * [Event via sdk](#publisher-event-create-via-go-sdk)
+  * [Event via rest api](#publisher-event-create-via-rest-api)
+* [Metrics](#metrics)
+* [Plugin](#plugin)
+  
+## Event Transporter
+Cloud event proxy currently support one type of transport protocol
+1. HTTP Protocol
 
-## PtpOperatorConfig
-Upon deployment of PTP Operator, it automatically creates a `default` custom resource of `PtpOperatorConfig` kind which contains a configurable option `daemonNodeSelector`, it is used to specify which nodes `linuxptp daemon` shall be created on. The `daemonNodeSelector` will be applied to `linuxptp daemon` DaemonSet `nodeSelector` field and trigger relaunching of `linuxptp daemon`. Ptp Operator only recognizes `default` `PtpOperatorConfig`, use `oc edit PtpOperatorConfig default -n openshift-ptp` to update the `daemonNodeSelector`.
+### HTTP Protocol
+#### Producer
+CloudEvents HTTP Protocol will be enabled based on url in `transport-host`.
+If HTTP is identified then the publisher will start a publisher rest service, which is accessible outside the container via k8s service name.
+The Publisher service will have the ability to register consumer endpoints to publish events.
+
+The transport URL is defined in the format of 
+```yaml
+- "--transport-host=$(TRANSPORT_PROTOCAL)://$(TRANSPORT_SERVICE).$(TRANSPORT_NAMESPACE).svc.cluster.local:$(TRANSPORT_PORT)"
+```
+
+HTTP producer example
+
+```yaml
+ - name: cloud-event-sidecar
+          image: quay.io/redhat-cne/cloud-event-proxy
+          args:
+            - "--metrics-addr=127.0.0.1:9091"
+            - "--store-path=/store"
+            - "--transport-host=http://ptp-event-publisher-service-NODE_NAME.openshift-ptp.svc.cluster.local:9043
+            - "--api-port=9085"
 
 ```
-$ oc get ptpoperatorconfigs.ptp.openshift.io default -n openshift-ptp -o yaml
+The event producer uses a `pubsubstore` to store Subscriber information, including clientID, consumer service endpoint URI, resource ID etc. These are stored as one json file per registered subscriber. The `pubsubstore` needs to be mounted to a persistent volume in order to survive a pod reboot.
 
+Example for configuring persistent storage
+
+```yaml
+     spec:
+      nodeSelector:
+        node-role.kubernetes.io/worker: ""
+      serviceAccountName: hw-event-proxy-sa
+      containers:
+        - name: cloud-event-sidecar
+          volumeMounts:
+            - name: pubsubstore
+              mountPath: /store
+      volumes:
+        - name: pubsubstore
+          persistentVolumeClaim:
+            claimName: cloud-event-proxy-store-storage-class-http-events
+```
+
+Example PersistentVolumeClaim
+```yaml
 apiVersion: v1
-items:
-- apiVersion: ptp.openshift.io/v1
-  kind: PtpOperatorConfig
-  metadata:
-    creationTimestamp: "2019-10-28T06:53:09Z"
-    generation: 3
-    name: default
-    namespace: openshift-ptp
-    resourceVersion: "2356742"
-    selfLink: /apis/ptp.openshift.io/v1/namespaces/openshift-ptp/ptpoperatorconfigs/default
-    uid: d7286542-34bd-4c79-8533-d01e2b25953e
-  spec:
-    daemonNodeSelector: {}
-kind: List
+kind: PersistentVolumeClaim
 metadata:
-  resourceVersion: ""
-  selfLink: ""
-```
-### Enable PTP events via fast event framework
-PTP Operator supports fast event publisher for events such as PTP state change, os clock out of sync, clock class change and port failure.
-Event publisher is enabled by deploying PTP operator with [cloud events framework](https://github.com/redhat-cne/cloud-event-proxy) (based on O-RAN API specifications).
-The events are published via HTTP or AMQP transport and available for local subscribers.
-
-#### Enabling fast events
-```
-$ oc edit ptpoperatorconfigs.ptp.openshift.io default -n openshift-ptp
-
-apiVersion: v1
-items:
-- apiVersion: ptp.openshift.io/v1
-  kind: PtpOperatorConfig
-  metadata:
-    creationTimestamp: "2019-10-28T06:53:09Z"
-    generation: 4
-    name: default
-    namespace: openshift-ptp
-    resourceVersion: "2364095"
-    selfLink: /apis/ptp.openshift.io/v1/namespaces/openshift-ptp/ptpoperatorconfigs/default
-    uid: d7286542-34bd-4c79-8533-d01e2b25953e
-  spec:
-    ptpEventConfig:
-      enableEventPublisher: true
-      transportHost: "http://ptp-event-publisher-service-NODE_NAME.openshift-ptp.svc.cluster.local:9043"
-      storageType: local-sc
-    daemonNodeSelector:
-      node-role.kubernetes.io/worker: ""
-kind: List
-metadata:
-  resourceVersion: ""
-  selfLink: ""
-```
-## PtpConfig
-
-`PtpConfig` CRD is used to define linuxptp configurations and to which node these 
-linuxptp configurations shall be applied. 
-The Spec of CR has two major sections. 
-The first section `profile` contains `interface`, `ptp4lOpts`, `phc2sysOpts` and `ptp4lConf` options,
-the second `recommend` defines profile selection logic.
-```
- PTP operator supports T-BC and Ordinary clock which can be configured via ptpConfig
-```
-### ptpConfig to set up ordinary clock using single interface
-``` 
-NOTE: following ptp4l/phc2sys opts required when events are enabled 
-    ptp4lOpts: "-2 -s --summary_interval -4" 
-    phc2sysOpts: "-a -r -m -n 24 -N 8 -R 16"
-```
-```
-apiVersion: ptp.openshift.io/v1
-kind: PtpConfig
-metadata:
-  name: ordinary-clock-ptpconfig
-  namespace: openshift-ptp
+  name: cloud-event-proxy-store-storage-class-http-events
 spec:
-  profile:
-  - name: "profile1"
-    interface: "enp134s0f0"
-    ptp4lOpts: "-s -2"
-    phc2sysOpts: "-a -r"
-  recommend:
-  - profile: "profile1"
-    priority: 4
-    match:
-    - nodeLabel: "node-role.kubernetes.io/worker"
+  storageClassName: storage-class-http-events
+  resources:
+    requests:
+      storage: 10Mi
+  accessModes:
+  - ReadWriteOnce
 ```
-### ptpConfig to set up boundary clock using multiple interface
-``` 
-NOTE: following ptp4l/phc2sys opts required when events are enabled 
-    ptp4lOpts: "-2 --summary_interval -4" 
-    phc2sysOpts: "-a -r -m -n 24 -N 8 -R 16"
+
+#### Consumer
+Consumer application will also set its own `transport-host`, which enabled cloud event proxy to run a service to listen to
+incoming events posted by the publisher.
+Consumer will also use `http-event-publishers` variable to request for registering  publisher endpoints for consuming events.
+
+HTTP consumer example
+```yaml
+ - name: cloud-event-sidecar
+          image: quay.io/redhat-cne/cloud-event-proxy
+          args:
+            - "--metrics-addr=127.0.0.1:9091"
+            - "--store-path=/store"
+            - "--transport-host=consumer-events-subscription-service.cloud-events.svc.cluster.local:9043"
+            - "--http-event-publishers=ptp-event-publisher-service-NODE_NAME.openshift-ptp.svc.cluster.local:9043"
+            - "--api-port=8089"
 ```
+
+## Creating Publisher
+### Publisher JSON Example 
+Create Publisher Resource: JSON request
+```json
+{
+  "Resource": "/east-edge-10/vdu3/o-ran-sync/sync-group/sync-status/sync-state",
+  "UriLocation": "http://localhost:9090/ack/event"
+}
 ```
-apiVersion: ptp.openshift.io/v1
-kind: PtpConfig
-metadata:
-  name: boundary-clock-ptpconfig
-  namespace: openshift-ptp
-spec:
-  profile:
-  - name: "profile1"
-    ptp4lOpts: "-s -2"
-    phc2sysOpts: "-a -r"
-    ptp4lConf: |
-      [ens7f0]
-      masterOnly 0
-      [ens7f1]
-      masterOnly 1
-      [ens7f2]
-      masterOnly 1
-  recommend:
-  - profile: "profile1"
-    priority: 4
-    match:
-    - nodeLabel: "node-role.kubernetes.io/worker"
+
+Create Publisher Resource: JSON response
+```json
+{
+  "Id": "789be75d-7ac3-472e-bbbc-6d62878aad4a",
+  "Resource": "/east-edge-10/vdu3/o-ran-sync/sync-group/sync-status/sync-state",
+  "UriLocation": "http://localhost:9090/ack/event" ,
+  "EndpointUri ": "http://localhost:9085/api/ocloudNotifications/v1/publishers/{publisherid}"
+}
 ```
-### ptpConfig to override offset threshold when events are enabled
+
+### Creating Publisher Golang Eexample
+
+#### Creating publisher golang example with HTTP as transporter protocol
+```go
+package main
+import (
+	v1pubsub "github.com/redhat-cne/sdk-go/v1/pubsub"
+	"github.com/redhat-cne/sdk-go/pkg/types"
+)
+func main(){
+  //channel for the transport handler subscribed to get and set events  
+    eventInCh := make(chan *channel.DataChan, 10)
+    pubSubInstance = v1pubsub.GetAPIInstance(".")
+    endpointURL := &types.URI{URL: url.URL{Scheme: "http", Host: "localhost:9085", Path: fmt.Sprintf("%s%s", apiPath, "dummy")}}
+    // create publisher 
+    pub, err := pubSubInstance.CreatePublisher(v1pubsub.NewPubSub(endpointURL, "test/test"))
+
+}
 ```
-apiVersion: ptp.openshift.io/v1
-kind: PtpConfig
-metadata:
-  name: event-support-ptpconfig
-  namespace: openshift-ptp
-spec:
-  profile:
-  - name: "profile1"
-    ...
-    ...
-    ......   
-    ptpClockThreshold:
-      holdOverTimeout: 24 # in secs
-      maxOffsetThreshold: 100 #in nano secs
-      minOffsetThreshold: 100 #in nano secs
-  recommend:
-  - profile: "profile1"
-    priority: 4
-    match:
-    - nodeLabel: "node-role.kubernetes.io/worker"
+
+## Creating Subscriptions
+### Subscription JSON Example
+Create Subscription Resource: JSON request
+```json
+{
+  "Resource": "/east-edge-10/vdu3/o-ran-sync/sync-group/sync-status/sync-state",
+  "UriLocation”: “http://localhost:9090/event"
+}
+```
+Example Create Subscription Resource: JSON response
+```json
+{
+  "Id": "789be75d-7ac3-472e-bbbc-6d62878aad4a",
+  "Resource": "/east-edge-10/vdu3/o-ran-sync/sync-group/sync-status/sync-state",
+  "UriLocation": "http://localhost:9090/ack/event",
+  "EndpointUri": "http://localhost:8089/api/ocloudNotifications/v1/subscriptions/{subscriptionid}"
+}
+```
+
+### Creating Subscription Golang Example
+
+#### Creating subscription golang example with HTTP as transporter protocol
+```go
+package main
+import (
+	v1pubsub "github.com/redhat-cne/sdk-go/v1/pubsub"
+	"github.com/redhat-cne/sdk-go/pkg/types"
+)
+func main(){
+    //channel for the transport handler subscribed to get and set events  
+    eventInCh := make(chan *channel.DataChan, 10)
     
-```
-### ptpConfig to filter 'master offset' and 'delay   filtered' logs
-```
-apiVersion: ptp.openshift.io/v1
-kind: PtpConfig
-metadata:
-  name: suppress-logs-ptpconfig
-  namespace: openshift-ptp
-spec:
-  profile:
-  - name: "profile1"
-    ...
-    ...
-    ......   
-    ptpSettings:
-      stdoutFilter: "^.*delay   filtered.*$"
-      logReduce: "true"
-  recommend:
-  - profile: "profile1"
-    priority: 4
-    match:
-    - nodeLabel: "node-role.kubernetes.io/worker"
+    pubSubInstance = v1pubsub.GetAPIInstance(".")
+    endpointURL := &types.URI{URL: url.URL{Scheme: "http", Host: "localhost:8089", Path: fmt.Sprintf("%s%s", apiPath, "dummy")}}
+    // create subscription 
+    pub, err := pubSubInstance.CreateSubscription(v1pubsub.NewPubSub(endpointURL, "test/test"))
     
-```
-### ptpConfig to filter 'master offset' logs and report periodic summary every 5 seconds
-```
-apiVersion: ptp.openshift.io/v1
-kind: PtpConfig
-metadata:
-  name: suppress-logs-ptpconfig
-  namespace: openshift-ptp
-spec:
-  profile:
-  - name: "profile1"
-    ...
-    ...
-    ......   
-    ptpSettings:
-      logReduce: "enhanced 5s 100"
-  recommend:
-  - profile: "profile1"
-    priority: 4
-    match:
-    - nodeLabel: "node-role.kubernetes.io/worker"
-    
-```
-### ptpConfig to configure as WPC NIC as GM
-```
-apiVersion: ptp.openshift.io/v1
-kind: PtpConfig
-metadata:
-  name: ptpconfig-gm
-  namespace: openshift-ptp
-spec:
-  profile:
-  - name: "profile1"
-    ...
-    ...
-    ......   
-    plugins:
-      e810:
-        enableDefaultConfig: true
-    ts2phcOpts: " "
-    ts2phcConf: |
-      [nmea]
-      ts2phc.master 1
-      [global]
-      use_syslog  0
-      verbose 1
-      logging_level 7
-      ts2phc.pulsewidth 100000000
-      #GNSS module s /dev/ttyGNSS* -al use _0
-      ts2phc.nmea_serialport  /dev/ttyGNSS_1700_0
-      # The `leapfile` directive below can be omitted.
-      # leapfile  /usr/share/zoneinfo/leap-seconds.list
-      [ens2f0]
-      ts2phc.extts_polarity rising
-      ts2phc.extts_correction 0
-    synce4lOpts: " "
-    synce4lConf: |
-     [global]
-     logging_level 7
-     use_syslog 0
-     verbose 1
-     message_tag [synce4l]
-
-     [<synce1>]
-     dnu_prio 0xFF
-     network_option 2
-     extended_tlv 1
-     recover_time 60
-     clock_id 
-     module_name ice
-
-     [enp59s0f0np0]
-     tx_heartbeat_msec 1000
-     rx_heartbeat_msec 500
-     allowed_qls 0x4
-     allowed_ext_qls 0xFF
-     [{SMA1}]
-     board_label SMA1
-     input_QL 0x1
-     input_ext_QL 0x20
-  recommend:
-  - profile: "profile1"
-    priority: 4
-    match:
-    - nodeLabel: "node-role.kubernetes.io/worker"
-    
-```
-
-In above examples, `profile1` will be applied by `linuxptp-daemon` to nodes labeled with `node-role.kubernetes.io/worker`.
-
-`xxx-ptpconfig` CR is created with `PtpConfig` kind. `spec.profile` defines profile named `profile1` which contains `interface (enp134s0f0)` to run ptp4l process on, `ptp4lOpts (-s -2)` sysconfig options to run ptp4l process with and `phc2sysOpts (-a -r)` to run phc2sys process with. `spec.recommend` defines `priority` (lower numbers mean higher priority, 0 is the highest priority) and `match` rules of profile `profile1`. `priority` is useful when there are multiple `PtpConfig` CRs defined, linuxptp daemon applies `match` rules against node labels and names from high priority to low priority in order. If any of `nodeLabel` or `nodeName` on a specific node matches with the node label or name where daemon runs, it applies profile on that node.
-
-#### Automatic leap second file management
-The T-GM system depends on having the most recent leap second information. This data comes in a file that shows the difference in seconds between Coordinated Universal Time (UTC) and International Atomic Time (TAI). This file is regularly updated by the International Earth Rotation and Reference Systems Service (IERS). 
-The latest leap seconds file can be downloaded from https://hpiers.obspm.fr/iers/bul/bulc/ntp/leap-seconds.list.
-While the PTP operator container image includes the latest leap second information at build time, the system can automatically update the leap second file using announcements received through GPS to ensure it stays current.
-
-##### How it works
-The system initially uses leap second information included in the container during its creation. This information is stored in a resource called `leap-configmap` within the `openshift-ptp` namespace. This resource is mounted as a volume to the linuxptp-daemon pod. The file containing leap seconds is accessible by the `ts2phc` program.
-Additionally, GPS satellites broadcast leap second updates. If this information differs from what's stored, the leap-configmap is automatically updated with the newer GPS data. The `ts2phc` program picks the changes automatically.
-
-Automatic leapfile updates rely on WPC NIC NAV-TIMELS notifications. This notification can be enabled or disabled in the E810 plugin section.
-Manual updates of the `leap-configmap` resource are not recommended.
-
-
-### ptpConfig to enable High Availability for phc2sys by adding profiles of ptp4l enabled config's under `haProfiles`
+}
 
 ```
-apiVersion: ptp.openshift.io/v1
-kind: PtpConfig
-metadata:
-name: suppress-logs-ptpconfig
-namespace: openshift-ptp
-spec:
-phc2sysOpts: "-a -r"
-ptp4lOpts: " "
-profile:
-- name: "enable-ha"
-  ...
-  ...
-  ......
-  ptpSettings:
-    stdoutFilter: "^.*delay   filtered.*$"
-    logReduce: "true"
-    haProfiles: "profile1,profile2"
-  recommend:
-- profile: "enable-ha"
-  priority: 4
-  match:
-    - nodeLabel: "node-role.kubernetes.io/worker"
+
+## Rest-API
+
+### Rest-API to create a Publisher and Subscription
+Cloud-Event-Proxy container running with rest api plugin will be running a webservice and exposing following end points.
+```html
+
+POST /api/ocloudNotifications/v1/subscriptions
+POST /api/ocloudNotifications/v1/publishers
+GET /api/ocloudNotifications/v1/subscriptions
+GET /api/ocloudNotifications/v1/publishers
+GET /api/ocloudNotifications/v1/subscriptions/$subscriptionid
+GET /api/ocloudNotifications/v1/publishers/$publisherid
+GET /api/ocloudNotifications/v1/health
+POST /api/ocloudNotifications/v1/log
+POST /api/ocloudNotifications/v1/create/event
 
 ```
-Requirements:
-Two ptp4l configurations must exist with the phc2sysOPts field set to an empty string.
-The names of these ptp4l configurations will be used and listed under the ptpSettings/haProfiles key in the phc2sys-only enabled ptpConfig.
+
+## Cloud Native Events
+
+The following example shows a Cloud Native Events serialized as JSON:
+(Following json should be validated with Cloud native events' event_spec.json schema)
 
 
-## Quick Start
+```JSON
+{
+    "id": "5ce55d17-9234-4fee-a589-d0f10cb32b8e",
+    "type": "event.synchronization-state-chang",
+    "time": "2021-02-05T17:31:00Z",
+    "data": {
+    "version": "v1.0",
+    "values": [{
+        "resource": "/cluster/node/ptp", 
+        "dataType": "notification",
+        "valueType": "enumeration",
+        "value": "ACQUIRING-SYNC"
+    }, {
 
-To install PTP Operator:
+        "resource": "/cluster/node/clock",
+        "dataType": "metric",
+        "valueType": "decimal64.3",
+        "value": 100.3
+    }]
+    }
+}
 ```
-$ make deploy
+Event can be created via rest-api or calling sdk methods
+To produce or consume an event, the producer and consumer should have created publisher and subscription objects
+and should have access to the `id` of the publisher/subscription data objects.
+
+```go
+import (
+   v1event "github.com/redhat-cne/sdk-go/v1/event"
+   cneevent "github.com/redhat-cne/sdk-go/pkg/event"
+   cneevent "github.com/redhat-cne/sdk-go/pkg/event/ptp"
+)
+
+// create an event
+event := v1event.CloudNativeEvent()
+event.SetID(pub.ID)
+event.Type = string(ptp.PtpStateChange)
+event.SetTime(types.Timestamp{Time: time.Now().UTC()}.Time)
+event.SetDataContentType(cneevent.ApplicationJSON)
+data := cneevent.Data{
+Version: "v1",
+Values: []cneevent.DataValue{
+	    {
+        Resource:  "/cluster/node/ptp",
+        DataType:  cneevent.NOTIFICATION,
+        ValueType: cneevent.ENUMERATION,
+        Value:     cneevent.GNSS_ACQUIRING_SYNC,
+        },
+    },
+}
+data.SetVersion("v1") 
+event.SetData(data)
+
+```
+### Publisher event create via go-sdk
+```go
+cloudEvent, _ := v1event.CreateCloudEvents(event, pub)
+//send event to transport (rest API does this action by default)
+v1event.SendNewEventToDataChannel(eventInCh, pub.Resource, cloudEvent)
+
 ```
 
-To un-install:
+### Publisher event create via rest-api
+```go
+
+//POST /api/ocloudNotifications/v1/create/event
+if pub,err:=pubSubInstance.GetPublisher(publisherID);err==nil {
+    url = fmt.SPrintf("%s%s", server.HostPath, "create/event")
+    restClient.PostEvent(pub.EndPointURI.String(), event)
+}
+
 ```
-$ make undeploy
-```
+
+## Metrics
+
+### sdk-go metrics
+Cloud native events sdk-go comes with following metrics collectors .
+1. Number of events received  by the transport
+2. Number of events published by the transport.
+3. Number of connection resets.
+4. Number of sender created
+5. Number of receiver created
+
+### rest-api metrics
+Cloud native events rest API comes with following metrics collectors .
+1. Number of events published by the rest api.
+2. Number of active subscriptions.
+3. Number of active publishers.
+
+### cloud-event-proxy metrics
+1. Number of events produced.
+1. Number of events received.
+
+[Metrics details ](docs/metrics.md)
+## Plugin
+[Plugin details](plugins/README.md)
+
+## Supported PTP configurations
+[Supported configurations](docs/configurations.md)
+
