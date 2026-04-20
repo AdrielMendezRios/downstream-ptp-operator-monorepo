@@ -60,7 +60,7 @@ metadata:
     capabilities: Basic Install
     categories: Networking
     certified: "false"
-    containerImage: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.21.0-20260420.231115
+    containerImage: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.21.0-20260420.233811
     createdAt: "2025-11-20T09:31:49Z"
     description: This software enables configuration of Precision Time Protocol(PTP)
       on Kubernetes. It detects hardware capable PTP devices on each node, and configures
@@ -75,16 +75,16 @@ metadata:
     features.operators.openshift.io/token-auth-aws: "false"
     features.operators.openshift.io/token-auth-azure: "false"
     features.operators.openshift.io/token-auth-gcp: "false"
-    olm.skipRange: ">=4.3.0-0 <4.21.0-202604202310"
+    olm.skipRange: ">=4.3.0-0 <4.21.0-202604202337"
     operatorframework.io/suggested-namespace: openshift-ptp
     operators.openshift.io/infrastructure-features: '["disconnected"]'
-    operators.openshift.io/must-gather-image: image-registry.openshift-image-registry.svc:5000/openshift/ptp-must-gather-rhel9:v4.21.0-20260420.231115
+    operators.openshift.io/must-gather-image: image-registry.openshift-image-registry.svc:5000/openshift/ptp-must-gather-rhel9:v4.21.0-20260420.233811
     operators.operatorframework.io/builder: operator-sdk-v1.36.1-ocp
     operators.operatorframework.io/project_layout: go.kubebuilder.io/v3
     provider: Red Hat
     repository: https://github.com/k8snetworkplumbingwg/ptp-operator
     support: Red Hat
-  name: ptp-operator.v4.21.0-202604202310
+  name: ptp-operator.v4.21.0-202604202337
   namespace: openshift-ptp
 spec:
   apiservicedefinitions: {}
@@ -410,11 +410,11 @@ spec:
                 - name: RELEASE_VERSION
                   value: v4.21.0
                 - name: LINUXPTP_DAEMON_IMAGE
-                  value: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9:v4.21.0-20260420.231115
+                  value: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9:v4.21.0-20260420.233811
                 - name: KUBE_RBAC_PROXY_IMAGE
                   value: image-registry.openshift-image-registry.svc:5000/openshift/ose-kube-rbac-proxy-rhel9:v4.21.0-202603060805.p2.gcd63668.assembly.test.el9
                 - name: SIDECAR_EVENT_IMAGE
-                  value: image-registry.openshift-image-registry.svc:5000/openshift/ose-cloud-event-proxy-rhel9:v4.21.0-20260420.231115
+                  value: image-registry.openshift-image-registry.svc:5000/openshift/ose-cloud-event-proxy-rhel9:v4.21.0-20260420.233811
                 - name: WATCH_NAMESPACE
                   valueFrom:
                     fieldRef:
@@ -423,7 +423,7 @@ spec:
                   valueFrom:
                     fieldRef:
                       fieldPath: metadata.name
-                image: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.21.0-20260420.231115
+                image: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.21.0-20260420.233811
                 imagePullPolicy: IfNotPresent
                 name: ptp-operator
                 ports:
@@ -518,7 +518,7 @@ spec:
   maturity: alpha
   provider:
     name: Red Hat
-  version: 4.21.0-202604202310
+  version: 4.21.0-202604202337
   webhookdefinitions:
   - admissionReviewVersions:
     - v1
