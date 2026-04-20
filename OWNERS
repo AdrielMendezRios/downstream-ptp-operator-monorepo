@@ -1,0 +1,13 @@
+reviewers:
+  - aneeshkp
+  - josephdrichard
+  - jzding
+  - vitus133
+approvers:
+  - aneeshkp
+  - josephdrichard
+  - jzding
+  - vitus133
+
+component: "Networking"
+subcomponent: "ptp"
