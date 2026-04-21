@@ -60,7 +60,7 @@ metadata:
     capabilities: Basic Install
     categories: Networking
     certified: "false"
-    containerImage: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.22.0-20260421.141553
+    containerImage: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.22.0-20260421.143331
     createdAt: "2026-03-05T21:22:01Z"
     description: This software enables configuration of Precision Time Protocol(PTP)
       on Kubernetes. It detects hardware capable PTP devices on each node, and configures
@@ -75,7 +75,7 @@ metadata:
     features.operators.openshift.io/token-auth-aws: "false"
     features.operators.openshift.io/token-auth-azure: "false"
     features.operators.openshift.io/token-auth-gcp: "false"
-    olm.skipRange: ">=4.3.0-0 <4.22.0-202604211415"
+    olm.skipRange: ">=4.3.0-0 <4.22.0-202604211433"
     operatorframework.io/suggested-namespace: openshift-ptp
     operators.openshift.io/infrastructure-features: '["disconnected"]'
     operators.openshift.io/must-gather-image: quay.io/openshift/origin-ptp-operator-must-gather:4.21
@@ -84,7 +84,7 @@ metadata:
     provider: Red Hat
     repository: https://github.com/k8snetworkplumbingwg/ptp-operator
     support: Red Hat
-  name: ptp-operator.v4.22.0-202604211415
+  name: ptp-operator.v4.22.0-202604211433
   namespace: openshift-ptp
 spec:
   apiservicedefinitions: {}
@@ -365,11 +365,11 @@ spec:
                 - name: RELEASE_VERSION
                   value: v4.22.0
                 - name: LINUXPTP_DAEMON_IMAGE
-                  value: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9:v4.22.0-20260421.141553
+                  value: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9:v4.22.0-20260421.143331
                 - name: KUBE_RBAC_PROXY_IMAGE
                   value: image-registry.openshift-image-registry.svc:5000/openshift/ose-kube-rbac-proxy-rhel9:v4.22.0-202603131538.p2.gbdd87a0.assembly.test.el9
                 - name: SIDECAR_EVENT_IMAGE
-                  value: image-registry.openshift-image-registry.svc:5000/openshift/ose-cloud-event-proxy-rhel9:v4.22.0-20260421.141553
+                  value: image-registry.openshift-image-registry.svc:5000/openshift/ose-cloud-event-proxy-rhel9:v4.22.0-20260421.143331
                 - name: WATCH_NAMESPACE
                   valueFrom:
                     fieldRef:
@@ -378,7 +378,7 @@ spec:
                   valueFrom:
                     fieldRef:
                       fieldPath: metadata.name
-                image: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.22.0-20260421.141553
+                image: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.22.0-20260421.143331
                 imagePullPolicy: IfNotPresent
                 name: ptp-operator
                 ports:
@@ -491,7 +491,7 @@ spec:
   maturity: alpha
   provider:
     name: Red Hat
-  version: 4.22.0-202604211415
+  version: 4.22.0-202604211433
   webhookdefinitions:
   - admissionReviewVersions:
     - v1
