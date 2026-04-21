@@ -1,0 +1,21 @@
+csv_name: ptp-operator.4.22.0-202604211433
+operands:
+  ose-cloud-event-proxy-rhel9:
+    internal_pullspec: image-registry.openshift-image-registry.svc:5000/openshift/ose-cloud-event-proxy-rhel9:v4.22.0-20260421.143331
+    nvr: cloud-event-proxy-container-v4.22.0-202604211433.p2.g8081c94.assembly.test.el9
+    public_pullspec: registry.redhat.io/openshift4/ose-cloud-event-proxy-rhel9@sha256:c7042eca555299baf3371b8122ffe1e4f2d2e90e9706d28225ddcfe0308ba682
+  ose-kube-rbac-proxy-rhel9:
+    internal_pullspec: image-registry.openshift-image-registry.svc:5000/openshift/ose-kube-rbac-proxy-rhel9:v4.22.0-202603131538.p2.gbdd87a0.assembly.test.el9
+    nvr: kube-rbac-proxy-container-v4.22.0-202603131538.p2.gbdd87a0.assembly.test.el9
+    public_pullspec: registry.redhat.io/openshift4/ose-kube-rbac-proxy-rhel9@sha256:f62eaab40fc3c8964e5566951ea4f927d11fb9f65f2ade817071a9bfb067867a
+  ose-ptp-rhel9:
+    internal_pullspec: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9:v4.22.0-20260421.143331
+    nvr: ose-linuxptp-daemon-container-v4.22.0-202604211433.p2.g8081c94.assembly.test.el9
+    public_pullspec: registry.redhat.io/openshift4/ose-ptp-rhel9@sha256:03362c99f490372b1ec5db7666c509bd1d555f045a1e73bb6530f26d2798cd1d
+  ose-ptp-rhel9-operator:
+    internal_pullspec: image-registry.openshift-image-registry.svc:5000/openshift/ose-ptp-rhel9-operator:v4.22.0-20260421.143331
+    nvr: ose-ptp-operator-container-v4.22.0-202604211433.p2.g8081c94.assembly.test.el9
+    public_pullspec: registry.redhat.io/openshift4/ose-ptp-rhel9-operator@sha256:4eeb1dfa82c668e008765e9bf96c82c65bb742d4e150b521048d04203356b5e4
+operator:
+  nvr: ose-ptp-operator-container-v4.22.0-202604211433.p2.g8081c94.assembly.test.el9
+package_name: ptp-operator
