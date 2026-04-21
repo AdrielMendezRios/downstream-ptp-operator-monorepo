@@ -1,0 +1,30 @@
+
+# This file is managed by Doozer: https://github.com/openshift-eng/art-tools/tree/main/doozer
+# operated by the OpenShift Automated Release Tooling team (#forum-ocp-art on CoreOS Slack).
+
+# Any manual changes will be overwritten by Doozer on the next build.
+#
+# See https://source.redhat.com/groups/public/container-build-system/container_build_system_wiki/odcs_integration_with_osbs
+# for more information on maintaining this file and the format and examples
+
+---
+platforms:
+  only:
+  - aarch64
+  - ppc64le
+  - x86_64
+remote_sources:
+- name: cachito-gomod-with-deps
+  remote_source:
+    packages:
+      gomod:
+      - path: pkg/cloud-event-proxy
+    pkg_managers:
+    - gomod
+    ref: 8081c940a3c0469b463b9c71012dd70c67b44032
+    repo: https://github.com/redhat-cne/downstream-ptp-operator-monorepo
+tags:
+- assembly.test
+- v4.22
+- v4.22.0
+- v4.22.0.20260421.141553
