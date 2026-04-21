@@ -1,0 +1,4 @@
+packageName: ptp-operator
+channels:
+- name: stable
+  currentCSV: ptp-operator.4.22.0-202604211415
