@@ -1,4 +1,4 @@
 packageName: ptp-operator
 channels:
 - name: stable
-  currentCSV: ptp-operator.4.21.0-202604210656
+  currentCSV: ptp-operator.4.21.0-202604211224
