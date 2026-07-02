@@ -88,13 +88,13 @@ arches:
     name: dbus
     evr: 1:1.12.20-9.el9
     sourcerpm: dbus-1.12.20-9.el9.src.rpm
-  - url: https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/os/Packages/dbus-broker-28-7.el9.aarch64.rpm
+  - url: https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/os/Packages/dbus-broker-28-9.el9.aarch64.rpm
     repoid: baseos
-    size: 169643
-    checksum: sha256:28a7abe52040dcda6e5d941206ef6e5c47478fcc06a9f05c2ab7dacc2afa9f42
+    size: 167413
+    checksum: sha256:724c1f8142deda976f1b5c9a714e4e49864e61544b4ff507fc5078d416db6acc
     name: dbus-broker
-    evr: 28-7.el9
-    sourcerpm: dbus-broker-28-7.el9.src.rpm
+    evr: 28-9.el9
+    sourcerpm: dbus-broker-28-9.el9.src.rpm
   - url: https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/os/Packages/dbus-common-1.12.20-9.el9.noarch.rpm
     repoid: baseos
     size: 13465
@@ -394,12 +394,12 @@ arches:
     checksum: sha256:bef7ba131f6b4164152b8a7d2fe4d6613e49ce056a17b842c84d545972838db3
     name: dbus
     evr: 1:1.12.20-9.el9
-  - url: https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/dbus-broker-28-7.el9.src.rpm
+  - url: https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/dbus-broker-28-9.el9.src.rpm
     repoid: baseos-source
-    size: 252830
-    checksum: sha256:34b375041ab9470a1ad9b9288ca6fe4aa14865718bf6f4917c56db94fa5e3fab
+    size: 250622
+    checksum: sha256:1aa2e7e0086e908a8f3b65b1e531be5cf46a3e6094ac4948afa3ea88460fceca
     name: dbus-broker
-    evr: 28-7.el9
+    evr: 28-9.el9
   - url: https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/ethtool-6.19-1.el9.src.rpm
     repoid: baseos-source
     size: 468515
@@ -625,13 +625,13 @@ arches:
     name: dbus
     evr: 1:1.12.20-9.el9
     sourcerpm: dbus-1.12.20-9.el9.src.rpm
-  - url: https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/Packages/dbus-broker-28-7.el9.x86_64.rpm
+  - url: https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/Packages/dbus-broker-28-9.el9.x86_64.rpm
     repoid: baseos
-    size: 175966
-    checksum: sha256:dd65bddd728ed08dcdba5d06b5a5af9f958e5718e8cab938783241bd8f4d1131
+    size: 173435
+    checksum: sha256:2b0215cb658182a774d7eb1e965c12d0512fddb1be983d8da746620dc183d0c2
     name: dbus-broker
-    evr: 28-7.el9
-    sourcerpm: dbus-broker-28-7.el9.src.rpm
+    evr: 28-9.el9
+    sourcerpm: dbus-broker-28-9.el9.src.rpm
   - url: https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/os/Packages/dbus-common-1.12.20-9.el9.noarch.rpm
     repoid: baseos
     size: 13465
@@ -931,12 +931,12 @@ arches:
     checksum: sha256:bef7ba131f6b4164152b8a7d2fe4d6613e49ce056a17b842c84d545972838db3
     name: dbus
     evr: 1:1.12.20-9.el9
-  - url: https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/dbus-broker-28-7.el9.src.rpm
+  - url: https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/dbus-broker-28-9.el9.src.rpm
     repoid: baseos-source
-    size: 252830
-    checksum: sha256:34b375041ab9470a1ad9b9288ca6fe4aa14865718bf6f4917c56db94fa5e3fab
+    size: 250622
+    checksum: sha256:1aa2e7e0086e908a8f3b65b1e531be5cf46a3e6094ac4948afa3ea88460fceca
     name: dbus-broker
-    evr: 28-7.el9
+    evr: 28-9.el9
   - url: https://mirror.stream.centos.org/9-stream/BaseOS/source/tree/Packages/ethtool-6.19-1.el9.src.rpm
     repoid: baseos-source
     size: 468515
